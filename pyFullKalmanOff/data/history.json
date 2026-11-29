@@ -23629,7 +23629,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.13317875679028213
+        "edgeShrink": 0.1278915956943369
       },
       "weightsNext": {
         "wOFF": 1,
@@ -23651,7 +23651,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.13317875679028213
+        "edgeShrink": 0.1278915956943369
       },
       "games": [
         {
@@ -23739,7 +23739,10 @@
           "trends": {
             "away": "ATS +/- -5.0 \u00b7 Over 47.1% \u00b7 Under 52.9% \u00b7 O/U +/- -2.5",
             "home": "ATS +/- -0.2 \u00b7 Over 36.8% \u00b7 Under 63.2% \u00b7 O/U +/- -1.4"
-          }
+          },
+          "awayScore": 116.0,
+          "homeScore": 91.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Brooklyn Nets",
@@ -23826,50 +23829,50 @@
           "away": "Indiana Pacers",
           "home": "Chicago Bulls",
           "line": 1.5,
-          "total": 231.5,
+          "total": 230.5,
           "startTimeUTC": "2026-11-29T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -124,
-          "home_ml": 106,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -110,
-          "spread_price_home": -110,
-          "aS": 111.8,
-          "hS": 117.4,
-          "pT": 229.2,
-          "margin": 7.1,
-          "sDiff": 7.1,
-          "tDiff": -3.0,
+          "away_ml": -132,
+          "home_ml": 112,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
+          "aS": 112.2,
+          "hS": 116.6,
+          "pT": 228.8,
+          "margin": 5.9,
+          "sDiff": 5.9,
+          "tDiff": -2.3,
           "sPick": "Chicago Bulls +1.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: Quenton Jackson (out/bench) | Home: Norman Powell (out/starter)",
-          "pHomeCover": 0.68,
-          "pAwayCover": 0.32,
-          "pOver": 0.425,
-          "pUnder": 0.575,
-          "pCover": 0.68,
+          "injuryNote": "Away: Quenton Jackson (out/bench) | Home: Josh Giddey (out/bench), Norman Powell (out/starter)",
+          "pHomeCover": 0.651,
+          "pAwayCover": 0.349,
+          "pOver": 0.443,
+          "pUnder": 0.557,
+          "pCover": 0.651,
           "pOU": null,
           "minGP": 18.0,
-          "pCal": 0.525,
-          "marginVar": 230.7,
+          "pCal": 0.52,
+          "marginVar": 231.6,
           "marginStd": 15.2,
           "_features": {
-            "dTS": 0.02100000000000002,
-            "dTO": 0.3064,
-            "dORR": 0.061600000000000044,
-            "dDEF": -2.990000000000009,
+            "dTS": 0.029200000000000004,
+            "dTO": -0.0978,
+            "dORR": 0.06260000000000004,
+            "dDEF": -2.700000000000003,
             "avgPace": 101.201
           },
           "_marginFeatures": {
-            "dTS": 0.0213,
-            "dTO": -0.3101,
-            "dORR": 0.0623,
-            "dDEF": -3.0259,
+            "dTS": 0.0296,
+            "dTO": 0.099,
+            "dORR": 0.0634,
+            "dDEF": -2.7324,
             "hca": 1.0,
-            "_baseline": 5.252,
+            "_baseline": 4.0687,
             "_pace": 1.012
           },
           "kalmanAdj": {
@@ -23882,10 +23885,10 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.82,
+            "homeMargin": -1.72,
             "strength": 0.5,
-            "home": "lineup -1.8 pts (out: Norman Powell, Caleb Wilson)",
-            "away": "lineup -0.1 pts (out: Tyrese Haliburton, T.J. McConnell, Quenton Jackson, Ben Sheppard)"
+            "home": "lineup -2.5 pts (out: Norman Powell, Josh Giddey, Caleb Wilson)",
+            "away": "lineup +0.9 pts (out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard, Johnny Furphy)"
           },
           "_adjDeltas": {
             "away": {
@@ -23896,11 +23899,11 @@
               "ORR": 0.001
             },
             "home": {
-              "OFF": 0.07,
-              "DEF": 0.145,
-              "TS": -0.0017,
-              "TO": 0.1535,
-              "ORR": 0.0037
+              "OFF": -0.21,
+              "DEF": -0.145,
+              "TS": 0.0065,
+              "TO": -0.2507,
+              "ORR": 0.0047
             }
           },
           "stakeUnits": 2,
@@ -23917,12 +23920,12 @@
           "total": 222.5,
           "startTimeUTC": "2026-11-29T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -750,
-          "home_ml": 530,
+          "away_ml": -800,
+          "home_ml": 560,
           "over_ml": -118,
           "under_ml": -104,
-          "spread_price_away": -110,
-          "spread_price_home": -110,
+          "spread_price_away": -120,
+          "spread_price_home": -102,
           "aS": 116.9,
           "hS": 106.0,
           "pT": 222.9,
@@ -23936,13 +23939,13 @@
           "injuryNote": "Away: Aday Mara (out/bench) | Home: Jaime Jaquez Jr. (out/bench), Tyler Herro (out/star), Kyle Kuzma (out/starter)",
           "pHomeCover": 0.542,
           "pAwayCover": 0.458,
-          "pOver": 0.523,
-          "pUnder": 0.477,
+          "pOver": 0.522,
+          "pUnder": 0.478,
           "pCover": null,
           "pOU": null,
           "minGP": 19.0,
-          "pCal": 0.506,
-          "marginVar": 231.0,
+          "pCal": 0.505,
+          "marginVar": 232.0,
           "marginStd": 15.2,
           "_features": {
             "dTS": -0.014350000000000085,
@@ -24029,7 +24032,7 @@
           "pOU": null,
           "minGP": 19.0,
           "pCal": 0.504,
-          "marginVar": 229.7,
+          "marginVar": 230.7,
           "marginStd": 15.2,
           "_features": {
             "dTS": -0.007862500000000106,
@@ -24078,8 +24081,8 @@
           "b2bNote": "Philadelphia 76ers: B2B: OFF -1.5, DEF +0.8"
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         37-22-0   (62.7%)   [graded 59]\n  Elite:       37-22-0   (62.7%)   [graded 59]\n\nFAV/DOG (Spread)\n  Favorites:   12-7-0   (63.2%)   [graded 19]\n  Underdogs:   25-15-0   (62.5%)   [graded 40]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "11/28/2026, 04:46:50 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         37-23-0   (61.7%)   [graded 60]\n  Elite:       37-23-0   (61.7%)   [graded 60]\n\nFAV/DOG (Spread)\n  Favorites:   12-7-0   (63.2%)   [graded 19]\n  Underdogs:   25-16-0   (61.0%)   [graded 41]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "11/28/2026, 06:46:44 PM"
     }
   ],
   "weights": {
@@ -24112,5 +24115,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 229.4
+  "residualVar": 230.4
 }
