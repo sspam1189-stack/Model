@@ -24119,7 +24119,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.06641554359829296
+        "edgeShrink": 0.06939041375508087
       },
       "weightsNext": {
         "wOFF": 1,
@@ -24141,7 +24141,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.06641554359829296
+        "edgeShrink": 0.06939041375508087
       },
       "games": [
         {
@@ -24219,9 +24219,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- -1.7 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 3.2",
-            "home": "ATS +/- -1.7 \u00b7 Over 57.9% \u00b7 Under 42.1% \u00b7 O/U +/- 2.7"
-          }
+            "away": "ATS +/- -1.3 \u00b7 Over 52.6% \u00b7 Under 47.4% \u00b7 O/U +/- 3.1",
+            "home": "ATS +/- -1.9 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- 2.7"
+          },
+          "awayScore": 124.0,
+          "homeScore": 119.0
         },
         {
           "away": "Boston Celtics",
@@ -24290,9 +24292,12 @@
           },
           "stakeUnits": 1,
           "trends": {
-            "away": "ATS +/- 0.6 \u00b7 Over 31.6% \u00b7 Under 68.4% \u00b7 O/U +/- -7.2",
-            "home": "ATS +/- -0.7 \u00b7 Over 35.0% \u00b7 Under 65.0% \u00b7 O/U +/- -5.4"
-          }
+            "away": "ATS +/- -0.3 \u00b7 Over 31.6% \u00b7 Under 68.4% \u00b7 O/U +/- -7.2",
+            "home": "ATS +/- 0.2 \u00b7 Over 35.0% \u00b7 Under 65.0% \u00b7 O/U +/- -5.4"
+          },
+          "awayScore": 105.0,
+          "homeScore": 126.0,
+          "sResult": "WIN"
         },
         {
           "away": "Los Angeles Lakers",
@@ -24370,9 +24375,12 @@
           },
           "stakeUnits": 2,
           "trends": {
-            "away": "ATS +/- 1.2 \u00b7 Over 57.9% \u00b7 Under 42.1% \u00b7 O/U +/- 0.9",
-            "home": "ATS +/- 8.1 \u00b7 Over 55.0% \u00b7 Under 45.0% \u00b7 O/U +/- 0.5"
-          }
+            "away": "ATS +/- 1.4 \u00b7 Over 55.0% \u00b7 Under 45.0% \u00b7 O/U +/- -0.8",
+            "home": "ATS +/- 7.5 \u00b7 Over 52.4% \u00b7 Under 47.6% \u00b7 O/U +/- -1.0"
+          },
+          "awayScore": 103.0,
+          "homeScore": 95.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Phoenix Suns",
@@ -24451,7 +24459,9 @@
           "trends": {
             "away": "ATS +/- -0.3 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 2.8",
             "home": "ATS +/- 0.1 \u00b7 Over 30.0% \u00b7 Under 70.0% \u00b7 O/U +/- -5.7"
-          }
+          },
+          "awayScore": 105.0,
+          "homeScore": 112.0
         },
         {
           "away": "Atlanta Hawks",
@@ -24822,8 +24832,8 @@
           "pOU": null,
           "minGP": 18.0,
           "pCal": 0.505,
-          "marginVar": 261.3,
-          "marginStd": 16.2,
+          "marginVar": 259.5,
+          "marginStd": 16.1,
           "_features": {
             "dTS": -0.00824999999999998,
             "dTO": 0.0067000000000000115,
@@ -24861,33 +24871,33 @@
           "total": 219.5,
           "startTimeUTC": "2026-11-30T02:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -375,
-          "home_ml": 300,
-          "over_ml": -112,
-          "under_ml": -108,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
-          "aS": 118.7,
+          "away_ml": -390,
+          "home_ml": 310,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -114,
+          "spread_price_home": -106,
+          "aS": 118.8,
           "hS": 106.5,
-          "pT": 225.2,
-          "margin": -2.7,
-          "sDiff": 2.7,
+          "pT": 225.3,
+          "margin": -2.8,
+          "sDiff": 2.8,
           "tDiff": 1.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: LaMelo Ball (out/starter) | Home: Zach LaVine (out/star)",
-          "pHomeCover": 0.434,
-          "pAwayCover": 0.566,
+          "pHomeCover": 0.431,
+          "pAwayCover": 0.569,
           "pOver": 0.535,
           "pUnder": 0.465,
           "pCover": null,
           "pOU": null,
           "minGP": 18.0,
-          "pCal": 0.504,
-          "marginVar": 264.8,
-          "marginStd": 16.3,
+          "pCal": 0.505,
+          "marginVar": 263.0,
+          "marginStd": 16.2,
           "_features": {
             "dTS": -0.046800000000000064,
             "dTO": 0.224775,
@@ -24941,8 +24951,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         26-35-0   (42.6%)   [graded 61]\n  Elite:       26-35-0   (42.6%)   [graded 61]\n\nFAV/DOG (Spread)\n  Favorites:   15-21-0   (41.7%)   [graded 36]\n  Underdogs:   11-14-0   (44.0%)   [graded 25]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "11/29/2026, 04:47:42 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         27-36-0   (42.9%)   [graded 63]\n  Elite:       27-36-0   (42.9%)   [graded 63]\n\nFAV/DOG (Spread)\n  Favorites:   16-21-0   (43.2%)   [graded 37]\n  Underdogs:   11-15-0   (42.3%)   [graded 26]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "11/29/2026, 06:47:33 PM"
     }
   ],
   "weights": {
@@ -24975,5 +24985,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 243.4
+  "residualVar": 241.6
 }
