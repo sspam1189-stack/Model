@@ -5242,7 +5242,7 @@
           "homeScore": 95.0,
           "sResult": "WIN",
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5319,7 +5319,7 @@
           "homeScore": 114.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5395,7 +5395,7 @@
           "awayScore": 93.0,
           "homeScore": 98.0,
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5465,7 +5465,7 @@
           "awayScore": 110.0,
           "homeScore": 94.0,
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5541,7 +5541,7 @@
           "awayScore": 111.0,
           "homeScore": 125.0,
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5612,7 +5612,7 @@
           "homeScore": 127.0,
           "sResult": "WIN",
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5689,7 +5689,7 @@
           "homeScore": 145.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5765,7 +5765,7 @@
           "awayScore": 111.0,
           "homeScore": 116.0,
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5835,7 +5835,7 @@
           "awayScore": 95.0,
           "homeScore": 112.0,
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -5912,7 +5912,7 @@
           "homeScore": 120.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261030",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         }
@@ -14851,7 +14851,7 @@
           "homeScore": 108.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261114",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "_book": "FanDuel",
@@ -14941,7 +14941,7 @@
           "homeScore": 127.0,
           "sResult": "WIN",
           "_kalmanDate": "20261114",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "_book": "FanDuel",
@@ -15025,7 +15025,7 @@
           "awayScore": 117.0,
           "homeScore": 106.0,
           "_kalmanDate": "20261114",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "_book": "FanDuel",
@@ -15109,7 +15109,7 @@
           "awayScore": 110.0,
           "homeScore": 129.0,
           "_kalmanDate": "20261114",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "_book": "FanDuel",
@@ -15193,7 +15193,7 @@
           "awayScore": 117.0,
           "homeScore": 137.0,
           "_kalmanDate": "20261114",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         56-47-0   (54.4%)   [graded 103]\n  Elite:       56-47-0   (54.4%)   [graded 103]\n\nFAV/DOG (Spread)\n  Favorites:   31-25-0   (55.4%)   [graded 56]\n  Underdogs:   25-22-0   (53.2%)   [graded 47]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
@@ -24223,7 +24223,9 @@
             "home": "ATS +/- -1.9 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- 2.7"
           },
           "awayScore": 124.0,
-          "homeScore": 119.0
+          "homeScore": 119.0,
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Boston Celtics",
@@ -24297,7 +24299,9 @@
           },
           "awayScore": 105.0,
           "homeScore": 126.0,
-          "sResult": "WIN"
+          "sResult": "WIN",
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Los Angeles Lakers",
@@ -24380,7 +24384,9 @@
           },
           "awayScore": 103.0,
           "homeScore": 95.0,
-          "sResult": "LOSS"
+          "sResult": "LOSS",
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Phoenix Suns",
@@ -24461,7 +24467,9 @@
             "home": "ATS +/- 0.6 \u00b7 Over 28.6% \u00b7 Under 71.4% \u00b7 O/U +/- -5.6"
           },
           "awayScore": 105.0,
-          "homeScore": 112.0
+          "homeScore": 112.0,
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Atlanta Hawks",
@@ -24551,7 +24559,9 @@
           },
           "awayScore": 132.0,
           "homeScore": 108.0,
-          "sResult": "LOSS"
+          "sResult": "LOSS",
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "New Orleans Pelicans",
@@ -24641,7 +24651,9 @@
           },
           "awayScore": 109.0,
           "homeScore": 112.0,
-          "sResult": "LOSS"
+          "sResult": "LOSS",
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Denver Nuggets",
@@ -24722,7 +24734,9 @@
             "home": "ATS +/- -0.3 \u00b7 Over 47.4% \u00b7 Under 52.6% \u00b7 O/U +/- -1.1"
           },
           "awayScore": 105.0,
-          "homeScore": 118.0
+          "homeScore": 118.0,
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Orlando Magic",
@@ -24808,7 +24822,9 @@
           },
           "b2bNote": "Orlando Magic: B2B: OFF -1.5, DEF +0.8",
           "awayScore": 108.0,
-          "homeScore": 101.0
+          "homeScore": 101.0,
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "LA Clippers",
@@ -24872,7 +24888,11 @@
           "trends": {
             "away": "ATS +/- -2.5 \u00b7 Over 55.6% \u00b7 Under 44.4% \u00b7 O/U +/- 1.4",
             "home": "ATS +/- 0.8 \u00b7 Over 42.1% \u00b7 Under 57.9% \u00b7 O/U +/- -1.7"
-          }
+          },
+          "awayScore": 103.0,
+          "homeScore": 105.0,
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         },
         {
           "away": "Minnesota Timberwolves",
@@ -24958,11 +24978,637 @@
           "trends": {
             "away": "ATS +/- 6.8 \u00b7 Over 40.0% \u00b7 Under 60.0% \u00b7 O/U +/- -5.6",
             "home": "ATS +/- -2.8 \u00b7 Over 55.6% \u00b7 Under 44.4% \u00b7 O/U +/- -1.4"
-          }
+          },
+          "awayScore": 116.0,
+          "homeScore": 98.0,
+          "_kalmanDate": "20261129",
+          "_recencyWeight": 1.0
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         27-38-0   (41.5%)   [graded 65]\n  Elite:       27-38-0   (41.5%)   [graded 65]\n\nFAV/DOG (Spread)\n  Favorites:   16-23-0   (41.0%)   [graded 39]\n  Underdogs:   11-15-0   (42.3%)   [graded 26]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
       "ranAt": "11/29/2026, 08:32:21 PM"
+    },
+    {
+      "date": "20261130",
+      "dateDisplay": "2026-11-30",
+      "burnIn": false,
+      "weightsUsed": {
+        "wOFF": 1,
+        "wTS": 1,
+        "wTO": 1,
+        "wORR": 1,
+        "wDEF": 0.4,
+        "constant": 0,
+        "paceAdj": 1,
+        "hca": 1.5,
+        "sprHigh": 4,
+        "ouHigh": 5,
+        "sprEliteBump": 3,
+        "ouEliteBump": 3,
+        "probHigh": 0.58,
+        "probElite": 0.63,
+        "probOUHigh": 0.58,
+        "probOUElite": 0.64,
+        "recentWeight": 0.35,
+        "locationWeight": 0.25,
+        "h2hWeight": 0.0,
+        "edgeShrink": 0.055617130072854994
+      },
+      "weightsNext": {
+        "wOFF": 1,
+        "wTS": 1,
+        "wTO": 1,
+        "wORR": 1,
+        "wDEF": 0.4,
+        "constant": 0,
+        "paceAdj": 1,
+        "hca": 1.5,
+        "sprHigh": 4,
+        "ouHigh": 5,
+        "sprEliteBump": 3,
+        "ouEliteBump": 3,
+        "probHigh": 0.58,
+        "probElite": 0.63,
+        "probOUHigh": 0.58,
+        "probOUElite": 0.64,
+        "recentWeight": 0.35,
+        "locationWeight": 0.25,
+        "h2hWeight": 0.0,
+        "edgeShrink": 0.055617130072854994
+      },
+      "games": [
+        {
+          "away": "Washington Wizards",
+          "home": "Charlotte Hornets",
+          "line": -3.5,
+          "total": 213.5,
+          "startTimeUTC": "2026-12-01T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": 138,
+          "home_ml": -164,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
+          "aS": 103.5,
+          "hS": 107.2,
+          "pT": 210.7,
+          "margin": 0.2,
+          "sDiff": 0.2,
+          "tDiff": 3.3,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": null,
+          "pHomeCover": 0.505,
+          "pAwayCover": 0.495,
+          "pOver": 0.577,
+          "pUnder": 0.423,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 18.0,
+          "pCal": 0.5,
+          "marginVar": 261.7,
+          "marginStd": 16.2,
+          "_features": {
+            "dTS": -0.024235000000000007,
+            "dTO": 0.037217500000000014,
+            "dORR": 0.07966875000000012,
+            "dDEF": 0.24212500000000148,
+            "avgPace": 96.9581375
+          },
+          "_marginFeatures": {
+            "dTS": -0.0235,
+            "dTO": -0.0361,
+            "dORR": 0.0772,
+            "dDEF": 0.2348,
+            "hca": 1.0,
+            "_baseline": -1.7245,
+            "_pace": 0.9696
+          },
+          "kalmanAdj": {
+            "home": 0.072,
+            "away": -3.771,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": 0.48,
+            "strength": 0.5,
+            "home": "lineup +0.5 pts (out: Kon Knueppel)",
+            "away": "lineup -0.4 pts (out: Justin Champagnie, Tristan Vukcevic, Reece Beekman, Jamir Watkins)"
+          },
+          "trends": {
+            "away": "ATS +/- -1.2 \u00b7 Over 35.0% \u00b7 Under 65.0% \u00b7 O/U +/- -2.0",
+            "home": "ATS +/- -6.8 \u00b7 Over 44.4% \u00b7 Under 55.6% \u00b7 O/U +/- -4.1"
+          }
+        },
+        {
+          "away": "Denver Nuggets",
+          "home": "Detroit Pistons",
+          "line": -2.5,
+          "total": 218.5,
+          "startTimeUTC": "2026-12-01T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": 102,
+          "home_ml": -120,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -118,
+          "spread_price_home": -104,
+          "aS": 112.9,
+          "hS": 109.8,
+          "pT": 222.7,
+          "margin": -5.6,
+          "sDiff": 5.6,
+          "tDiff": 1.5,
+          "sPick": "Denver Nuggets +2.5",
+          "sConf": "elite",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: Cade Cunningham (out/star)",
+          "pHomeCover": 0.365,
+          "pAwayCover": 0.635,
+          "pOver": 0.535,
+          "pUnder": 0.465,
+          "pCover": 0.635,
+          "pOU": null,
+          "minGP": 18.0,
+          "pCal": 0.508,
+          "marginVar": 261.3,
+          "marginStd": 16.2,
+          "_features": {
+            "dTS": -0.009800000000000031,
+            "dTO": 0.269,
+            "dORR": 0.0027000000000000357,
+            "dDEF": 6.719999999999999,
+            "avgPace": 98.05075
+          },
+          "_marginFeatures": {
+            "dTS": -0.0096,
+            "dTO": -0.2638,
+            "dORR": 0.0026,
+            "dDEF": 6.589,
+            "hca": 1.0,
+            "_baseline": -5.0034,
+            "_pace": 0.9805
+          },
+          "kalmanAdj": {
+            "home": -1.366,
+            "away": 0.798,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": -1.91,
+            "strength": 0.5,
+            "home": "lineup -3.6 pts (out: Cade Cunningham, Jalen Duren, Duncan Robinson, Ebuka Okorie)",
+            "away": "lineup +0.2 pts (out: Spencer Jones)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -0.88,
+              "DEF": 0.54,
+              "TS": 0.0002,
+              "TO": -0.311,
+              "ORR": 0.0012
+            },
+            "home": {
+              "OFF": -1.745,
+              "DEF": 0.13,
+              "TS": 0.0003,
+              "TO": -0.0525,
+              "ORR": 0.0047
+            }
+          },
+          "stakeUnits": 1,
+          "trends": {
+            "away": "ATS +/- -4.2 \u00b7 Over 38.9% \u00b7 Under 61.1% \u00b7 O/U +/- -1.0",
+            "home": "ATS +/- 2.0 \u00b7 Over 47.4% \u00b7 Under 52.6% \u00b7 O/U +/- -0.8"
+          },
+          "b2bNote": "Denver Nuggets: B2B: OFF -1.5, DEF +0.8 | Detroit Pistons: B2B: OFF -1.5, DEF +0.8"
+        },
+        {
+          "away": "Oklahoma City Thunder",
+          "home": "Brooklyn Nets",
+          "line": 8.5,
+          "total": 225.5,
+          "startTimeUTC": "2026-12-01T00:40:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -330,
+          "home_ml": 265,
+          "over_ml": -106,
+          "under_ml": -114,
+          "spread_price_away": -112,
+          "spread_price_home": -108,
+          "aS": 115.7,
+          "hS": 109.4,
+          "pT": 225.1,
+          "margin": 2.2,
+          "sDiff": 2.2,
+          "tDiff": 0.9,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": null,
+          "pHomeCover": 0.554,
+          "pAwayCover": 0.446,
+          "pOver": 0.521,
+          "pUnder": 0.479,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 19.0,
+          "pCal": 0.503,
+          "marginVar": 263.3,
+          "marginStd": 16.2,
+          "_features": {
+            "dTS": 0.019087499999999924,
+            "dTO": 0.021862500000000007,
+            "dORR": 0.021587500000000037,
+            "dDEF": -8.887500000000003,
+            "avgPace": 98.8468125
+          },
+          "_marginFeatures": {
+            "dTS": 0.0189,
+            "dTO": -0.0216,
+            "dORR": 0.0213,
+            "dDEF": -8.7853,
+            "hca": 1.0,
+            "_baseline": -1.1591,
+            "_pace": 0.9885
+          },
+          "kalmanAdj": {
+            "home": -3.473,
+            "away": -0.401,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": 0.1,
+            "strength": 0.5,
+            "home": "lineup -1.6 pts (out: Moritz Wagner, Nolan Traore)",
+            "away": "lineup -1.8 pts (out: Chet Holmgren, Jalen Williams, Aday Mara, Cason Wallace)"
+          },
+          "_adjDeltas": {
+            "home": {
+              "OFF": 0.24,
+              "DEF": -0.105,
+              "TS": -0.0072,
+              "TO": -0.0288,
+              "ORR": -0.0003
+            }
+          },
+          "trends": {
+            "away": "ATS +/- -3.1 \u00b7 Over 55.0% \u00b7 Under 45.0% \u00b7 O/U +/- -2.1",
+            "home": "ATS +/- -2.1 \u00b7 Over 68.4% \u00b7 Under 31.6% \u00b7 O/U +/- 4.9"
+          }
+        },
+        {
+          "away": "Los Angeles Lakers",
+          "home": "Houston Rockets",
+          "line": -7.5,
+          "total": 221.5,
+          "startTimeUTC": "2026-12-01T00:40:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": 205,
+          "home_ml": -250,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
+          "aS": 110.7,
+          "hS": 121.8,
+          "pT": 232.5,
+          "margin": 3.6,
+          "sDiff": 3.6,
+          "tDiff": 2.0,
+          "sPick": "Houston Rockets -7.5",
+          "sConf": "elite",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": null,
+          "pHomeCover": 0.588,
+          "pAwayCover": 0.412,
+          "pOver": 0.547,
+          "pUnder": 0.453,
+          "pCover": 0.588,
+          "pOU": null,
+          "minGP": 20.0,
+          "pCal": 0.505,
+          "marginVar": 260.3,
+          "marginStd": 16.1,
+          "_features": {
+            "dTS": 0.008837499999999943,
+            "dTO": -0.022299999999999986,
+            "dORR": 0.01293749999999999,
+            "dDEF": -0.8474999999999966,
+            "avgPace": 97.66693749999999
+          },
+          "_marginFeatures": {
+            "dTS": 0.0086,
+            "dTO": 0.0218,
+            "dORR": 0.0126,
+            "dDEF": -0.8278,
+            "hca": 1.0,
+            "_baseline": 7.1012,
+            "_pace": 0.9767
+          },
+          "kalmanAdj": {
+            "home": 1.282,
+            "away": -1.492,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": -0.08,
+            "strength": 0.5,
+            "home": "lineup -0.1 pts (out: Steven Adams)",
+            "away": null
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -1.495,
+              "DEF": 0.795
+            }
+          },
+          "stakeUnits": 1,
+          "trends": {
+            "away": "ATS +/- 1.4 \u00b7 Over 55.0% \u00b7 Under 45.0% \u00b7 O/U +/- -0.8",
+            "home": "ATS +/- 3.4 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- 3.5"
+          },
+          "b2bNote": "Los Angeles Lakers: B2B: OFF -1.5, DEF +0.8"
+        },
+        {
+          "away": "San Antonio Spurs",
+          "home": "Milwaukee Bucks",
+          "line": 13.5,
+          "total": 224.5,
+          "startTimeUTC": "2026-12-01T01:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -720,
+          "home_ml": 520,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
+          "aS": 122.8,
+          "hS": 106.4,
+          "pT": 229.2,
+          "margin": -2.9,
+          "sDiff": 2.9,
+          "tDiff": -2.5,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: Myles Turner (out/bench)",
+          "pHomeCover": 0.429,
+          "pAwayCover": 0.571,
+          "pOver": 0.442,
+          "pUnder": 0.558,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 21.0,
+          "pCal": 0.504,
+          "marginVar": 262.5,
+          "marginStd": 16.2,
+          "_features": {
+            "dTS": -0.022850000000000037,
+            "dTO": -0.34914999999999996,
+            "dORR": -0.02210000000000001,
+            "dDEF": -11.685000000000002,
+            "avgPace": 99.3935625
+          },
+          "_marginFeatures": {
+            "dTS": -0.0227,
+            "dTO": 0.347,
+            "dORR": -0.022,
+            "dDEF": -11.6137,
+            "hca": 1.0,
+            "_baseline": -8.0187,
+            "_pace": 0.9939
+          },
+          "kalmanAdj": {
+            "home": -0.409,
+            "away": 4.784,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": 0.35,
+            "strength": 0.5,
+            "home": "lineup +0.0 pts (out: Myles Turner)",
+            "away": "lineup -0.7 pts (out: Tobias Harris)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -1.495,
+              "DEF": 0.795
+            },
+            "home": {
+              "OFF": 0.165,
+              "DEF": -0.06,
+              "TS": 0.0027,
+              "TO": -0.5035,
+              "ORR": -0.0011
+            }
+          },
+          "trends": {
+            "away": "ATS +/- 0.2 \u00b7 Over 38.1% \u00b7 Under 61.9% \u00b7 O/U +/- -4.4",
+            "home": "ATS +/- -1.3 \u00b7 Over 52.4% \u00b7 Under 47.6% \u00b7 O/U +/- -1.4"
+          },
+          "b2bNote": "San Antonio Spurs: B2B: OFF -1.5, DEF +0.8"
+        },
+        {
+          "away": "Boston Celtics",
+          "home": "Dallas Mavericks",
+          "line": 2.5,
+          "total": 217.5,
+          "startTimeUTC": "2026-12-01T01:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -154,
+          "home_ml": 130,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
+          "aS": 107.4,
+          "hS": 112.0,
+          "pT": 219.4,
+          "margin": 7.1,
+          "sDiff": 7.1,
+          "tDiff": -2.3,
+          "sPick": "Dallas Mavericks +2.5",
+          "sConf": "elite",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: Caleb Martin (doubtful/bench)",
+          "pHomeCover": 0.669,
+          "pAwayCover": 0.331,
+          "pOver": 0.446,
+          "pUnder": 0.554,
+          "pCover": 0.669,
+          "pOU": null,
+          "minGP": 19.0,
+          "pCal": 0.51,
+          "marginVar": 262.7,
+          "marginStd": 16.2,
+          "_features": {
+            "dTS": 0.006099999999999883,
+            "dTO": 0.13698749999999998,
+            "dORR": -0.008287500000000059,
+            "dDEF": -5.285000000000011,
+            "avgPace": 97.9439375
+          },
+          "_marginFeatures": {
+            "dTS": 0.006,
+            "dTO": -0.1342,
+            "dORR": -0.0081,
+            "dDEF": -5.1761,
+            "hca": 1.0,
+            "_baseline": 1.8324,
+            "_pace": 0.9794
+          },
+          "kalmanAdj": {
+            "home": 2.12,
+            "away": -1.212,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": 0.88,
+            "strength": 0.5,
+            "home": "lineup +1.5 pts (out: Dereck Lively II, Sergio de Larrea, Tobi Lawal, Caleb Martin)",
+            "away": "lineup -0.3 pts (out: Mitchell Robinson)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -1.495,
+              "DEF": 0.8
+            },
+            "home": {
+              "OFF": -0.165,
+              "DEF": -0.335,
+              "TS": -0.0063,
+              "TO": 0.1377,
+              "ORR": -0.0002
+            }
+          },
+          "stakeUnits": 2,
+          "trends": {
+            "away": "ATS +/- -0.3 \u00b7 Over 35.0% \u00b7 Under 65.0% \u00b7 O/U +/- -6.1",
+            "home": "ATS +/- 3.7 \u00b7 Over 36.8% \u00b7 Under 63.2% \u00b7 O/U +/- -4.0"
+          },
+          "b2bNote": "Boston Celtics: B2B: OFF -1.5, DEF +0.8"
+        },
+        {
+          "away": "New Orleans Pelicans",
+          "home": "Sacramento Kings",
+          "line": 2.5,
+          "total": 228.5,
+          "startTimeUTC": "2026-12-01T03:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -148,
+          "home_ml": 126,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
+          "aS": 107.4,
+          "hS": 109.7,
+          "pT": 217.1,
+          "margin": 4.8,
+          "sDiff": 4.8,
+          "tDiff": -4.0,
+          "sPick": "Sacramento Kings +2.5",
+          "sConf": "elite",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: Zach LaVine (out/star)",
+          "pHomeCover": 0.616,
+          "pAwayCover": 0.384,
+          "pOver": 0.407,
+          "pUnder": 0.593,
+          "pCover": 0.616,
+          "pOU": null,
+          "minGP": 19.0,
+          "pCal": 0.507,
+          "marginVar": 263.2,
+          "marginStd": 16.2,
+          "_features": {
+            "dTS": -0.008975000000000066,
+            "dTO": -0.09909999999999998,
+            "dORR": -0.016700000000000048,
+            "dDEF": 0.3499999999999943,
+            "avgPace": 99.928875
+          },
+          "_marginFeatures": {
+            "dTS": -0.009,
+            "dTO": 0.099,
+            "dORR": -0.0167,
+            "dDEF": 0.3498,
+            "hca": 1.0,
+            "_baseline": -3.9802,
+            "_pace": 0.9993
+          },
+          "kalmanAdj": {
+            "home": 0.764,
+            "away": -3.947,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": -0.71,
+            "strength": 0.5,
+            "home": "lineup -2.5 pts (out: Zach LaVine, Maxime Raynaud)",
+            "away": "lineup -1.1 pts (out: Dejounte Murray, Bennedict Mathurin)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -1.5,
+              "DEF": 0.8
+            },
+            "home": {
+              "OFF": -1.605,
+              "DEF": 0.63,
+              "TS": -0.0107,
+              "TO": -0.1606,
+              "ORR": 0.0037
+            }
+          },
+          "stakeUnits": 1,
+          "trends": {
+            "away": "ATS +/- -2.5 \u00b7 Over 52.4% \u00b7 Under 47.6% \u00b7 O/U +/- 2.9",
+            "home": "ATS +/- -3.1 \u00b7 Over 52.6% \u00b7 Under 47.4% \u00b7 O/U +/- -1.6"
+          },
+          "b2bNote": "New Orleans Pelicans: B2B: OFF -1.5, DEF +0.8 | Sacramento Kings: B2B: OFF -1.5, DEF +0.8"
+        }
+      ],
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         27-38-0   (41.5%)   [graded 65]\n  Elite:       27-38-0   (41.5%)   [graded 65]\n\nFAV/DOG (Spread)\n  Favorites:   16-23-0   (41.0%)   [graded 39]\n  Underdogs:   11-15-0   (42.3%)   [graded 26]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "11/30/2026, 08:47:35 AM"
     }
   ],
   "weights": {
@@ -24995,5 +25641,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 244.9
+  "residualVar": 243.3
 }
