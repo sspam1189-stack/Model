@@ -362,9 +362,11 @@ function nbasOpposedBadge() {
 //       same team, and its moneyline is never taken when anything is against it.
 //     - LEAN: one non-dog system, unopposed.  PASS: everything else.
 //   Overs / unders
-//     - PLAY unless a carded system is on the other side; then only the side
-//       that clearly outnumbers the other is a play.
+//     - PLAY when two or more systems agree (2026-11-30: one unopposed system
+//       is a LEAN, as on sides); when opposed, only the side that clearly
+//       outnumbers the other is a play.
 const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
+const NBAS_TOTALS_TWO_FROM = '20261130';
 function nbasVerdicts(plays) {
   const games = {};
   plays.forEach(p => {
@@ -385,7 +387,15 @@ function nbasVerdicts(plays) {
       if (m > 0) {
         if (n >= 2 && n > m && (total || nonDog >= 1)) { kind = 'play'; why = `${n} systems against ${m}`; }
         else { kind = 'pass'; why = n === m ? 'systems split evenly' : (n > m ? 'opposed, not a clear majority' : 'more systems on the other side'); }
-      } else if (total) { kind = 'play'; why = n >= 2 ? `${n} systems agree` : 'unopposed'; }
+      } else if (total) {
+        // a total needs two systems as well (user, 2026-11-30)
+        // Days before the change keep the rule they were called under, so the
+        // tracked record is what the card actually said.
+        const old = String(x.plays[0].date || '') < NBAS_TOTALS_TWO_FROM;
+        if (n >= 2) { kind = 'play'; why = `${n} systems agree`; }
+        else if (old) { kind = 'play'; why = 'unopposed'; }
+        else { kind = 'lean'; why = 'one system'; }
+      }
       else if (n >= 2 && nonDog >= 1) { kind = 'play'; why = `${n} systems agree`; }
       else if (nonDog === 0) { kind = 'pass'; why = 'dog system needs a second system on the same team'; }
       else { kind = 'lean'; why = 'one system'; }
