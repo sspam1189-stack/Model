@@ -24947,7 +24947,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.05255589159166739
+        "edgeShrink": 0.05158466606520521
       },
       "weightsNext": {
         "wOFF": 1,
@@ -24969,7 +24969,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.05255589159166739
+        "edgeShrink": 0.05158466606520521
       },
       "games": [
         {
@@ -25040,7 +25040,9 @@
           "trends": {
             "away": "ATS +/- -1.2 \u00b7 Over 35.0% \u00b7 Under 65.0% \u00b7 O/U +/- -2.0",
             "home": "ATS +/- -6.8 \u00b7 Over 44.4% \u00b7 Under 55.6% \u00b7 O/U +/- -4.1"
-          }
+          },
+          "awayScore": 103.0,
+          "homeScore": 115.0
         },
         {
           "away": "Denver Nuggets",
@@ -25128,7 +25130,10 @@
             "away": "ATS +/- -4.2 \u00b7 Over 38.9% \u00b7 Under 61.1% \u00b7 O/U +/- -1.0",
             "home": "ATS +/- 2.0 \u00b7 Over 47.4% \u00b7 Under 52.6% \u00b7 O/U +/- -0.8"
           },
-          "b2bNote": "Denver Nuggets: B2B: OFF -1.5, DEF +0.8 | Detroit Pistons: B2B: OFF -1.5, DEF +0.8"
+          "b2bNote": "Denver Nuggets: B2B: OFF -1.5, DEF +0.8 | Detroit Pistons: B2B: OFF -1.5, DEF +0.8",
+          "awayScore": 99.0,
+          "homeScore": 112.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Oklahoma City Thunder",
@@ -25473,13 +25478,13 @@
           "away": "New Orleans Pelicans",
           "home": "Sacramento Kings",
           "line": 1.5,
-          "total": 230.5,
+          "total": 232.5,
           "startTimeUTC": "2026-12-01T03:10:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": -124,
           "home_ml": 106,
-          "over_ml": -115,
-          "under_ml": -105,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -115,
           "spread_price_home": -105,
           "aS": 109.6,
@@ -25487,7 +25492,7 @@
           "pT": 218.1,
           "margin": 0.4,
           "sDiff": 0.4,
-          "tDiff": -5.1,
+          "tDiff": -7.1,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -25495,14 +25500,14 @@
           "injuryNote": "Away: Herbert Jones (out/starter), Yves Missi (out/bench), Trey Murphy III (out/star) | Home: Zach LaVine (out/star)",
           "pHomeCover": 0.51,
           "pAwayCover": 0.49,
-          "pOver": 0.382,
-          "pUnder": 0.618,
+          "pOver": 0.338,
+          "pUnder": 0.662,
           "pCover": null,
           "pOU": null,
           "minGP": 19.0,
           "pCal": 0.501,
-          "marginVar": 264.3,
-          "marginStd": 16.3,
+          "marginVar": 263.4,
+          "marginStd": 16.2,
           "_features": {
             "dTS": -0.030275000000000052,
             "dTO": -0.2753,
@@ -25532,7 +25537,7 @@
             "homeMargin": -1.91,
             "strength": 0.5,
             "home": "lineup -2.5 pts (out: Zach LaVine, Maxime Raynaud)",
-            "away": "lineup +1.3 pts (out: Trey Murphy III, Dejounte Murray, Yves Missi, Bennedict Mathurin)"
+            "away": "lineup +1.3 pts (out: Trey Murphy III, Dejounte Murray, Yves Missi, Herbert Jones)"
           },
           "_adjDeltas": {
             "away": {
@@ -25557,8 +25562,8 @@
           "b2bNote": "New Orleans Pelicans: B2B: OFF -1.5, DEF +0.8 | Sacramento Kings: B2B: OFF -1.5, DEF +0.8"
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         23-40-0   (36.5%)   [graded 63]\n  Elite:       23-40-0   (36.5%)   [graded 63]\n\nFAV/DOG (Spread)\n  Favorites:   10-22-0   (31.2%)   [graded 32]\n  Underdogs:   13-18-0   (41.9%)   [graded 31]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "11/30/2026, 06:46:11 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         23-41-0   (35.9%)   [graded 64]\n  Elite:       23-41-0   (35.9%)   [graded 64]\n\nFAV/DOG (Spread)\n  Favorites:   10-22-0   (31.2%)   [graded 32]\n  Underdogs:   13-19-0   (40.6%)   [graded 32]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "11/30/2026, 08:31:13 PM"
     }
   ],
   "weights": {
@@ -25591,5 +25596,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 242.4
+  "residualVar": 241.4
 }
