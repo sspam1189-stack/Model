@@ -25435,12 +25435,15 @@
             "side0": "home",
             "at0": "2026-12-01T08:47:49-06:00",
             "lineLast": -2.5,
-            "atLast": "2026-12-01T18:47:46-06:00",
+            "atLast": "2026-12-01T20:32:41-06:00",
             "flagLine": -2.5,
             "flagEdge": 3.3,
             "flagSide": "home",
             "flagAt": "2026-12-01T16:48:02-06:00"
-          }
+          },
+          "awayScore": 124.0,
+          "homeScore": 107.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Memphis Grizzlies",
@@ -25516,8 +25519,11 @@
             "flagSide": "away",
             "flagAt": "2026-12-01T08:47:49-06:00",
             "lineLast": -4.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
-          }
+            "atLast": "2026-12-01T20:32:41-06:00"
+          },
+          "awayScore": 97.0,
+          "homeScore": 103.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Atlanta Hawks",
@@ -25588,7 +25594,7 @@
             "side0": "away",
             "at0": "2026-12-01T08:47:49-06:00",
             "lineLast": -3.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
+            "atLast": "2026-12-01T20:32:41-06:00"
           }
         },
         {
@@ -25660,7 +25666,7 @@
             "side0": "home",
             "at0": "2026-12-01T08:47:49-06:00",
             "lineLast": 8.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
+            "atLast": "2026-12-01T20:32:41-06:00"
           }
         },
         {
@@ -25739,7 +25745,7 @@
             "side0": "home",
             "at0": "2026-12-01T08:47:49-06:00",
             "lineLast": -5.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
+            "atLast": "2026-12-01T20:32:41-06:00"
           }
         },
         {
@@ -25811,28 +25817,28 @@
             "side0": "away",
             "at0": "2026-12-01T08:47:49-06:00",
             "lineLast": -6.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
+            "atLast": "2026-12-01T20:32:41-06:00"
           }
         },
         {
           "away": "Utah Jazz",
           "home": "Golden State Warriors",
           "line": -4.5,
-          "total": 215.5,
+          "total": 216.5,
           "startTimeUTC": "2026-12-02T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 154,
-          "home_ml": -184,
-          "over_ml": -106,
-          "under_ml": -114,
-          "spread_price_away": -112,
-          "spread_price_home": -108,
+          "away_ml": 164,
+          "home_ml": -198,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
           "aS": 107.1,
           "hS": 111.6,
           "pT": 218.7,
           "margin": 0.0,
           "sDiff": 0.0,
-          "tDiff": 3.5,
+          "tDiff": 2.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -25840,13 +25846,13 @@
           "injuryNote": "Away: Svi Mykhailiuk (out/bench)",
           "pHomeCover": 0.5,
           "pAwayCover": 0.5,
-          "pOver": 0.593,
-          "pUnder": 0.407,
+          "pOver": 0.567,
+          "pUnder": 0.433,
           "pCover": null,
           "pOU": null,
           "minGP": 20,
           "pCal": 0.5,
-          "marginVar": 199.4,
+          "marginVar": 200.0,
           "marginStd": 14.1,
           "_features": {
             "dTS": -0.0033000000000000806,
@@ -25883,42 +25889,42 @@
             "side0": "home",
             "at0": "2026-12-01T08:47:49-06:00",
             "lineLast": -4.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
+            "atLast": "2026-12-01T20:32:41-06:00"
           }
         },
         {
           "away": "Minnesota Timberwolves",
           "home": "Portland Trail Blazers",
-          "line": -2.5,
-          "total": 217.5,
+          "line": -4.5,
+          "total": 219.5,
           "startTimeUTC": "2026-12-02T04:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 118,
-          "home_ml": -138,
-          "over_ml": -106,
-          "under_ml": -114,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
+          "away_ml": 142,
+          "home_ml": -168,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -114,
+          "spread_price_home": -106,
           "aS": 110.3,
           "hS": 112.8,
           "pT": 223.1,
-          "margin": 0.0,
-          "sDiff": 0.0,
-          "tDiff": 5.8,
+          "margin": -2.0,
+          "sDiff": 2.0,
+          "tDiff": 3.8,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: LaMelo Ball (out/starter) | Home: Damian Lillard (out/starter)",
-          "pHomeCover": 0.5,
-          "pAwayCover": 0.5,
-          "pOver": 0.651,
-          "pUnder": 0.349,
+          "pHomeCover": 0.444,
+          "pAwayCover": 0.556,
+          "pOver": 0.601,
+          "pUnder": 0.399,
           "pCover": null,
           "pOU": null,
           "minGP": 20,
           "pCal": 0.5,
-          "marginVar": 201.8,
+          "marginVar": 202.4,
           "marginStd": 14.2,
           "_features": {
             "dTS": -0.006300000000000083,
@@ -25954,13 +25960,13 @@
             "edge0": -0.1,
             "side0": "away",
             "at0": "2026-12-01T08:47:49-06:00",
-            "lineLast": -2.5,
-            "atLast": "2026-12-01T18:47:46-06:00"
+            "lineLast": -4.5,
+            "atLast": "2026-12-01T20:32:41-06:00"
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         24-17-0   (58.5%)   [graded 41]\n  Elite:       24-17-0   (58.5%)   [graded 41]\n\nFAV/DOG (Spread)\n  Favorites:   10-6-0   (62.5%)   [graded 16]\n  Underdogs:   14-11-0   (56.0%)   [graded 25]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/01/2026, 06:47:46 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         24-19-0   (55.8%)   [graded 43]\n  Elite:       24-19-0   (55.8%)   [graded 43]\n\nFAV/DOG (Spread)\n  Favorites:   10-7-0   (58.8%)   [graded 17]\n  Underdogs:   14-12-0   (53.8%)   [graded 26]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/01/2026, 08:32:41 PM"
     }
   ],
   "weights": {
@@ -25992,5 +25998,5 @@
     "hca": 0.2,
     "constant": 4.0
   },
-  "residualVar": 199.0
+  "residualVar": 199.6
 }

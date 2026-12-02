@@ -25680,7 +25680,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.041405539367907654
+        "edgeShrink": 0.034277471139017586
       },
       "weightsNext": {
         "wOFF": 1,
@@ -25702,7 +25702,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.041405539367907654
+        "edgeShrink": 0.034277471139017586
       },
       "games": [
         {
@@ -25783,7 +25783,10 @@
           "trends": {
             "away": "ATS +/- -1.2 \u00b7 Over 40.0% \u00b7 Under 60.0% \u00b7 O/U +/- -4.0",
             "home": "ATS +/- -1.9 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- 2.7"
-          }
+          },
+          "awayScore": 124.0,
+          "homeScore": 107.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Memphis Grizzlies",
@@ -25870,7 +25873,10 @@
           "trends": {
             "away": "ATS +/- 7.5 \u00b7 Over 52.4% \u00b7 Under 47.6% \u00b7 O/U +/- -1.0",
             "home": "ATS +/- -1.2 \u00b7 Over 52.4% \u00b7 Under 47.6% \u00b7 O/U +/- -2.2"
-          }
+          },
+          "awayScore": 97.0,
+          "homeScore": 103.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Atlanta Hawks",
@@ -26196,21 +26202,21 @@
           "away": "Utah Jazz",
           "home": "Golden State Warriors",
           "line": -4.5,
-          "total": 215.5,
+          "total": 216.5,
           "startTimeUTC": "2026-12-02T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 154,
-          "home_ml": -184,
-          "over_ml": -106,
-          "under_ml": -114,
-          "spread_price_away": -112,
-          "spread_price_home": -108,
+          "away_ml": 164,
+          "home_ml": -198,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
           "aS": 110.6,
           "hS": 110.6,
           "pT": 221.2,
           "margin": -4.5,
           "sDiff": 4.5,
-          "tDiff": 2.2,
+          "tDiff": 1.2,
           "sPick": "Utah Jazz +4.5",
           "sConf": "elite",
           "oPick": "PASS",
@@ -26218,13 +26224,13 @@
           "injuryNote": "Away: Svi Mykhailiuk (out/bench)",
           "pHomeCover": 0.39,
           "pAwayCover": 0.61,
-          "pOver": 0.552,
-          "pUnder": 0.448,
+          "pOver": 0.528,
+          "pUnder": 0.472,
           "pCover": 0.61,
           "pOU": null,
           "minGP": 20.0,
-          "pCal": 0.505,
-          "marginVar": 259.6,
+          "pCal": 0.504,
+          "marginVar": 260.3,
           "marginStd": 16.1,
           "_features": {
             "dTS": 0.007112499999999966,
@@ -26275,37 +26281,37 @@
         {
           "away": "Minnesota Timberwolves",
           "home": "Portland Trail Blazers",
-          "line": -2.5,
-          "total": 217.5,
+          "line": -4.5,
+          "total": 219.5,
           "startTimeUTC": "2026-12-02T04:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 118,
-          "home_ml": -138,
-          "over_ml": -106,
-          "under_ml": -114,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
+          "away_ml": 142,
+          "home_ml": -168,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -114,
+          "spread_price_home": -106,
           "aS": 114.4,
           "hS": 113.9,
           "pT": 228.3,
-          "margin": -3.0,
-          "sDiff": 3.0,
-          "tDiff": 2.6,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": -5.0,
+          "sDiff": 5.0,
+          "tDiff": 0.6,
+          "sPick": "Minnesota Timberwolves +4.5",
+          "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: LaMelo Ball (out/starter) | Home: Damian Lillard (out/starter)",
-          "pHomeCover": 0.427,
-          "pAwayCover": 0.573,
-          "pOver": 0.561,
-          "pUnder": 0.439,
-          "pCover": null,
+          "pHomeCover": 0.379,
+          "pAwayCover": 0.621,
+          "pOver": 0.514,
+          "pUnder": 0.486,
+          "pCover": 0.621,
           "pOU": null,
           "minGP": 20.0,
-          "pCal": 0.503,
-          "marginVar": 263.6,
-          "marginStd": 16.2,
+          "pCal": 0.504,
+          "marginVar": 264.2,
+          "marginStd": 16.3,
           "_features": {
             "dTS": -0.024600000000000066,
             "dTO": 0.33430000000000004,
@@ -26353,14 +26359,15 @@
               "ORR": -0.0025
             }
           },
+          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- 6.9 \u00b7 Over 38.1% \u00b7 Under 61.9% \u00b7 O/U +/- -5.5",
             "home": "ATS +/- 4.5 \u00b7 Over 40.0% \u00b7 Under 60.0% \u00b7 O/U +/- -2.1"
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         27-41-0   (39.7%)   [graded 68]\n  Elite:       27-41-0   (39.7%)   [graded 68]\n\nFAV/DOG (Spread)\n  Favorites:   16-24-0   (40.0%)   [graded 40]\n  Underdogs:   11-17-0   (39.3%)   [graded 28]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/01/2026, 06:47:25 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         27-43-0   (38.6%)   [graded 70]\n  Elite:       27-43-0   (38.6%)   [graded 70]\n\nFAV/DOG (Spread)\n  Favorites:   16-25-0   (39.0%)   [graded 41]\n  Underdogs:   11-18-0   (37.9%)   [graded 29]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/01/2026, 08:32:18 PM"
     }
   ],
   "weights": {
@@ -26393,5 +26400,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 242.8
+  "residualVar": 243.5
 }
