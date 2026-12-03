@@ -4,7 +4,7 @@
  "description": "Forward record for the pre-registered NBA situational systems. Seven candidates are CARDED (bet) and the model reference is SHADOW (graded, never bet); the carding decision was taken at registry freeze on in-sample evidence, without waiting for the promotion gate, and the five known-junk controls that would have served as the null were dropped the same day. The 2025-26 backtest lives in backtest_history and is held out of the live record on purpose: it is the claim being tested, not evidence for it.",
  "registry_frozen": "2026-09-02",
  "promotion_min_plays": 25,
- "generated": "2026-12-03T02:33:02Z",
+ "generated": "2026-12-03T14:47:38Z",
  "backtest_history": {
   "elite_dog_ml": {
    "w": 54,
@@ -44900,9 +44900,9 @@
    "conv_price": 209,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 1.98,
+   "book_profit": 1.98,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -44921,9 +44921,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -44942,9 +44942,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-03T00:40:00.000+00:00"
   },
   {
@@ -44963,9 +44963,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-03T00:40:00.000+00:00"
   },
   {
@@ -44984,9 +44984,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-03T00:40:00.000+00:00"
   },
   {
@@ -45005,9 +45005,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45026,9 +45026,9 @@
    "book_price": -105,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45048,9 +45048,9 @@
    "conv_price": 143,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
   },
   {
@@ -45069,9 +45069,9 @@
    "book_price": -105,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
   },
   {
@@ -45090,9 +45090,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T03:40:00.000+00:00"
   },
   {
@@ -45111,9 +45111,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45132,9 +45132,9 @@
    "book_price": -108,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45153,9 +45153,9 @@
    "book_price": -118,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45238,9 +45238,9 @@
    "book_price": -104,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9615,
+   "book_profit": 0.9615,
    "startTimeUTC": "2026-12-03T02:10:00.000+00:00"
   },
   {
@@ -45259,9 +45259,9 @@
    "book_price": -104,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45280,9 +45280,9 @@
    "book_price": -105,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T00:40:00.000+00:00"
   },
   {
@@ -45301,9 +45301,9 @@
    "book_price": -104,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9615,
+   "book_profit": 0.9615,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45322,9 +45322,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
   },
   {
@@ -45343,9 +45343,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T02:10:00.000+00:00"
   },
   {
@@ -45364,9 +45364,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9434,
+   "book_profit": 0.9434,
    "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
   },
   {
@@ -45385,9 +45385,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9434,
+   "book_profit": 0.9434,
    "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
   },
   {
@@ -45406,9 +45406,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45448,9 +45448,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45469,9 +45469,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45490,9 +45490,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45511,9 +45511,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45532,9 +45532,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45553,9 +45553,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
   },
   {
@@ -45574,9 +45574,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45595,9 +45595,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45616,9 +45616,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45637,9 +45637,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-03T00:40:00.000+00:00"
   },
   {
@@ -45658,9 +45658,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45679,9 +45679,9 @@
    "book_price": -104,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45700,9 +45700,9 @@
    "book_price": -104,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
   },
   {
@@ -45721,9 +45721,9 @@
    "book_price": -118,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-03T02:10:00.000+00:00"
   },
   {
@@ -45742,10 +45742,115 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
+   "startTimeUTC": "2026-12-03T03:40:00.000+00:00"
+  },
+  {
+   "date": "20261203",
+   "system": "juiced_side_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Chicago Bulls +4.5",
+   "team": "Chicago Bulls",
+   "game": "Cleveland Cavaliers @ Chicago Bulls",
+   "away": "Cleveland Cavaliers",
+   "home": "Chicago Bulls",
+   "line": 4.5,
+   "price": -118,
+   "book_price": -118,
+   "stake": 1.0,
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
-   "startTimeUTC": "2026-12-03T03:40:00.000+00:00"
+   "startTimeUTC": "2026-12-04T01:10:00.000+00:00"
+  },
+  {
+   "date": "20261203",
+   "system": "juiced_side_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Washington Wizards +10.5",
+   "team": "Washington Wizards",
+   "game": "Washington Wizards @ Miami Heat",
+   "away": "Washington Wizards",
+   "home": "Miami Heat",
+   "line": 10.5,
+   "price": -115,
+   "book_price": -115,
+   "stake": 1.0,
+   "status": "card",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-04T00:40:00.000+00:00"
+  },
+  {
+   "date": "20261203",
+   "system": "unlucky_team_ats",
+   "tier": "watch",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Portland Trail Blazers -10.5",
+   "team": "Portland Trail Blazers",
+   "game": "Utah Jazz @ Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "home": "Portland Trail Blazers",
+   "line": -10.5,
+   "price": -110,
+   "book_price": -110,
+   "stake": 1.0,
+   "status": "shadow",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-04T03:10:00.000+00:00"
+  },
+  {
+   "date": "20261203",
+   "system": "fade_fs_only_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Washington Wizards +10.5",
+   "team": "Washington Wizards",
+   "game": "Washington Wizards @ Miami Heat",
+   "away": "Washington Wizards",
+   "home": "Miami Heat",
+   "line": 10.5,
+   "price": -115,
+   "book_price": -115,
+   "stake": 1.0,
+   "status": "card",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-04T00:40:00.000+00:00"
+  },
+  {
+   "date": "20261203",
+   "system": "fade_fs_only_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Portland Trail Blazers -10.5",
+   "team": "Portland Trail Blazers",
+   "game": "Utah Jazz @ Portland Trail Blazers",
+   "away": "Utah Jazz",
+   "home": "Portland Trail Blazers",
+   "line": -10.5,
+   "price": -110,
+   "book_price": -110,
+   "stake": 1.0,
+   "status": "card",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-04T03:10:00.000+00:00"
   }
  ]
 }
