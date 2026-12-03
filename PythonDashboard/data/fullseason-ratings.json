@@ -26046,89 +26046,6 @@
       },
       "games": [
         {
-          "away": "Denver Nuggets",
-          "home": "Philadelphia 76ers",
-          "line": 8.5,
-          "total": 227.5,
-          "startTimeUTC": "2026-12-03T00:10:00.000+00:00",
-          "_book": "FanDuel",
-          "away_ml": -295,
-          "home_ml": 240,
-          "over_ml": -115,
-          "under_ml": -105,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
-          "aS": 114.3,
-          "hS": 107.5,
-          "pT": 221.8,
-          "margin": 1.7,
-          "sDiff": 1.7,
-          "tDiff": -6.7,
-          "sPick": "PASS",
-          "sConf": "low",
-          "oPick": "PASS",
-          "oConf": "low",
-          "injuryNote": "Home: LeBron James (out/star), Dean Wade (out/bench), Jaylen Brown (out/star), Joel Embiid (out/starter)",
-          "pHomeCover": 0.548,
-          "pAwayCover": 0.452,
-          "pOver": 0.325,
-          "pUnder": 0.675,
-          "pCover": null,
-          "pOU": null,
-          "minGP": 19,
-          "pCal": 0.5,
-          "marginVar": 198.1,
-          "marginStd": 14.1,
-          "_features": {
-            "dTS": 0.000200000000000089,
-            "dTO": -0.013950000000000018,
-            "dORR": -0.02429999999999999,
-            "dDEF": 0.46999999999999886,
-            "avgPace": 100.39
-          },
-          "_marginFeatures": {
-            "dTS": 0.0002,
-            "dTO": 0.014,
-            "dORR": -0.0244,
-            "dDEF": 0.4718,
-            "hca": 1.0,
-            "_baseline": -8.764,
-            "_pace": 1.0039
-          },
-          "kalmanAdj": {
-            "home": -0.747,
-            "away": -0.871,
-            "scale": 0.0
-          },
-          "h2hAdj": 0,
-          "h2hGames": 0,
-          "h2hRecord": null,
-          "h2hNote": null,
-          "_adjDeltas": {
-            "home": {
-              "OFF": -1.5,
-              "DEF": 0.8
-            }
-          },
-          "trends": {
-            "away": "ATS +/- -4.4 \u00b7 Over 36.8% \u00b7 Under 63.2% \u00b7 O/U +/- -1.4",
-            "home": "ATS +/- -1.0 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -3.3"
-          },
-          "b2bNote": "Philadelphia 76ers: B2B: OFF -1.5, DEF +0.8",
-          "lv": {
-            "line0": 6.5,
-            "edge0": 6.0,
-            "side0": "home",
-            "at0": "2026-12-02T08:48:02-06:00",
-            "flagLine": 6.5,
-            "flagEdge": 6.0,
-            "flagSide": "home",
-            "flagAt": "2026-12-02T08:48:02-06:00",
-            "lineLast": 8.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
-          }
-        },
-        {
           "away": "Memphis Grizzlies",
           "home": "Detroit Pistons",
           "line": -3.5,
@@ -26208,8 +26125,93 @@
             "flagSide": "away",
             "flagAt": "2026-12-02T08:48:02-06:00",
             "lineLast": -3.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
+        },
+        {
+          "away": "Denver Nuggets",
+          "home": "Philadelphia 76ers",
+          "line": 8.5,
+          "total": 227.5,
+          "startTimeUTC": "2026-12-03T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -295,
+          "home_ml": 240,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
+          "aS": 114.3,
+          "hS": 107.5,
+          "pT": 221.8,
+          "margin": 1.7,
+          "sDiff": 1.7,
+          "tDiff": -6.7,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: LeBron James (out/star), Dean Wade (out/bench), Jaylen Brown (out/star), Joel Embiid (out/starter)",
+          "pHomeCover": 0.548,
+          "pAwayCover": 0.452,
+          "pOver": 0.325,
+          "pUnder": 0.675,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 19,
+          "pCal": 0.5,
+          "marginVar": 198.1,
+          "marginStd": 14.1,
+          "_features": {
+            "dTS": 0.000200000000000089,
+            "dTO": -0.013950000000000018,
+            "dORR": -0.02429999999999999,
+            "dDEF": 0.46999999999999886,
+            "avgPace": 100.39
+          },
+          "_marginFeatures": {
+            "dTS": 0.0002,
+            "dTO": 0.014,
+            "dORR": -0.0244,
+            "dDEF": 0.4718,
+            "hca": 1.0,
+            "_baseline": -8.764,
+            "_pace": 1.0039
+          },
+          "kalmanAdj": {
+            "home": -0.747,
+            "away": -0.871,
+            "scale": 0.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "_adjDeltas": {
+            "home": {
+              "OFF": -1.5,
+              "DEF": 0.8
+            }
+          },
+          "trends": {
+            "away": "ATS +/- -4.4 \u00b7 Over 36.8% \u00b7 Under 63.2% \u00b7 O/U +/- -1.4",
+            "home": "ATS +/- -1.0 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -3.3"
+          },
+          "b2bNote": "Philadelphia 76ers: B2B: OFF -1.5, DEF +0.8",
+          "lv": {
+            "line0": 6.5,
+            "edge0": 6.0,
+            "side0": "home",
+            "at0": "2026-12-02T08:48:02-06:00",
+            "flagLine": 6.5,
+            "flagEdge": 6.0,
+            "flagSide": "home",
+            "flagAt": "2026-12-02T08:48:02-06:00",
+            "lineLast": 8.5,
+            "atLast": "2026-12-02T20:32:59-06:00"
+          },
+          "awayScore": 103.0,
+          "homeScore": 119.0
         },
         {
           "away": "Charlotte Hornets",
@@ -26280,7 +26282,7 @@
             "side0": "home",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": -12.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
@@ -26352,7 +26354,7 @@
             "side0": "home",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": -11.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
@@ -26432,7 +26434,7 @@
             "side0": "home",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": 5.5,
-            "atLast": "2026-12-02T18:47:58-06:00",
+            "atLast": "2026-12-02T20:32:59-06:00",
             "flagLine": 7.5,
             "flagEdge": 3.5,
             "flagSide": "home",
@@ -26519,7 +26521,7 @@
             "side0": "home",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": -6.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
@@ -26596,7 +26598,7 @@
             "flagSide": "home",
             "flagAt": "2026-12-02T08:48:02-06:00",
             "lineLast": -1.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
@@ -26668,7 +26670,7 @@
             "side0": "away",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": 8.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
@@ -26747,7 +26749,7 @@
             "side0": "away",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": -16.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
@@ -26826,43 +26828,43 @@
             "side0": "home",
             "at0": "2026-12-02T08:48:02-06:00",
             "lineLast": -9.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         },
         {
           "away": "Minnesota Timberwolves",
           "home": "LA Clippers",
-          "line": 4.5,
-          "total": 216.5,
+          "line": 3.5,
+          "total": 219.5,
           "startTimeUTC": "2026-12-03T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -184,
-          "home_ml": 154,
-          "over_ml": -108,
-          "under_ml": -112,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
-          "aS": 113.9,
-          "hS": 104.8,
-          "pT": 218.7,
-          "margin": -4.6,
-          "sDiff": 4.6,
-          "tDiff": 3.9,
-          "sPick": "Minnesota Timberwolves -4.5",
+          "away_ml": -172,
+          "home_ml": 144,
+          "over_ml": -106,
+          "under_ml": -114,
+          "spread_price_away": -114,
+          "spread_price_home": -106,
+          "aS": 114.0,
+          "hS": 105.1,
+          "pT": 219.1,
+          "margin": -5.4,
+          "sDiff": 5.4,
+          "tDiff": 1.1,
+          "sPick": "Minnesota Timberwolves -3.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: LaMelo Ball (out/starter)",
-          "pHomeCover": 0.372,
-          "pAwayCover": 0.628,
-          "pOver": 0.604,
-          "pUnder": 0.396,
-          "pCover": 0.628,
+          "injuryNote": "Away: Rudy Gobert (out/starter), LaMelo Ball (out/starter) | Home: Rui Hachimura (out/star)",
+          "pHomeCover": 0.352,
+          "pAwayCover": 0.648,
+          "pOver": 0.529,
+          "pUnder": 0.471,
+          "pCover": 0.648,
           "pOU": null,
           "minGP": 20,
           "pCal": 0.5,
-          "marginVar": 199.9,
-          "marginStd": 14.1,
+          "marginVar": 201.1,
+          "marginStd": 14.2,
           "_features": {
             "dTS": -0.012500000000000067,
             "dTO": -0.0007999999999999952,
@@ -26876,7 +26878,7 @@
             "dORR": -0.0379,
             "dDEF": -7.8803,
             "hca": 1.0,
-            "_baseline": -2.7282,
+            "_baseline": -2.5761,
             "_pace": 1.0142
           },
           "kalmanAdj": {
@@ -26909,13 +26911,13 @@
             "flagEdge": -3.8,
             "flagSide": "away",
             "flagAt": "2026-12-02T08:48:02-06:00",
-            "lineLast": 4.5,
-            "atLast": "2026-12-02T18:47:58-06:00"
+            "lineLast": 3.5,
+            "atLast": "2026-12-02T20:32:59-06:00"
           }
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         24-19-0   (55.8%)   [graded 43]\n  Elite:       24-19-0   (55.8%)   [graded 43]\n\nFAV/DOG (Spread)\n  Favorites:   10-7-0   (58.8%)   [graded 17]\n  Underdogs:   14-12-0   (53.8%)   [graded 26]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/02/2026, 06:47:58 PM"
+      "ranAt": "12/02/2026, 08:32:59 PM"
     }
   ],
   "weights": {
@@ -26947,5 +26949,5 @@
     "hca": 0.2,
     "constant": 4.0
   },
-  "residualVar": 197.9
+  "residualVar": 199.1
 }
