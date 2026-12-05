@@ -415,7 +415,7 @@ SYSTEMS = [
         # feed carried no spread prices before this season, so there is nothing
         # earlier to test it on, and the rule was written after seeing these
         # games.
-        "id": "juiced_side_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        "id": "juiced_side_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
         "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side",
         "name": (
             "Juiced side ATS"),
@@ -523,6 +523,8 @@ SYSTEMS = [
 ]
 
 BY_ID = {s["id"]: s for s in SYSTEMS}
+#: 2026-12-05 (user): Juiced side ATS moved CARD -> SHADOW (34-34 over its first
+#: two live weeks). Its carded plays stay carded in the ledger.
 #: 2026-12-05 (user, later the same day): Hot dog ML and ATS (elite_dog_*) moved
 #: CARD -> SHADOW. Their carded plays stay carded in the ledger.
 #: 2026-12-05 (user): every shadow system is carded again -- Blowout dog ML and
