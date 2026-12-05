@@ -142,7 +142,7 @@ def _rematch_dog(r):
 SYSTEMS = [
     # ---------------------------------------------------------------- CANDIDATES
     {
-        "id": "elite_dog_ml", "tier": "candidate", "status": CARD, "market": "h2h", "side": "TEAM",
+        "id": "elite_dog_ml", "tier": "watch", "status": SHADOW, "market": "h2h", "side": "TEAM",
         "label": ".650+ SU team as a dog -> ML",
         "name": (
             "Hot dog ML"),
@@ -196,7 +196,7 @@ SYSTEMS = [
         "test": _blowout_dog,
     },
     {
-        "id": "elite_dog_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        "id": "elite_dog_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
         "label": ".650+ SU team as a dog -> ATS",
         "name": (
             "Hot dog ATS"),
@@ -523,6 +523,8 @@ SYSTEMS = [
 ]
 
 BY_ID = {s["id"]: s for s in SYSTEMS}
+#: 2026-12-05 (user, later the same day): Hot dog ML and ATS (elite_dog_*) moved
+#: CARD -> SHADOW. Their carded plays stay carded in the ledger.
 #: 2026-12-05 (user): every shadow system is carded again -- Blowout dog ML and
 #: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
 #: 2026-11-25 (user): tier now simply follows status -- every CARD system is a
