@@ -366,7 +366,6 @@ function nbasOpposedBadge() {
 //       is a LEAN, as on sides); when opposed, only the side that clearly
 //       outnumbers the other is a play.
 const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
-const NBAS_TOTALS_TWO_FROM = '20261130';
 function nbasVerdicts(plays) {
   const games = {};
   plays.forEach(p => {
@@ -389,11 +388,9 @@ function nbasVerdicts(plays) {
         else { kind = 'pass'; why = n === m ? 'systems split evenly' : (n > m ? 'opposed, not a clear majority' : 'more systems on the other side'); }
       } else if (total) {
         // a total needs two systems as well (user, 2026-11-30)
-        // Days before the change keep the rule they were called under, so the
-        // tracked record is what the card actually said.
-        const old = String(x.plays[0].date || '') < NBAS_TOTALS_TWO_FROM;
+        // Applied to every tracked day, so the record never counts a
+        // one-system total (user, 2026-12-05).
         if (n >= 2) { kind = 'play'; why = `${n} systems agree`; }
-        else if (old) { kind = 'play'; why = 'unopposed'; }
         else { kind = 'lean'; why = 'one system'; }
       }
       else if (n >= 2 && nonDog >= 1) { kind = 'play'; why = `${n} systems agree`; }
