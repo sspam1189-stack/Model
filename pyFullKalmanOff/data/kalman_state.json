@@ -1,141 +1,127 @@
 {
   "teams": {
     "Atlanta Hawks": {
-      "adj_mean": 0.1315161010267033,
-      "adj_var": 8.218620824525235
+      "adj_mean": 0.6380552898278417,
+      "adj_var": 7.946490067526741
     },
     "Boston Celtics": {
       "adj_mean": 0.11811852872318468,
-      "adj_var": 7.820484199927829
+      "adj_var": 7.97048419992783
     },
     "Brooklyn Nets": {
       "adj_mean": -2.660031655530187,
-      "adj_var": 7.998305196204391
+      "adj_var": 8.14830519620439
     },
     "Charlotte Hornets": {
       "adj_mean": 0.690782023771243,
-      "adj_var": 8.449915311683178
+      "adj_var": 8.599915311683178
     },
     "Chicago Bulls": {
       "adj_mean": 3.70690787237951,
-      "adj_var": 8.012080796202696
+      "adj_var": 8.162080796202696
     },
     "Cleveland Cavaliers": {
       "adj_mean": -1.7033326467991614,
-      "adj_var": 7.92404222954517
+      "adj_var": 8.074042229545169
     },
     "Dallas Mavericks": {
-      "adj_mean": 0.0015702491913468508,
-      "adj_var": 8.20388409341209
+      "adj_mean": 0.19138213901828616,
+      "adj_var": 7.932793032381339
     },
     "Denver Nuggets": {
       "adj_mean": -0.9434853648591377,
-      "adj_var": 8.139456224779778
+      "adj_var": 8.289456224779778
     },
     "Detroit Pistons": {
       "adj_mean": -0.1651879656226249,
-      "adj_var": 7.9947259154034835
+      "adj_var": 8.144725915403484
     },
     "Golden State Warriors": {
       "adj_mean": -1.3067634910252424,
-      "adj_var": 8.269117340176775
+      "adj_var": 8.419117340176776
     },
     "Houston Rockets": {
       "adj_mean": 0.6753066171597064,
-      "adj_var": 8.016733460864694
+      "adj_var": 8.166733460864695
     },
     "Indiana Pacers": {
       "adj_mean": -0.03599074308373906,
-      "adj_var": 7.906063139099874
+      "adj_var": 8.056063139099875
     },
     "LA Clippers": {
       "adj_mean": -0.8896654263942279,
-      "adj_var": 7.911667300242484
+      "adj_var": 8.061667300242483
     },
     "Los Angeles Lakers": {
       "adj_mean": -1.3062986526556954,
-      "adj_var": 7.982065174067781
+      "adj_var": 8.132065174067781
     },
     "Memphis Grizzlies": {
       "adj_mean": -2.453656161077621,
-      "adj_var": 7.563537202975335
+      "adj_var": 7.713537202975336
     },
     "Miami Heat": {
       "adj_mean": 2.9254313485168097,
-      "adj_var": 8.057761202671239
+      "adj_var": 8.20776120267124
     },
     "Milwaukee Bucks": {
       "adj_mean": 1.0004822266724547,
-      "adj_var": 7.6245371970711595
+      "adj_var": 7.77453719707116
     },
     "Minnesota Timberwolves": {
       "adj_mean": 2.258204533140124,
-      "adj_var": 7.632706051267445
+      "adj_var": 7.7827060512674455
     },
     "New Orleans Pelicans": {
       "adj_mean": -3.387356236409441,
-      "adj_var": 7.688378641460104
+      "adj_var": 7.838378641460104
     },
     "New York Knicks": {
       "adj_mean": 0.22810749997989732,
-      "adj_var": 7.764415037493853
+      "adj_var": 7.914415037493853
     },
     "Oklahoma City Thunder": {
       "adj_mean": -1.2175088203961022,
-      "adj_var": 8.020139185186741
+      "adj_var": 8.170139185186741
     },
     "Orlando Magic": {
       "adj_mean": 1.854867610750949,
-      "adj_var": 8.365240702205023
+      "adj_var": 8.515240702205023
     },
     "Philadelphia 76ers": {
-      "adj_mean": 0.8944433101004166,
-      "adj_var": 7.7927669681931615
+      "adj_mean": 0.4141508202941483,
+      "adj_var": 7.563248873523365
     },
     "Phoenix Suns": {
       "adj_mean": 0.9202532686191484,
-      "adj_var": 7.879148791523713
+      "adj_var": 8.029148791523713
     },
     "Portland Trail Blazers": {
       "adj_mean": -0.347594140339728,
-      "adj_var": 7.687286436697749
+      "adj_var": 7.83728643669775
     },
     "Sacramento Kings": {
       "adj_mean": 0.13329897736873503,
-      "adj_var": 8.081196932558099
+      "adj_var": 8.231196932558099
     },
     "San Antonio Spurs": {
-      "adj_mean": 3.5996119416830687,
-      "adj_var": 7.627849340665495
+      "adj_mean": 3.4231276712836913,
+      "adj_var": 7.413815964352969
     },
     "Toronto Raptors": {
       "adj_mean": -2.4678193710527023,
-      "adj_var": 8.06610277585064
+      "adj_var": 8.21610277585064
     },
     "Utah Jazz": {
       "adj_mean": 4.4997656636031715,
-      "adj_var": 7.636456012973789
+      "adj_var": 7.786456012973789
     },
     "Washington Wizards": {
       "adj_mean": -3.4215310953014235,
-      "adj_var": 7.989961268670968
+      "adj_var": 8.139961268670968
     }
   },
   "processedGames": {
-    "20261104:Philadelphia 76ers@Detroit Pistons": true,
-    "20261104:Atlanta Hawks@Washington Wizards": true,
-    "20261104:Chicago Bulls@New York Knicks": true,
-    "20261104:Milwaukee Bucks@Boston Celtics": true,
-    "20261104:Charlotte Hornets@Brooklyn Nets": true,
-    "20261104:Cleveland Cavaliers@Oklahoma City Thunder": true,
-    "20261104:Utah Jazz@New Orleans Pelicans": true,
-    "20261104:Indiana Pacers@Memphis Grizzlies": true,
-    "20261104:Minnesota Timberwolves@Houston Rockets": true,
-    "20261104:Portland Trail Blazers@Phoenix Suns": true,
-    "20261104:Toronto Raptors@Denver Nuggets": true,
-    "20261104:Dallas Mavericks@San Antonio Spurs": true,
-    "20261104:Los Angeles Lakers@Sacramento Kings": true,
-    "20261104:Miami Heat@LA Clippers": true,
     "20261105:Orlando Magic@Phoenix Suns": true,
     "20261105:Miami Heat@Golden State Warriors": true,
     "20261106:Boston Celtics@Charlotte Hornets": true,
@@ -339,9 +325,11 @@
     "20261202:Minnesota Timberwolves@LA Clippers": true,
     "20261203:Washington Wizards@Miami Heat": true,
     "20261203:Cleveland Cavaliers@Chicago Bulls": true,
-    "20261203:Utah Jazz@Portland Trail Blazers": true
+    "20261203:Utah Jazz@Portland Trail Blazers": true,
+    "20261204:Philadelphia 76ers@Atlanta Hawks": true,
+    "20261204:San Antonio Spurs@Dallas Mavericks": true
   },
-  "lastDriftDate": "20261204",
+  "lastDriftDate": "20261205",
   "meta": {
     "season": "2026-27",
     "created": "2026-10-30T10:46:46.451620"
