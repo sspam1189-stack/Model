@@ -488,11 +488,12 @@ SYSTEMS = [
                            and r["_fs_op"] >= 0.58 and not r["_ko_op"] >= 0.58),
     },
     {
+        # CARDED 2026-12-05 (user decision), a few hours after it was added.
         # Added 2026-12-05 (user decision), SHADOW: graded forward, never bet.
         # Found in a scan of about 110 ideas, on 2026-27 only -- three to five
         # of those would look this good by chance. Nothing is back-filled: its
         # record starts with the first play logged.
-        "id": "revenge_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        "id": "revenge_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
         "label": "Lost the last meeting with this opponent -> ATS",
         "name": (
             "Lost last meeting ATS"),
@@ -502,7 +503,7 @@ SYSTEMS = [
         "why": (
             "Lost the last meeting -> ATS. 56-26 in 2026-27 through Dec 4 at "
             "an assumed -110 (34-18 before Nov 25, 22-8 after), in-sample. A "
-            "coin flip in 2025-26 (404-395). Shadow from 2026-12-05."),
+            "coin flip in 2025-26 (404-395). Carded 2026-12-05."),
         "backtest": {"w": 404, "l": 395, "units": -30.5, "roi": -0.038, "priced": "assumed -110"},
         "mechanism": (
             "A revenge spot: the market may carry the first result forward. "
