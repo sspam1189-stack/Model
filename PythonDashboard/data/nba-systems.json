@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-05T19:42:36Z",
+ "generated": "2026-12-05T20:03:14Z",
  "date": "20261205",
  "dateDisplay": "2026-12-05",
  "registry_frozen": "2026-09-02",
@@ -277,6 +277,44 @@
    "status": "card"
   },
   {
+   "id": "revenge_ats",
+   "tier": "watch",
+   "market": "spread",
+   "side": "TEAM",
+   "label": "Lost the last meeting with this opponent -> ATS",
+   "name": "Lost last meeting ATS",
+   "rule": "The team lost its most recent game against this opponent (this season's meetings only) -> back it ATS.",
+   "why": "Lost the last meeting -> ATS. 56-26 in 2026-27 through Dec 4 at an assumed -110 (34-18 before Nov 25, 22-8 after), in-sample. A coin flip in 2025-26 (404-395). Shadow from 2026-12-05.",
+   "mechanism": "A revenge spot: the market may carry the first result forward. About three-quarters of its plays are underdogs, in a season when underdogs have covered, so part of this is that.",
+   "backtest": {
+    "w": 404,
+    "l": 395,
+    "units": -30.5,
+    "roi": -0.038,
+    "priced": "assumed -110"
+   },
+   "status": "shadow"
+  },
+  {
+   "id": "home_b2b_over",
+   "tier": "watch",
+   "market": "total",
+   "side": "OVER",
+   "label": "Home team on a back-to-back, visitor rested -> OVER",
+   "name": "Home back-to-back over",
+   "rule": "Home team playing the second night of a back-to-back and the visitor is not -> OVER.",
+   "why": "Home team on a back-to-back -> over. 22-13 in 2026-27 through Dec 4 (16-8 before Nov 15, 6-5 after), in-sample. 71-74 in 2025-26. Shadow from 2026-12-05.",
+   "mechanism": "Tired legs at home defend worse. Last season says there is nothing here; carried to see which season was the fluke.",
+   "backtest": {
+    "w": 71,
+    "l": 74,
+    "units": -10.4,
+    "roi": -0.072,
+    "priced": "assumed -110"
+   },
+   "status": "shadow"
+  },
+  {
    "id": "fade_model_over_60",
    "tier": "candidate",
    "market": "total",
@@ -384,6 +422,26 @@
    "market": "spread",
    "side": "TEAM",
    "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side",
+   "play": "Portland Trail Blazers -4.5",
+   "team": "Portland Trail Blazers",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "home": "Portland Trail Blazers",
+   "line": -4.5,
+   "spread": -4.5,
+   "total": 224.5,
+   "price": -115,
+   "book_price": null,
+   "status": "shadow",
+   "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
+  },
+  {
+   "date": "20261205",
+   "system": "revenge_ats",
+   "tier": "watch",
+   "market": "spread",
+   "side": "TEAM",
+   "label": "Lost the last meeting with this opponent -> ATS",
    "play": "Portland Trail Blazers -4.5",
    "team": "Portland Trail Blazers",
    "game": "Memphis Grizzlies @ Portland Trail Blazers",
@@ -1152,6 +1210,120 @@
     "units": null,
     "roi": null,
     "priced": "none"
+   }
+  },
+  "revenge_ats": {
+   "live": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 1,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "shadow": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 1,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "card": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "seeded": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "backtest": {
+    "w": 404,
+    "l": 395,
+    "units": -30.5,
+    "roi": -0.038,
+    "priced": "assumed -110"
+   }
+  },
+  "home_b2b_over": {
+   "live": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "shadow": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "card": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "seeded": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "backtest": {
+    "w": 71,
+    "l": 74,
+    "units": -10.4,
+    "roi": -0.072,
+    "priced": "assumed -110"
    }
   },
   "fade_model_over_60": {
@@ -46151,6 +46323,27 @@
    "profit": 0.0,
    "book_profit": 0.0,
    "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
+  },
+  {
+   "date": "20261205",
+   "system": "revenge_ats",
+   "tier": "watch",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Portland Trail Blazers -4.5",
+   "team": "Portland Trail Blazers",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "away": "Memphis Grizzlies",
+   "home": "Portland Trail Blazers",
+   "line": -4.5,
+   "price": -115,
+   "book_price": -115,
+   "stake": 1.0,
+   "status": "shadow",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
   }
  ],
  "totals": {
@@ -46158,7 +46351,7 @@
    "w": 461,
    "l": 336,
    "p": 0,
-   "pending": 5,
+   "pending": 6,
    "units": 90.705,
    "book_units": 83.886,
    "book_n": 758,
@@ -46182,7 +46375,7 @@
    "w": 0,
    "l": 0,
    "p": 0,
-   "pending": 3,
+   "pending": 4,
    "units": 0.0,
    "book_units": 0.0,
    "book_n": 0,

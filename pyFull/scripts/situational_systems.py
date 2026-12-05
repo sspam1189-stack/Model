@@ -487,6 +487,48 @@ SYSTEMS = [
         "test": lambda r: (r.get("_fs_op") is not None and r.get("_ko_op") is not None
                            and r["_fs_op"] >= 0.58 and not r["_ko_op"] >= 0.58),
     },
+    {
+        # Added 2026-12-05 (user decision), SHADOW: graded forward, never bet.
+        # Found in a scan of about 110 ideas, on 2026-27 only -- three to five
+        # of those would look this good by chance. Nothing is back-filled: its
+        # record starts with the first play logged.
+        "id": "revenge_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        "label": "Lost the last meeting with this opponent -> ATS",
+        "name": (
+            "Lost last meeting ATS"),
+        "rule": (
+            "The team lost its most recent game against this opponent (this "
+            "season's meetings only) -> back it ATS."),
+        "why": (
+            "Lost the last meeting -> ATS. 56-26 in 2026-27 through Dec 4 at "
+            "an assumed -110 (34-18 before Nov 25, 22-8 after), in-sample. A "
+            "coin flip in 2025-26 (404-395). Shadow from 2026-12-05."),
+        "backtest": {"w": 404, "l": 395, "units": -30.5, "roi": -0.038, "priced": "assumed -110"},
+        "mechanism": (
+            "A revenge spot: the market may carry the first result forward. "
+            "About three-quarters of its plays are underdogs, in a season "
+            "when underdogs have covered, so part of this is that."),
+        "test": lambda r: r.get("lost_last_meeting") is True,
+    },
+    {
+        # Added 2026-12-05 (user decision), SHADOW. Same scan, same caveat.
+        "id": "home_b2b_over", "tier": "watch", "status": SHADOW, "market": "total", "side": "OVER",
+        "label": "Home team on a back-to-back, visitor rested -> OVER",
+        "name": (
+            "Home back-to-back over"),
+        "rule": (
+            "Home team playing the second night of a back-to-back and the "
+            "visitor is not -> OVER."),
+        "why": (
+            "Home team on a back-to-back -> over. 22-13 in 2026-27 through "
+            "Dec 4 (16-8 before Nov 15, 6-5 after), in-sample. 71-74 in "
+            "2025-26. Shadow from 2026-12-05."),
+        "backtest": {"w": 71, "l": 74, "units": -10.4, "roi": -0.072, "priced": "assumed -110"},
+        "mechanism": (
+            "Tired legs at home defend worse. Last season says there is "
+            "nothing here; carried to see which season was the fluke."),
+        "test": lambda r: r["is_home"] and r["b2b"] and not r["ob2b"],
+    },
 
     # ----------------------------------------------------------------- REFERENCE
     {
