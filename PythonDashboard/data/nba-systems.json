@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-05T17:24:58Z",
+ "generated": "2026-12-05T17:26:12Z",
  "date": "20261205",
  "dateDisplay": "2026-12-05",
  "registry_frozen": "2026-09-02",
@@ -471,28 +471,28 @@
     "roi": 0.285
    },
    "shadow": {
-    "w": 8,
-    "l": 4,
+    "w": 0,
+    "l": 0,
     "p": 0,
     "pending": 0,
-    "units": 7.32,
-    "book_units": 7.32,
-    "book_n": 12,
-    "n": 12,
-    "pct": 0.6666666666666666,
-    "roi": 0.61
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
    },
    "card": {
-    "w": 8,
-    "l": 12,
+    "w": 16,
+    "l": 16,
     "p": 0,
     "pending": 0,
-    "units": 1.8,
-    "book_units": 1.8,
-    "book_n": 20,
-    "n": 20,
-    "pct": 0.4,
-    "roi": 0.09
+    "units": 9.12,
+    "book_units": 9.12,
+    "book_n": 32,
+    "n": 32,
+    "pct": 0.5,
+    "roi": 0.285
    },
    "seeded": {
     "w": 80,
@@ -649,28 +649,28 @@
     "roi": 0.06718750000000001
    },
    "shadow": {
-    "w": 9,
-    "l": 3,
+    "w": 0,
+    "l": 0,
     "p": 0,
     "pending": 0,
-    "units": 5.191,
-    "book_units": 5.191,
-    "book_n": 12,
-    "n": 12,
-    "pct": 0.75,
-    "roi": 0.4325666666666667
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
    },
    "card": {
-    "w": 9,
-    "l": 11,
+    "w": 18,
+    "l": 14,
     "p": 0,
     "pending": 0,
-    "units": -3.041,
-    "book_units": -3.041,
-    "book_n": 20,
-    "n": 20,
-    "pct": 0.45,
-    "roi": -0.15203999999999998
+    "units": 2.15,
+    "book_units": 2.15,
+    "book_n": 32,
+    "n": 32,
+    "pct": 0.5625,
+    "roi": 0.06718750000000001
    },
    "seeded": {
     "w": 105,
@@ -709,28 +709,28 @@
     "roi": 0.07395352112676062
    },
    "shadow": {
-    "w": 6,
-    "l": 5,
+    "w": 0,
+    "l": 0,
     "p": 0,
     "pending": 0,
-    "units": 0.509,
-    "book_units": 0.509,
-    "book_n": 11,
-    "n": 11,
-    "pct": 0.5454545454545454,
-    "roi": 0.04630000000000001
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
    },
    "card": {
-    "w": 34,
-    "l": 26,
+    "w": 40,
+    "l": 31,
     "p": 0,
     "pending": 1,
-    "units": 4.741,
-    "book_units": -2.077,
-    "book_n": 21,
-    "n": 60,
-    "pct": 0.5666666666666667,
-    "roi": 0.0790233333333334
+    "units": 5.251,
+    "book_units": -1.568,
+    "book_n": 32,
+    "n": 71,
+    "pct": 0.5633802816901409,
+    "roi": 0.07395352112676062
    },
    "seeded": {
     "w": 0,
@@ -997,28 +997,28 @@
     "roi": -0.08693799999999997
    },
    "shadow": {
-    "w": 20,
-    "l": 20,
+    "w": 0,
+    "l": 0,
     "p": 0,
     "pending": 0,
-    "units": -1.826,
-    "book_units": -1.826,
-    "book_n": 40,
-    "n": 40,
-    "pct": 0.5,
-    "roi": -0.04564999999999999
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
    },
    "card": {
-    "w": 4,
-    "l": 6,
+    "w": 24,
+    "l": 26,
     "p": 0,
     "pending": 0,
-    "units": -2.521,
-    "book_units": -2.521,
-    "book_n": 10,
-    "n": 10,
-    "pct": 0.4,
-    "roi": -0.2520899999999999
+    "units": -4.347,
+    "book_units": -4.347,
+    "book_n": 50,
+    "n": 50,
+    "pct": 0.48,
+    "roi": -0.08693799999999997
    },
    "seeded": {
     "w": 0,
@@ -31096,7 +31096,7 @@
   {
    "date": "20261031",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Charlotte Hornets +1.5",
@@ -31108,17 +31108,18 @@
    "price": -120,
    "book_price": -120,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-10-31T22:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261031",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Oklahoma City Thunder +2.5",
@@ -31130,12 +31131,13 @@
    "price": -108,
    "book_price": -108,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-01T00:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261031",
@@ -31163,7 +31165,7 @@
   {
    "date": "20261031",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Milwaukee Bucks +9.5",
@@ -31175,12 +31177,13 @@
    "price": -112,
    "book_price": -112,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-01T00:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261031",
@@ -31413,7 +31416,7 @@
   {
    "date": "20261101",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Los Angeles Lakers -3.5",
@@ -31425,12 +31428,13 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
    "startTimeUTC": "2026-11-02T02:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261101",
@@ -31877,7 +31881,7 @@
   {
    "date": "20261102",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Sacramento Kings +8.5",
@@ -31889,12 +31893,13 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8696,
    "book_profit": 0.8696,
    "startTimeUTC": "2026-11-03T01:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261102",
@@ -31991,7 +31996,7 @@
   {
    "date": "20261102",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Atlanta Hawks -9.5",
@@ -32003,17 +32008,18 @@
    "price": -120,
    "book_price": -120,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-03T00:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261102",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Toronto Raptors -3.5",
@@ -32025,12 +32031,13 @@
    "price": -122,
    "book_price": -122,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8197,
    "book_profit": 0.8197,
    "startTimeUTC": "2026-11-03T03:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261102",
@@ -32758,7 +32765,7 @@
   {
    "date": "20261104",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Charlotte Hornets -3.5",
@@ -32770,12 +32777,13 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-05T00:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261104",
@@ -32803,7 +32811,7 @@
   {
    "date": "20261104",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Indiana Pacers +6.5",
@@ -32815,12 +32823,13 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8696,
    "book_profit": 0.8696,
    "startTimeUTC": "2026-11-05T01:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261104",
@@ -32986,7 +32995,7 @@
   {
    "date": "20261104",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Dallas Mavericks +12.5",
@@ -32998,12 +33007,13 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8475,
    "book_profit": 0.8475,
    "startTimeUTC": "2026-11-05T02:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261104",
@@ -33482,7 +33492,7 @@
   {
    "date": "20261106",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Washington Wizards +8.5",
@@ -33494,12 +33504,13 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8696,
    "book_profit": 0.8696,
    "startTimeUTC": "2026-11-07T00:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261106",
@@ -33665,7 +33676,7 @@
   {
    "date": "20261106",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "San Antonio Spurs -17.5",
@@ -33677,12 +33688,13 @@
    "price": -106,
    "book_price": -106,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-07T03:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261106",
@@ -34473,7 +34485,7 @@
   {
    "date": "20261108",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Chicago Bulls +9.5",
@@ -34485,12 +34497,13 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
    "startTimeUTC": "2026-11-08T20:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261108",
@@ -34541,7 +34554,7 @@
   {
    "date": "20261108",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Los Angeles Lakers +7.5",
@@ -34553,12 +34566,13 @@
    "price": -112,
    "book_price": -112,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8929,
    "book_profit": 0.8929,
    "startTimeUTC": "2026-11-08T23:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261108",
@@ -34943,7 +34957,7 @@
   {
    "date": "20261109",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Charlotte Hornets +8.5",
@@ -34955,12 +34969,13 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
    "startTimeUTC": "2026-11-10T00:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261109",
@@ -35034,7 +35049,7 @@
   {
    "date": "20261109",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Washington Wizards +9.5",
@@ -35046,12 +35061,13 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-10T00:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261109",
@@ -35217,7 +35233,7 @@
   {
    "date": "20261109",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Memphis Grizzlies -1.5",
@@ -35229,12 +35245,13 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9091,
    "book_profit": 0.9091,
    "startTimeUTC": "2026-11-10T00:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261109",
@@ -35573,7 +35590,7 @@
   {
    "date": "20261110",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Portland Trail Blazers +1.5",
@@ -35585,12 +35602,13 @@
    "price": -108,
    "book_price": -108,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9259,
    "book_profit": 0.9259,
    "startTimeUTC": "2026-11-11T04:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261110",
@@ -36039,7 +36057,7 @@
   {
    "date": "20261111",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "New Orleans Pelicans -3.5",
@@ -36051,17 +36069,18 @@
    "price": -108,
    "book_price": -108,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
    "startTimeUTC": "2026-11-12T01:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261111",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Cleveland Cavaliers +4.5",
@@ -36073,12 +36092,13 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
    "startTimeUTC": "2026-11-12T00:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261111",
@@ -36152,7 +36172,7 @@
   {
    "date": "20261111",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Orlando Magic -3.5",
@@ -36164,12 +36184,13 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8696,
    "book_profit": 0.8696,
    "startTimeUTC": "2026-11-12T02:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261111",
@@ -36514,7 +36535,7 @@
   {
    "date": "20261112",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Philadelphia 76ers -7.5",
@@ -36526,12 +36547,13 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9615,
    "book_profit": 0.9615,
    "startTimeUTC": "2026-11-13T00:10:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261112",
@@ -36824,7 +36846,7 @@
   {
    "date": "20261113",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "LA Clippers +7.5",
@@ -36836,12 +36858,13 @@
    "price": -112,
    "book_price": -112,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8929,
    "book_profit": 0.8929,
    "startTimeUTC": "2026-11-14T03:40:00.000+00:00",
-   "hist": true
+   "hist": true,
+   "was_shadow": true
   },
   {
    "date": "20261113",
@@ -37274,7 +37297,7 @@
   {
    "date": "20261114",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Dallas Mavericks -8.5",
@@ -37286,11 +37309,12 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-15T00:40:00.000+00:00"
+   "startTimeUTC": "2026-11-15T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261114",
@@ -37427,7 +37451,7 @@
   {
    "date": "20261114",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "New Orleans Pelicans +12.5",
@@ -37439,11 +37463,12 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8772,
    "book_profit": 0.8772,
-   "startTimeUTC": "2026-11-15T00:10:00.000+00:00"
+   "startTimeUTC": "2026-11-15T00:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261114",
@@ -37674,7 +37699,7 @@
   {
    "date": "20261115",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Atlanta Hawks -8.5",
@@ -37686,11 +37711,12 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-16T01:10:00.000+00:00"
+   "startTimeUTC": "2026-11-16T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261115",
@@ -38163,7 +38189,7 @@
   {
    "date": "20261116",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Minnesota Timberwolves -2.5",
@@ -38175,11 +38201,12 @@
    "price": -106,
    "book_price": -106,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9434,
    "book_profit": 0.9434,
-   "startTimeUTC": "2026-11-17T01:10:00.000+00:00"
+   "startTimeUTC": "2026-11-17T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261116",
@@ -42121,7 +42148,7 @@
   {
    "date": "20261125",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Cleveland Cavaliers +4.5",
@@ -42133,11 +42160,12 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-26T00:40:00.000+00:00"
+   "startTimeUTC": "2026-11-26T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261125",
@@ -42164,7 +42192,7 @@
   {
    "date": "20261125",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Minnesota Timberwolves ML",
@@ -42177,11 +42205,12 @@
    "book_price": 114,
    "conv_price": 126,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.14,
    "book_profit": 1.14,
-   "startTimeUTC": "2026-11-26T00:40:00.000+00:00"
+   "startTimeUTC": "2026-11-26T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261125",
@@ -42207,7 +42236,7 @@
   {
    "date": "20261125",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Minnesota Timberwolves +2.5",
@@ -42219,11 +42248,12 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8772,
    "book_profit": 0.8772,
-   "startTimeUTC": "2026-11-26T00:40:00.000+00:00"
+   "startTimeUTC": "2026-11-26T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261125",
@@ -42249,7 +42279,7 @@
   {
    "date": "20261125",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Philadelphia 76ers +1.5",
@@ -42261,16 +42291,17 @@
    "price": -112,
    "book_price": -112,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8929,
    "book_profit": 0.8929,
-   "startTimeUTC": "2026-11-25T22:10:00.000+00:00"
+   "startTimeUTC": "2026-11-25T22:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261125",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Portland Trail Blazers ML",
@@ -42283,16 +42314,17 @@
    "book_price": 142,
    "conv_price": 143,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.42,
    "book_profit": 1.42,
-   "startTimeUTC": "2026-11-26T03:10:00.000+00:00"
+   "startTimeUTC": "2026-11-26T03:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261125",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Portland Trail Blazers +3.5",
@@ -42304,11 +42336,12 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
-   "startTimeUTC": "2026-11-26T03:10:00.000+00:00"
+   "startTimeUTC": "2026-11-26T03:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261125",
@@ -42840,7 +42873,7 @@
   {
    "date": "20261127",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Memphis Grizzlies ML",
@@ -42853,11 +42886,12 @@
    "book_price": 138,
    "conv_price": 126,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.38,
    "book_profit": 1.38,
-   "startTimeUTC": "2026-11-28T01:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T01:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
@@ -42883,7 +42917,7 @@
   {
    "date": "20261127",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Memphis Grizzlies +2.5",
@@ -42895,16 +42929,17 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9615,
    "book_profit": 0.9615,
-   "startTimeUTC": "2026-11-28T01:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T01:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Phoenix Suns -4.5",
@@ -42916,16 +42951,17 @@
    "price": -108,
    "book_price": -108,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-28T02:10:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Dallas Mavericks ML",
@@ -42938,16 +42974,17 @@
    "book_price": 136,
    "conv_price": 163,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.36,
    "book_profit": 1.36,
-   "startTimeUTC": "2026-11-28T02:10:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Dallas Mavericks +4.5",
@@ -42959,16 +42996,17 @@
    "price": -112,
    "book_price": -112,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8929,
    "book_profit": 0.8929,
-   "startTimeUTC": "2026-11-28T02:10:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Golden State Warriors ML",
@@ -42981,16 +43019,17 @@
    "book_price": 265,
    "conv_price": 268,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-28T02:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Golden State Warriors +8.5",
@@ -43002,11 +43041,12 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-28T02:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
@@ -43033,7 +43073,7 @@
   {
    "date": "20261127",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Los Angeles Lakers ML",
@@ -43046,11 +43086,12 @@
    "book_price": 198,
    "conv_price": 209,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-28T02:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
@@ -43076,7 +43117,7 @@
   {
    "date": "20261127",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Los Angeles Lakers +6.5",
@@ -43088,16 +43129,17 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9615,
    "book_profit": 0.9615,
-   "startTimeUTC": "2026-11-28T02:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 231.5",
@@ -43109,11 +43151,12 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
-   "startTimeUTC": "2026-11-28T02:40:00.000+00:00"
+   "startTimeUTC": "2026-11-28T02:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261127",
@@ -43707,7 +43750,7 @@
   {
    "date": "20261128",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Philadelphia 76ers ML",
@@ -43720,11 +43763,12 @@
    "book_price": 480,
    "conv_price": 488,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-29T01:40:00.000+00:00"
+   "startTimeUTC": "2026-11-29T01:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261128",
@@ -43750,7 +43794,7 @@
   {
    "date": "20261128",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Philadelphia 76ers +13.5",
@@ -43762,16 +43806,17 @@
    "price": -112,
    "book_price": -112,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-29T01:40:00.000+00:00"
+   "startTimeUTC": "2026-11-29T01:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261128",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 222.5",
@@ -43783,11 +43828,12 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-29T01:10:00.000+00:00"
+   "startTimeUTC": "2026-11-29T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261128",
@@ -43960,7 +44006,7 @@
   {
    "date": "20261128",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 218.5",
@@ -43972,11 +44018,12 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9091,
    "book_profit": 0.9091,
-   "startTimeUTC": "2026-11-28T22:10:00.000+00:00"
+   "startTimeUTC": "2026-11-28T22:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261128",
@@ -44107,7 +44154,7 @@
   {
    "date": "20261129",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Cleveland Cavaliers +1.5",
@@ -44119,11 +44166,12 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-29T20:40:00.000+00:00"
+   "startTimeUTC": "2026-11-29T20:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
@@ -44170,7 +44218,7 @@
   {
    "date": "20261129",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Orlando Magic ML",
@@ -44183,16 +44231,17 @@
    "book_price": 142,
    "conv_price": 143,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.42,
    "book_profit": 1.42,
-   "startTimeUTC": "2026-11-29T23:10:00.000+00:00"
+   "startTimeUTC": "2026-11-29T23:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Orlando Magic +3.5",
@@ -44204,11 +44253,12 @@
    "price": -106,
    "book_price": -106,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9434,
    "book_profit": 0.9434,
-   "startTimeUTC": "2026-11-29T23:10:00.000+00:00"
+   "startTimeUTC": "2026-11-29T23:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
@@ -44277,7 +44327,7 @@
   {
    "date": "20261129",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Portland Trail Blazers -12.5",
@@ -44289,16 +44339,17 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-11-29T23:10:00.000+00:00"
+   "startTimeUTC": "2026-11-29T23:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 219.5",
@@ -44310,11 +44361,12 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9091,
    "book_profit": 0.9091,
-   "startTimeUTC": "2026-11-30T02:10:00.000+00:00"
+   "startTimeUTC": "2026-11-30T02:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
@@ -44362,7 +44414,7 @@
   {
    "date": "20261129",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Toronto Raptors ML",
@@ -44375,16 +44427,17 @@
    "book_price": 120,
    "conv_price": 126,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.2,
    "book_profit": 1.2,
-   "startTimeUTC": "2026-11-29T23:10:00.000+00:00"
+   "startTimeUTC": "2026-11-29T23:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Toronto Raptors +2.5",
@@ -44396,11 +44449,12 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8475,
    "book_profit": 0.8475,
-   "startTimeUTC": "2026-11-29T23:10:00.000+00:00"
+   "startTimeUTC": "2026-11-29T23:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261129",
@@ -44720,7 +44774,7 @@
   {
    "date": "20261130",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 225.5",
@@ -44732,11 +44786,12 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8772,
    "book_profit": 0.8772,
-   "startTimeUTC": "2026-12-01T00:40:00.000+00:00"
+   "startTimeUTC": "2026-12-01T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261130",
@@ -44762,7 +44817,7 @@
   {
    "date": "20261130",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Washington Wizards +3.5",
@@ -44774,11 +44829,12 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-01T00:10:00.000+00:00"
+   "startTimeUTC": "2026-12-01T00:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261130",
@@ -44911,7 +44967,7 @@
   {
    "date": "20261130",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 230.5",
@@ -44923,11 +44979,12 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-01T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-01T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261130",
@@ -45247,7 +45304,7 @@
   {
    "date": "20261201",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 220.5",
@@ -45259,16 +45316,17 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-02T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "New York Knicks -8.5",
@@ -45280,11 +45338,12 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-02T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -45353,7 +45412,7 @@
   {
    "date": "20261201",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Atlanta Hawks ML",
@@ -45366,11 +45425,12 @@
    "book_price": 140,
    "conv_price": 143,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-02T00:40:00.000+00:00"
+   "startTimeUTC": "2026-12-02T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -45396,7 +45456,7 @@
   {
    "date": "20261201",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Atlanta Hawks +3.5",
@@ -45408,16 +45468,17 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-02T00:40:00.000+00:00"
+   "startTimeUTC": "2026-12-02T00:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Philadelphia 76ers -4.5",
@@ -45429,11 +45490,12 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9615,
    "book_profit": 0.9615,
-   "startTimeUTC": "2026-12-02T00:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T00:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -45481,7 +45543,7 @@
   {
    "date": "20261201",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Memphis Grizzlies +4.5",
@@ -45493,11 +45555,12 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-02T00:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T00:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -45523,7 +45586,7 @@
   {
    "date": "20261201",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Phoenix Suns -6.5",
@@ -45535,11 +45598,12 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-02T02:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T02:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -45587,7 +45651,7 @@
   {
    "date": "20261201",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Minnesota Timberwolves ML",
@@ -45600,11 +45664,12 @@
    "book_price": 142,
    "conv_price": 163,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.42,
    "book_profit": 1.42,
-   "startTimeUTC": "2026-12-02T04:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T04:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -45630,7 +45695,7 @@
   {
    "date": "20261201",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Minnesota Timberwolves +4.5",
@@ -45642,11 +45707,12 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8772,
    "book_profit": 0.8772,
-   "startTimeUTC": "2026-12-02T04:10:00.000+00:00"
+   "startTimeUTC": "2026-12-02T04:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261201",
@@ -46029,7 +46095,7 @@
   {
    "date": "20261202",
    "system": "blowout_dog_ml",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "h2h",
    "side": "TEAM",
    "play": "Indiana Pacers ML",
@@ -46042,16 +46108,17 @@
    "book_price": 198,
    "conv_price": 209,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 1.98,
    "book_profit": 1.98,
-   "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
    "system": "blowout_dog_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Indiana Pacers +6.5",
@@ -46063,11 +46130,12 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8772,
    "book_profit": 0.8772,
-   "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
@@ -46156,7 +46224,7 @@
   {
    "date": "20261202",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Dallas Mavericks -1.5",
@@ -46168,11 +46236,12 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
@@ -46241,7 +46310,7 @@
   {
    "date": "20261202",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 220.5",
@@ -46253,16 +46322,17 @@
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9091,
    "book_profit": 0.9091,
-   "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 230.5",
@@ -46274,11 +46344,12 @@
    "price": -108,
    "book_price": -108,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-03T01:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T01:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
@@ -46347,7 +46418,7 @@
   {
    "date": "20261202",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 227.5",
@@ -46359,16 +46430,17 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9524,
    "book_profit": 0.9524,
-   "startTimeUTC": "2026-12-03T00:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T00:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Phoenix Suns -9.5",
@@ -46380,11 +46452,12 @@
    "price": -104,
    "book_price": -104,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.9615,
    "book_profit": 0.9615,
-   "startTimeUTC": "2026-12-03T02:10:00.000+00:00"
+   "startTimeUTC": "2026-12-03T02:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261202",
@@ -46893,7 +46966,7 @@
   {
    "date": "20261203",
    "system": "unlucky_team_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Portland Trail Blazers -10.5",
@@ -46905,11 +46978,12 @@
    "price": -105,
    "book_price": -105,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-04T03:10:00.000+00:00"
+   "startTimeUTC": "2026-12-04T03:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261203",
@@ -47103,7 +47177,7 @@
   {
    "date": "20261204",
    "system": "home_dog_5_under",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "total",
    "side": "UNDER",
    "play": "UNDER 224.5",
@@ -47115,11 +47189,12 @@
    "price": -108,
    "book_price": -108,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "LOSS",
    "profit": -1.0,
    "book_profit": -1.0,
-   "startTimeUTC": "2026-12-05T02:40:00.000+00:00"
+   "startTimeUTC": "2026-12-05T02:40:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261204",
@@ -47242,40 +47317,40 @@
    "roi": 0.10195726092089724
   },
   "card": {
-   "w": 442,
-   "l": 330,
+   "w": 485,
+   "l": 362,
    "p": 0,
    "pending": 4,
-   "units": 75.164,
-   "book_units": 68.345,
-   "book_n": 733,
-   "n": 772,
-   "pct": 0.572538860103627,
-   "roi": 0.09736230569948187
+   "units": 86.358,
+   "book_units": 79.539,
+   "book_n": 808,
+   "n": 847,
+   "pct": 0.5726092089728453,
+   "roi": 0.10195726092089724
   },
   "shadow": {
-   "w": 43,
-   "l": 32,
+   "w": 0,
+   "l": 0,
    "p": 0,
    "pending": 0,
-   "units": 11.194,
-   "book_units": 11.194,
-   "book_n": 75,
-   "n": 75,
-   "pct": 0.5733333333333334,
-   "roi": 0.14925466666666679
+   "units": 0.0,
+   "book_units": 0.0,
+   "book_n": 0,
+   "n": 0,
+   "pct": null,
+   "roi": null
   },
   "candidate": {
-   "w": 387,
-   "l": 275,
+   "w": 430,
+   "l": 307,
    "p": 0,
    "pending": 4,
-   "units": 74.184,
-   "book_units": 74.184,
-   "book_n": 662,
-   "n": 662,
-   "pct": 0.5845921450151057,
-   "roi": 0.11206042296072505
+   "units": 85.378,
+   "book_units": 85.378,
+   "book_n": 737,
+   "n": 737,
+   "pct": 0.5834464043419267,
+   "roi": 0.11584545454545452
   }
  },
  "notes": [

@@ -431,7 +431,8 @@ function nbasRuleTally(d) {
   }
   const byDay = {};
   (d.log || []).forEach(e => {
-    if (e.no_play || e.backfilled || e.status !== 'card' || String(e.date) < NBAS_RULES_FROM) return;
+    // plays that were shadow on the day (relabelled later) were not on the card
+      if (e.no_play || e.backfilled || e.status !== 'card' || e.was_shadow || String(e.date) < NBAS_RULES_FROM) return;
     (byDay[e.date] || (byDay[e.date] = [])).push(e);
   });
   const mk = () => ({ w: 0, l: 0, u: 0 });

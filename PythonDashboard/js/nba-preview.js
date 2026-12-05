@@ -276,7 +276,8 @@ function nbapTakeTrack(d) {
     (feed.systems || []).forEach(x => { names[x.id] = x.name || x.id; });
     const byDay = {};
     (feed.log || []).forEach(e => {
-      if (e.no_play || e.backfilled || e.status !== 'card' || String(e.date) < NBAP_TAKE_FROM) return;
+      // plays that were shadow on the day (relabelled later) were not on the card
+      if (e.no_play || e.backfilled || e.status !== 'card' || e.was_shadow || String(e.date) < NBAP_TAKE_FROM) return;
       (byDay[e.date] || (byDay[e.date] = [])).push(e);
     });
     Object.keys(byDay).forEach(date => Object.values(nbasVerdicts(byDay[date])).forEach(v => {
