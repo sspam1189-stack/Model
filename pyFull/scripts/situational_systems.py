@@ -172,7 +172,7 @@ SYSTEMS = [
     # the ledger as carded plays; the system no longer fires. Recoverable from
     # git history.
     {
-        "id": "blowout_dog_ml", "tier": "watch", "status": SHADOW, "market": "h2h", "side": "TEAM",
+        "id": "blowout_dog_ml", "tier": "candidate", "status": CARD, "market": "h2h", "side": "TEAM",
         "label": "Dog off a 15+ point win -> ML",
         "name": (
             "Blowout dog ML"),
@@ -243,7 +243,7 @@ SYSTEMS = [
         "test": lambda r: r["is_home"] and abs(r["spread"]) <= 2,
     },
     {
-        "id": "blowout_dog_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        "id": "blowout_dog_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
         "label": "Dog off a 15+ point win -> ATS",
         "name": (
             "Blowout dog ATS"),
@@ -269,7 +269,7 @@ SYSTEMS = [
         # 2026-27 plays went 11-18 on the over -- 18-11 on the under. The
         # 2025-26 backtest pointed the other way (over 166-120), so this is
         # a this-season read, not the backtest's claim.
-        "id": "home_dog_5_under", "tier": "watch", "status": SHADOW, "market": "total", "side": "UNDER",
+        "id": "home_dog_5_under", "tier": "candidate", "status": CARD, "market": "total", "side": "UNDER",
         "label": "Home dog of +5 or more -> UNDER",
         "name": (
             "Home dog under"),
@@ -408,7 +408,7 @@ SYSTEMS = [
                            and r["_3own"] >= 6 and r["_o_3own"] >= 6),
     },
     {
-        "id": "unlucky_team_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        "id": "unlucky_team_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
         "label": "Team lost 15+ points to three-point luck last game -> ATS",
         "name": (
             "Unlucky team ATS"),
@@ -541,6 +541,8 @@ SYSTEMS = [
 ]
 
 BY_ID = {s["id"]: s for s in SYSTEMS}
+#: 2026-12-05 (user): every shadow system is carded again -- Blowout dog ML and
+#: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
 #: 2026-11-25 (user): tier now simply follows status -- every CARD system is a
 #: "candidate", every SHADOW system is "watch". Change both together.
 #: "control" is retained in the ordering only so ledger rows written before
