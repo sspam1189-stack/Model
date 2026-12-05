@@ -407,26 +407,8 @@ SYSTEMS = [
         "test": lambda r: (r["is_home"] and r.get("_3own") is not None and r.get("_o_3own") is not None
                            and r["_3own"] >= 6 and r["_o_3own"] >= 6),
     },
-    {
-        "id": "unlucky_team_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
-        "label": "Team lost 15+ points to three-point luck last game -> ATS",
-        "name": (
-            "Unlucky team ATS"),
-        "rule": (
-            "In its previous game the team's net three-point luck (its made "
-            "threes above expectation minus its opponent's) was -15 points or "
-            "worse -> back it ATS."),
-        "why": (
-            "Team 15+ points unlucky from three last game -> ATS. 119-93 in "
-            "2025-26 at an assumed -110 (59-40 / 60-53), which fell just short "
-            "of the strict rule (z=1.8); 15-8 in 2026-27 through Nov 14. "
-            "Shadow from 2026-11-15."),
-        "backtest": {"w": 119, "l": 93, "units": 15.2, "roi": 0.072, "z": 1.8, "priced": "assumed -110"},
-        "mechanism": (
-            "A result driven by three-point variance looks worse than the "
-            "team is; if the next line leans on it, the team is undervalued."),
-        "test": lambda r: r.get("_3luck") is not None and r["_3luck"] <= -15,
-    },
+    # unlucky_team_ats REMOVED 2026-12-05 (user decision: a false system). Its
+    # ledger rows were deleted with it; both are in git history.
     {
         # CARDED 2026-11-25 (user decision), the same day it was added.
         # Added 2026-11-25 (user decision), SHADOW. Found on 2026-27 only: the
