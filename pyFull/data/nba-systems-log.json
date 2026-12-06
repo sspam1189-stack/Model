@@ -4,7 +4,7 @@
  "description": "Forward record for the pre-registered NBA situational systems. Seven candidates are CARDED (bet) and the model reference is SHADOW (graded, never bet); the carding decision was taken at registry freeze on in-sample evidence, without waiting for the promotion gate, and the five known-junk controls that would have served as the null were dropped the same day. The 2025-26 backtest lives in backtest_history and is held out of the live record on purpose: it is the claim being tested, not evidence for it.",
  "registry_frozen": "2026-09-02",
  "promotion_min_plays": 25,
- "generated": "2026-12-06T16:47:51Z",
+ "generated": "2026-12-06T17:24:29Z",
  "backtest_history": {
   "elite_dog_ml": {
    "w": 54,
@@ -45090,7 +45090,7 @@
   {
    "date": "20261205",
    "system": "juiced_side_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Memphis Grizzlies +4.5",
@@ -45102,11 +45102,12 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "WIN",
    "profit": 0.8475,
    "book_profit": 0.8475,
-   "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
+   "startTimeUTC": "2026-12-06T03:10:00.000+00:00",
+   "was_shadow": true
   },
   {
    "date": "20261206",
@@ -45132,7 +45133,7 @@
   {
    "date": "20261206",
    "system": "juiced_side_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Orlando Magic +1.5",
@@ -45144,7 +45145,7 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
@@ -45153,7 +45154,7 @@
   {
    "date": "20261206",
    "system": "juiced_side_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Denver Nuggets -13.5",
@@ -45165,7 +45166,7 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
@@ -45174,7 +45175,7 @@
   {
    "date": "20261206",
    "system": "juiced_side_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Houston Rockets -9.5",
@@ -45186,7 +45187,7 @@
    "price": -114,
    "book_price": -114,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
@@ -45365,7 +45366,7 @@
   {
    "date": "20261206",
    "system": "juiced_side_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Los Angeles Lakers +1.5",
@@ -45377,7 +45378,7 @@
    "price": -115,
    "book_price": -115,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
@@ -45386,7 +45387,7 @@
   {
    "date": "20261206",
    "system": "juiced_side_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "play": "Milwaukee Bucks +3.5",
@@ -45398,7 +45399,7 @@
    "price": -118,
    "book_price": -118,
    "stake": 1.0,
-   "status": "shadow",
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
