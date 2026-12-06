@@ -40,7 +40,7 @@ from player_kalman_nfl import (
 )
 from props_engine import (
     build_player_game_logs, _name_key,
-    MARKET_THRESHOLDS, DISABLED_MARKETS, PROP_T_DF,
+    MARKET_THRESHOLDS, DISABLED_MARKETS, PROP_T_DF, UNDER_ONLY,
     # EV gate lives in props_engine so the backfill applies the identical one
     EV_MARGIN, DEFAULT_PRICE, implied_breakeven, pick_units,
 )
@@ -508,6 +508,13 @@ def project_week_props(season, week, odds_list=None, injury_report=None,
 
             thresh = MARKET_THRESHOLDS.get(market, 0.80)
             if best_p < thresh:
+                continue
+
+            # Unders only (user, 2026-12-06). The backtest already dropped
+            # overs (props_engine.UNDER_ONLY) but this live path did not: live
+            # 2026 overs went 35-50 -18.4u against unders 16-5 +8.6u. The row
+            # stays in the projections table as a lean, never as a pick.
+            if UNDER_ONLY and direction == "OVER":
                 continue
 
             # Injury gate: OUT/Doubtful never fires
