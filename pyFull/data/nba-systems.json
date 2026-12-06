@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-06T17:24:30Z",
+ "generated": "2026-12-06T17:29:47Z",
  "date": "20261206",
  "dateDisplay": "2026-12-06",
  "registry_frozen": "2026-09-02",
@@ -294,6 +294,25 @@
     "priced": "assumed -110"
    },
    "status": "card"
+  },
+  {
+   "id": "blowout_revenge_ats",
+   "tier": "watch",
+   "market": "spread",
+   "side": "TEAM",
+   "label": "Lost the last meeting by 15+ within 30 days -> ATS",
+   "name": "Blowout revenge ATS",
+   "rule": "The team lost its most recent game against this opponent by 15 or more, and that game was within the last 30 days -> back it ATS.",
+   "why": "Lost the last meeting by 15+, rematch within 30 days -> ATS. 63-40 in 2025-26 and 20-5 in 2026-27 through Dec 5 at an assumed -110, in-sample. Rematches more than 30 days later lost (67-82 in 2025-26). Shadow from 2026-12-06.",
+   "mechanism": "A recent blowout inflates the line against the loser. Losses by under 15 show nothing, so it is the blowout, not the revenge. Overlaps Lost last meeting ATS.",
+   "backtest": {
+    "w": 63,
+    "l": 40,
+    "units": 19.0,
+    "roi": 0.184,
+    "priced": "assumed -110"
+   },
+   "status": "shadow"
   },
   {
    "id": "home_b2b_over",
@@ -1487,6 +1506,63 @@
     "l": 395,
     "units": -30.5,
     "roi": -0.038,
+    "priced": "assumed -110"
+   }
+  },
+  "blowout_revenge_ats": {
+   "live": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "shadow": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "card": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "seeded": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "backtest": {
+    "w": 63,
+    "l": 40,
+    "units": 19.0,
+    "roi": 0.184,
     "priced": "assumed -110"
    }
   },

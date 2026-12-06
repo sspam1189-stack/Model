@@ -512,6 +512,30 @@ SYSTEMS = [
         "test": lambda r: r.get("lost_last_meeting") is True,
     },
     {
+        # Added 2026-12-06 (user decision), SHADOW: graded forward, never bet.
+        # From a second scan of about 330 ideas. Nothing is back-filled.
+        "id": "blowout_revenge_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        "label": "Lost the last meeting by 15+ within 30 days -> ATS",
+        "name": (
+            "Blowout revenge ATS"),
+        "rule": (
+            "The team lost its most recent game against this opponent by 15 "
+            "or more, and that game was within the last 30 days -> back it "
+            "ATS."),
+        "why": (
+            "Lost the last meeting by 15+, rematch within 30 days -> ATS. "
+            "63-40 in 2025-26 and 20-5 in 2026-27 through Dec 5 at an assumed "
+            "-110, in-sample. Rematches more than 30 days later lost (67-82 "
+            "in 2025-26). Shadow from 2026-12-06."),
+        "backtest": {"w": 63, "l": 40, "units": 19.0, "roi": 0.184, "priced": "assumed -110"},
+        "mechanism": (
+            "A recent blowout inflates the line against the loser. Losses by "
+            "under 15 show nothing, so it is the blowout, not the revenge. "
+            "Overlaps Lost last meeting ATS."),
+        "test": lambda r: (r.get("_lm_margin") is not None and r["_lm_margin"] <= -15
+                           and r.get("_lm_days") is not None and r["_lm_days"] <= 30),
+    },
+    {
         # Added 2026-12-05 (user decision), SHADOW. Same scan, same caveat.
         "id": "home_b2b_over", "tier": "watch", "status": SHADOW, "market": "total", "side": "OVER",
         "label": "Home team on a back-to-back, visitor rested -> OVER",
@@ -540,6 +564,7 @@ SYSTEMS = [
 BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-05 (user): Juiced side ATS moved CARD -> SHADOW (34-34 over its first
 #: two live weeks). Its carded plays stay carded in the ledger.
+#: 2026-12-06 (user): Blowout revenge ATS added, SHADOW.
 #: 2026-12-06 (user): Juiced side ATS carded again (SHADOW -> CARD). Its one
 #: graded shadow play (Dec 5) is relabelled card with was_shadow.
 #: 2026-12-05 (user, later the same day): Hot dog ML and ATS (elite_dog_*) moved

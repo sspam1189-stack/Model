@@ -206,6 +206,20 @@ def _model_plays(rows):
             r[f"_{tag}_p"], r[f"_{tag}_op"] = mine, theirs
 
 
+def _last_meeting(rows):
+    """_lm_margin / _lm_days: the team's margin in its most recent settled game
+    against this opponent, and how many days ago that was (blowout_revenge_ats).
+    Only games in ``rows`` count, so it never reaches into another season."""
+    last = {}
+    for r in sorted(rows, key=lambda r: (r["d"], r["gi"])):
+        k = (r["team"], r["opp"])
+        m = last.get(k)
+        r["_lm_margin"] = m[1] if m else None
+        r["_lm_days"] = (r["d"] - m[0]).days if m else None
+        if r.get("settled") and r.get("margin") is not None:
+            last[k] = (r["d"], r["margin"])
+
+
 def attach(rows):
     """Add the extra fields to every team-row, then the opponent's _3own."""
     try:
@@ -220,6 +234,10 @@ def attach(rows):
         _model_plays(rows)
     except Exception as e:
         print(f"  [systems] model-play context failed (non-fatal): {e}")
+    try:
+        _last_meeting(rows)
+    except Exception as e:
+        print(f"  [systems] last-meeting context failed (non-fatal): {e}")
     by_gi = collections.defaultdict(dict)
     for r in rows:
         by_gi[r["gi"]][r["is_home"]] = r
