@@ -28138,7 +28138,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.04603112468622554
+        "edgeShrink": 0.04616379236755951
       },
       "weightsNext": {
         "wOFF": 1,
@@ -28160,7 +28160,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.04603112468622554
+        "edgeShrink": 0.04616379236755951
       },
       "games": [
         {
@@ -28231,7 +28231,9 @@
           "trends": {
             "away": "ATS +/- -1.4 \u00b7 Over 42.9% \u00b7 Under 57.1% \u00b7 O/U +/- 0.7",
             "home": "ATS +/- 3.0 \u00b7 Over 59.1% \u00b7 Under 40.9% \u00b7 O/U +/- 3.8"
-          }
+          },
+          "awayScore": 110.0,
+          "homeScore": 121.0
         },
         {
           "away": "Milwaukee Bucks",
@@ -28351,7 +28353,7 @@
           "pOU": null,
           "minGP": 22.0,
           "pCal": 0.501,
-          "marginVar": 252.7,
+          "marginVar": 252.0,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.0033999999999999586,
@@ -28409,13 +28411,13 @@
           "away": "Orlando Magic",
           "home": "Cleveland Cavaliers",
           "line": -1.5,
-          "total": 221.5,
+          "total": 220.5,
           "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 102,
-          "home_ml": -120,
-          "over_ml": -110,
-          "under_ml": -110,
+          "away_ml": -102,
+          "home_ml": -116,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -115,
           "spread_price_home": -105,
           "aS": 113.9,
@@ -28423,7 +28425,7 @@
           "pT": 228.1,
           "margin": -1.2,
           "sDiff": 1.2,
-          "tDiff": 1.5,
+          "tDiff": 2.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -28431,13 +28433,13 @@
           "injuryNote": "Home: Meleek Thomas (out/bench), Evan Mobley (out/star)",
           "pHomeCover": 0.47,
           "pAwayCover": 0.53,
-          "pOver": 0.536,
-          "pUnder": 0.464,
+          "pOver": 0.56,
+          "pUnder": 0.44,
           "pCover": null,
           "pOU": null,
           "minGP": 20.0,
           "pCal": 0.501,
-          "marginVar": 253.0,
+          "marginVar": 252.3,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.0038874999999999327,
@@ -28491,10 +28493,10 @@
           "total": 216.5,
           "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 194,
-          "home_ml": -235,
-          "over_ml": -110,
-          "under_ml": -110,
+          "away_ml": 190,
+          "home_ml": -230,
+          "over_ml": -114,
+          "under_ml": -106,
           "spread_price_away": -114,
           "spread_price_home": -106,
           "aS": 105.1,
@@ -28510,14 +28512,14 @@
           "injuryNote": "Home: Jaden McDaniels (out/star)",
           "pHomeCover": 0.665,
           "pAwayCover": 0.335,
-          "pOver": 0.573,
-          "pUnder": 0.427,
+          "pOver": 0.574,
+          "pUnder": 0.426,
           "pCover": 0.665,
           "pOU": null,
           "minGP": 21.0,
           "pCal": 0.508,
-          "marginVar": 255.1,
-          "marginStd": 16.0,
+          "marginVar": 254.4,
+          "marginStd": 15.9,
           "_features": {
             "dTS": 0.01044999999999996,
             "dTO": -0.08142500000000001,
@@ -28589,7 +28591,7 @@
           "pOU": null,
           "minGP": 22.0,
           "pCal": 0.504,
-          "marginVar": 252.0,
+          "marginVar": 251.3,
           "marginStd": 15.9,
           "_features": {
             "dTS": -0.03156249999999994,
@@ -28669,7 +28671,7 @@
           "pOU": null,
           "minGP": 20.0,
           "pCal": 0.504,
-          "marginVar": 253.6,
+          "marginVar": 252.9,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.04810000000000003,
@@ -28726,7 +28728,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         34-50-0   (40.5%)   [graded 84]\n  Elite:       34-50-0   (40.5%)   [graded 84]\n\nFAV/DOG (Spread)\n  Favorites:   17-29-0   (37.0%)   [graded 46]\n  Underdogs:   17-21-0   (44.7%)   [graded 38]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/06/2026, 04:47:10 PM"
+      "ranAt": "12/06/2026, 05:04:06 PM"
     }
   ],
   "weights": {
@@ -28759,5 +28761,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 235.0
+  "residualVar": 234.3
 }

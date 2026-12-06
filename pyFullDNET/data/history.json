@@ -26594,7 +26594,9 @@
           "trends": {
             "away": "ATS +/- -1.4 \u00b7 Over 42.9% \u00b7 Under 57.1% \u00b7 O/U +/- 0.7",
             "home": "ATS +/- 3.0 \u00b7 Over 59.1% \u00b7 Under 40.9% \u00b7 O/U +/- 3.8"
-          }
+          },
+          "awayScore": 110.0,
+          "homeScore": 121.0
         },
         {
           "away": "Milwaukee Bucks",
@@ -26708,7 +26710,7 @@
           "pOU": null,
           "minGP": 22.0,
           "pCal": 0.5,
-          "marginVar": 299.4,
+          "marginVar": 298.5,
           "marginStd": 17.3,
           "_features": {
             "dTS": 0.0033999999999999586,
@@ -26760,13 +26762,13 @@
           "away": "Orlando Magic",
           "home": "Cleveland Cavaliers",
           "line": -1.5,
-          "total": 221.5,
+          "total": 220.5,
           "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 102,
-          "home_ml": -120,
-          "over_ml": -110,
-          "under_ml": -110,
+          "away_ml": -102,
+          "home_ml": -116,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -115,
           "spread_price_home": -105,
           "aS": 113.6,
@@ -26774,7 +26776,7 @@
           "pT": 223.9,
           "margin": -4.8,
           "sDiff": 4.8,
-          "tDiff": 1.5,
+          "tDiff": 2.5,
           "sPick": "Orlando Magic +1.5",
           "sConf": "elite",
           "oPick": "PASS",
@@ -26782,14 +26784,14 @@
           "injuryNote": "Home: Meleek Thomas (out/bench), Evan Mobley (out/star)",
           "pHomeCover": 0.39,
           "pAwayCover": 0.61,
-          "pOver": 0.533,
-          "pUnder": 0.467,
+          "pOver": 0.555,
+          "pUnder": 0.445,
           "pCover": 0.61,
           "pOU": null,
           "minGP": 20.0,
           "pCal": 0.5,
-          "marginVar": 298.1,
-          "marginStd": 17.3,
+          "marginVar": 297.2,
+          "marginStd": 17.2,
           "_features": {
             "dTS": 0.0038874999999999327,
             "dTO": 0.17221249999999996,
@@ -26837,10 +26839,10 @@
           "total": 216.5,
           "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 194,
-          "home_ml": -235,
-          "over_ml": -110,
-          "under_ml": -110,
+          "away_ml": 190,
+          "home_ml": -230,
+          "over_ml": -114,
+          "under_ml": -106,
           "spread_price_away": -114,
           "spread_price_home": -106,
           "aS": 106.2,
@@ -26856,13 +26858,13 @@
           "injuryNote": "Home: Jaden McDaniels (out/star)",
           "pHomeCover": 0.677,
           "pAwayCover": 0.323,
-          "pOver": 0.567,
-          "pUnder": 0.433,
+          "pOver": 0.568,
+          "pUnder": 0.432,
           "pCover": 0.677,
           "pOU": null,
           "minGP": 21.0,
           "pCal": 0.5,
-          "marginVar": 303.0,
+          "marginVar": 302.1,
           "marginStd": 17.4,
           "_features": {
             "dTS": 0.01044999999999996,
@@ -26935,8 +26937,8 @@
           "pOU": null,
           "minGP": 22.0,
           "pCal": 0.5,
-          "marginVar": 298.0,
-          "marginStd": 17.3,
+          "marginVar": 297.1,
+          "marginStd": 17.2,
           "_features": {
             "dTS": -0.03156249999999994,
             "dTO": 0.3184125,
@@ -27009,8 +27011,8 @@
           "pOU": null,
           "minGP": 20.0,
           "pCal": 0.5,
-          "marginVar": 301.5,
-          "marginStd": 17.4,
+          "marginVar": 300.6,
+          "marginStd": 17.3,
           "_features": {
             "dTS": 0.04810000000000003,
             "dTO": -0.1498,
@@ -27060,7 +27062,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         38-58-0   (39.6%)   [graded 96]\n  Elite:       38-58-0   (39.6%)   [graded 96]\n\nFAV/DOG (Spread)\n  Favorites:   21-33-0   (38.9%)   [graded 54]\n  Underdogs:   17-25-0   (40.5%)   [graded 42]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/06/2026, 04:46:49 PM"
+      "ranAt": "12/06/2026, 05:03:44 PM"
     }
   ],
   "weights": {
@@ -27093,5 +27095,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 279.7
+  "residualVar": 278.8
 }

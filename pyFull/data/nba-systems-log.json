@@ -4,7 +4,7 @@
  "description": "Forward record for the pre-registered NBA situational systems. Seven candidates are CARDED (bet) and the model reference is SHADOW (graded, never bet); the carding decision was taken at registry freeze on in-sample evidence, without waiting for the promotion gate, and the five known-junk controls that would have served as the null were dropped the same day. The 2025-26 backtest lives in backtest_history and is held out of the live record on purpose: it is the claim being tested, not evidence for it.",
  "registry_frozen": "2026-09-02",
  "promotion_min_plays": 25,
- "generated": "2026-12-06T22:47:35Z",
+ "generated": "2026-12-06T23:04:33Z",
  "backtest_history": {
   "elite_dog_ml": {
    "w": 54,
@@ -45672,14 +45672,14 @@
    "tier": "candidate",
    "market": "total",
    "side": "UNDER",
-   "play": "UNDER 221.5",
+   "play": "UNDER 220.5",
    "team": "Cleveland Cavaliers",
    "game": "Orlando Magic @ Cleveland Cavaliers",
    "away": "Orlando Magic",
    "home": "Cleveland Cavaliers",
-   "line": 221.5,
-   "price": -110,
-   "book_price": -110,
+   "line": 220.5,
+   "price": -114,
+   "book_price": -114,
    "stake": 1.0,
    "status": "card",
    "result": "pending",
@@ -45724,9 +45724,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
    "startTimeUTC": "2026-12-06T20:40:00.000+00:00"
   },
   {
@@ -45746,9 +45746,9 @@
    "conv_price": 303,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T20:40:00.000+00:00"
   },
   {
@@ -45767,9 +45767,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T20:40:00.000+00:00"
   },
   {
@@ -45788,9 +45788,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T20:40:00.000+00:00"
   },
   {
@@ -45805,8 +45805,8 @@
    "away": "LA Clippers",
    "home": "Minnesota Timberwolves",
    "line": 216.5,
-   "price": -110,
-   "book_price": -110,
+   "price": -106,
+   "book_price": -106,
    "stake": 1.0,
    "status": "card",
    "result": "pending",
@@ -46087,6 +46087,27 @@
    "profit": 0.0,
    "book_profit": 0.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00"
+  },
+  {
+   "date": "20261206",
+   "system": "total_move_under",
+   "tier": "candidate",
+   "market": "total",
+   "side": "UNDER",
+   "play": "UNDER 220.5",
+   "team": "Cleveland Cavaliers",
+   "game": "Orlando Magic @ Cleveland Cavaliers",
+   "away": "Orlando Magic",
+   "home": "Cleveland Cavaliers",
+   "line": 220.5,
+   "price": -114,
+   "book_price": -114,
+   "stake": 1.0,
+   "status": "card",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-06T23:10:00.000+00:00"
   }
  ]
 }
