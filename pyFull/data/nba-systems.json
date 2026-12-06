@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-06T02:32:23Z",
+ "generated": "2026-12-06T03:51:26Z",
  "date": "20261205",
  "dateDisplay": "2026-12-05",
  "registry_frozen": "2026-09-02",
@@ -313,25 +313,6 @@
     "priced": "assumed -110"
    },
    "status": "shadow"
-  },
-  {
-   "id": "fade_model_over_60",
-   "tier": "candidate",
-   "market": "total",
-   "side": "UNDER",
-   "label": "REF: model pOver >= .60 -> fade it, UNDER",
-   "name": "Fade model over (benchmark)",
-   "rule": "pyFull's own projected P(over) >= .60 -> take the UNDER (fade the model). Not situational.",
-   "why": "The model's own over call, faded. 46-67 -22.2% (n=113) in 2025-26 at a real -110, when the model's over was the right side; 10-4 in 2026-27 through Nov 23, when it has not been. Two seasons pointing opposite ways on 127 games. Carded 2026-11-25.",
-   "mechanism": "The model projects an over at 60%+ only occasionally (113 of 1,105 games last season, 14 of 242 this season), when its totals number sits well above the line. Last season those games went over; this season they have gone under. Carried as a benchmark for whether fading the model's biggest totals disagreements means anything. Never carded from this tab.",
-   "backtest": {
-    "w": 46,
-    "l": 67,
-    "units": -25.2,
-    "roi": -0.223,
-    "priced": "real -110"
-   },
-   "status": "card"
   }
  ],
  "today": [
@@ -356,7 +337,7 @@
    "book_profit": 0.0,
    "startTimeUTC": "2026-12-06T00:40:00.000+00:00",
    "started": true,
-   "label": "REF: model pOver >= .60 -> fade it, UNDER"
+   "label": ""
   },
   {
    "date": "20261205",
@@ -387,19 +368,22 @@
    "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
-   "label": "KalmanOff plays this side, Full Season does not -> back it",
    "play": "Memphis Grizzlies +4.5",
    "team": "Memphis Grizzlies",
    "game": "Memphis Grizzlies @ Portland Trail Blazers",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
    "line": 4.5,
-   "spread": 4.5,
-   "total": 223.5,
    "price": -118,
-   "book_price": null,
+   "book_price": -118,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-06T03:10:00.000+00:00",
+   "started": true,
+   "label": "KalmanOff plays this side, Full Season does not -> back it"
   },
   {
    "date": "20261205",
@@ -407,19 +391,22 @@
    "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
-   "label": "Lost the last meeting with this opponent -> ATS",
    "play": "Portland Trail Blazers -4.5",
    "team": "Portland Trail Blazers",
    "game": "Memphis Grizzlies @ Portland Trail Blazers",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
    "line": -4.5,
-   "spread": -4.5,
-   "total": 223.5,
    "price": -104,
-   "book_price": null,
+   "book_price": -104,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-06T03:10:00.000+00:00",
+   "started": true,
+   "label": "Lost the last meeting with this opponent -> ATS"
   },
   {
    "date": "20261205",
@@ -474,19 +461,22 @@
    "tier": "watch",
    "market": "spread",
    "side": "TEAM",
-   "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side",
    "play": "Memphis Grizzlies +4.5",
    "team": "Memphis Grizzlies",
    "game": "Memphis Grizzlies @ Portland Trail Blazers",
    "away": "Memphis Grizzlies",
    "home": "Portland Trail Blazers",
    "line": 4.5,
-   "spread": 4.5,
-   "total": 223.5,
    "price": -118,
-   "book_price": null,
+   "book_price": -118,
+   "stake": 1.0,
    "status": "shadow",
-   "startTimeUTC": "2026-12-06T03:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-06T03:10:00.000+00:00",
+   "started": true,
+   "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side"
   }
  ],
  "records": {
@@ -1357,63 +1347,6 @@
     "units": -10.4,
     "roi": -0.072,
     "priced": "assumed -110"
-   }
-  },
-  "fade_model_over_60": {
-   "live": {
-    "w": 15,
-    "l": 10,
-    "p": 0,
-    "pending": 1,
-    "units": 3.723,
-    "book_units": 3.723,
-    "book_n": 25,
-    "n": 25,
-    "pct": 0.6,
-    "roi": 0.1489
-   },
-   "shadow": {
-    "w": 0,
-    "l": 0,
-    "p": 0,
-    "pending": 0,
-    "units": 0.0,
-    "book_units": 0.0,
-    "book_n": 0,
-    "n": 0,
-    "pct": null,
-    "roi": null
-   },
-   "card": {
-    "w": 15,
-    "l": 10,
-    "p": 0,
-    "pending": 1,
-    "units": 3.723,
-    "book_units": 3.723,
-    "book_n": 25,
-    "n": 25,
-    "pct": 0.6,
-    "roi": 0.1489
-   },
-   "seeded": {
-    "w": 46,
-    "l": 67,
-    "p": 0,
-    "pending": 0,
-    "units": -25.181,
-    "book_units": 0.0,
-    "book_n": 0,
-    "n": 113,
-    "pct": 0.40707964601769914,
-    "roi": -0.22284424778761092
-   },
-   "backtest": {
-    "w": 46,
-    "l": 67,
-    "units": -25.2,
-    "roi": -0.223,
-    "priced": "real -110"
    }
   }
  },
