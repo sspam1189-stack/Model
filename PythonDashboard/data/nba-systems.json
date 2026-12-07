@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-07T17:48:09Z",
+ "generated": "2026-12-07T18:27:18Z",
  "date": "20261207",
  "dateDisplay": "2026-12-07",
  "registry_frozen": "2026-09-02",
@@ -145,13 +145,13 @@
   },
   {
    "id": "fade_spread_move",
-   "tier": "candidate",
+   "tier": "watch",
    "market": "spread",
    "side": "TEAM",
    "label": "Spread moved 1+ against a team during the day -> back it",
    "name": "Fade spread move",
    "rule": "The team's spread at this run is at least 1 point worse for it than the first line saved that day -> back that team ATS at the current line.",
-   "why": "Back the side a 1+ point intraday spread move went against. 47-27 in 2026-27 through Nov 14, in-sample: the rule was written after seeing those games. No 2025-26 backtest exists. Shadow from 2026-11-15.",
+   "why": "Back the side a 1+ point intraday spread move went against. 47-27 in 2026-27 through Nov 14, in-sample: the rule was written after seeing those games. No 2025-26 backtest exists. Since Nov 15 it is 41-37 at break-even (through Dec 6). Shadow from 2026-12-07.",
    "mechanism": "Intraday spread moves are mostly injury news. If the market over-adjusts for a late scratch, the team the line moved against is the value side. Needs a line near tip, so it can only be read late in the day.",
    "backtest": {
     "w": 0,
@@ -160,7 +160,7 @@
     "roi": null,
     "priced": "none"
    },
-   "status": "card"
+   "status": "shadow"
   },
   {
    "id": "total_move_over",

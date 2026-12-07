@@ -330,7 +330,10 @@ SYSTEMS = [
     # 2026-11-25, user decision: unlucky_team_ats back to SHADOW (6-7 on plays
     # made live, 4-5 since it was carded). Its carded plays stay carded in the ledger.
     {
-        "id": "fade_spread_move", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        # 2026-12-07 (user): CARD -> SHADOW. 51-28 through Nov 14 (the games the
+        # rule was written from), 41-37 +0.0u since. Its carded plays stay carded
+        # in the ledger.
+        "id": "fade_spread_move", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
         "label": "Spread moved 1+ against a team during the day -> back it",
         "name": (
             "Fade spread move"),
@@ -341,8 +344,9 @@ SYSTEMS = [
         "why": (
             "Back the side a 1+ point intraday spread move went against. "
             "47-27 in 2026-27 through Nov 14, in-sample: the rule was written "
-            "after seeing those games. No 2025-26 backtest exists. Shadow "
-            "from 2026-11-15."),
+            "after seeing those games. No 2025-26 backtest exists. Since "
+            "Nov 15 it is 41-37 at break-even (through Dec 6). Shadow from "
+            "2026-12-07."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "Intraday spread moves are mostly injury news. If the market "
@@ -610,6 +614,7 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: CARD -> SHADOW. Their carded plays stay carded in the ledger.
 #: 2026-12-05 (user): every shadow system is carded again -- Blowout dog ML and
 #: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
+#: 2026-12-07 (user): Fade spread move CARD -> SHADOW (break-even since Nov 15).
 #: 2026-12-07 (user): Blowout revenge ATS SHADOW -> CARD, 1u on top of Lost last
 #: meeting's 1u (2u on the side). Its 25 back-filled plays stay shadow history.
 #: 2026-11-25 (user): tier now simply follows status -- every CARD system is a
