@@ -245,6 +245,10 @@ SHADOW_MARKETS = {}
 #   better, still not a bet, so the shadow tag stays on. The weight only
 #   moves players on those teams, so it changes no pick that is bet.
 SHADOW_NEW_ABSENCE = True
+# 2026-12-07 (user): rebounds are not skipped. Rebounds unders with a
+#   teammate newly out went 12-6 +2.1u in the 2026-27 replay, as good as the
+#   rest (18 picks). Assists (19-14 -0.1u) and threes (14-11 -2.2u) stay skipped.
+SHADOW_NEW_ABSENCE_EXEMPT = {"rebounds"}
 ABSENCE_MINUTES_WEIGHT = 0.35
 
 DISABLED_MARKETS = {"steals", "blocks", "turnovers", "points", "pts_rebs_asts"}

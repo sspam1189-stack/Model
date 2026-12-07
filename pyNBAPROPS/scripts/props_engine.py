@@ -21,7 +21,7 @@ from scipy.stats import t as t_dist
 from defaults import (
     PROP_T_DF, ROLLING_WINDOW, DECAY_FACTOR, MIN_GAMES, MIN_MINUTES,
     MARKET_THRESHOLDS, VAR_MULT, MIN_EDGE, MAX_EDGE, MIN_LINE, MAX_JUICE,
-    ABSENCE_MINUTES_WEIGHT, SHADOW_NEW_ABSENCE,
+    ABSENCE_MINUTES_WEIGHT, SHADOW_NEW_ABSENCE, SHADOW_NEW_ABSENCE_EXEMPT,
     UNDER_ONLY_MARKETS, DISABLED_MARKETS,
     OPP_STAT_KEY, OPP_ADJ_WEIGHT, PACE_ADJ_WEIGHT,
     SEASON_ANCHOR_WEIGHT, PER36_STAT_KEY,
@@ -502,7 +502,8 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
 
             prop = _make_prop(name, team, market, proj, std, line_lookup, latest_opp,
                               low_data_std=low_data_std)
-            if prop and new_absence and SHADOW_NEW_ABSENCE and prop.get("pick") != "PASS":
+            if (prop and new_absence and SHADOW_NEW_ABSENCE and prop.get("pick") != "PASS"
+                    and market not in SHADOW_NEW_ABSENCE_EXEMPT):
                 prop["shadow"] = True
                 prop["shadowReason"] = "teammate_out"
             # Assists OVER at 65%+ on the second projection (2026-12-07, user).
