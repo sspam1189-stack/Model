@@ -36,9 +36,9 @@ NB_SIZE = {"assists": 17.26, "rebounds": 16.12}          # negative-binomial siz
 STAT = {"assists": "ast", "rebounds": "reb"}
 
 # The plays taken from this projection.
-# 2026-12-07 (user): rebounds OVER at 68%+. Two-season test: 39-31 -1.5u
-#   (2025-26) and 29-15 +6.9u (2026-27); 70%+ was 31-18 and 21-8.
-V2_OVER_THRESHOLD = {"assists": 0.65, "rebounds": 0.68}
+# 2026-12-07 (user): rebounds OVER at 70%+. Two-season test: 31-18 +5.4u
+#   (2025-26) and 21-8 +7.9u (2026-27). 68% lost in 2025-26 (39-31 -1.5u).
+V2_OVER_THRESHOLD = {"assists": 0.65, "rebounds": 0.70}
 V2_MIN_LINE = {"assists": 2.5, "rebounds": 3.5}
 V2_MAX_JUICE = -200
 
