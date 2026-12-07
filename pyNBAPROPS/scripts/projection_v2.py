@@ -8,8 +8,8 @@ moves minutes when teammates are newly out or returning.
 
 Fitted on 2025-26 (Jan-Apr, 24,873 lines) and tested untouched on 2026-27:
 average miss on assists 1.76 (engine 1.83, book 1.76). Betting it against real
-prices loses about the vig in every market and side except one, which is the
-only use made of it here:
+prices loses about the vig in nearly every market and side. It is used here
+only for the over plays listed in V2_OVER_THRESHOLD, starting with:
 
     assists OVER at 65%+ : 67-35 +11.0u (2025-26), 34-19 +4.6u (2026-27)
 
@@ -30,14 +30,16 @@ MIN_BETA = [4.277538, 0.158587, 0.188306, 0.194731, 0.202966, 0.101556,
             0.114673, 0.046459, -0.288047, 0.244575, -0.893326]
 PRIOR_MINUTES = 500.0        # last season's rate counts as this many minutes
 PRIOR_MIN_SAMPLE = 300.0     # ...if the player logged at least this many
-RECENT_WEIGHT = {"assists": 0.3}      # weight on the last-10 per-minute rate
-OPP_EXPONENT = {"assists": 1.0}       # opponent allowed / league average
-NB_SIZE = {"assists": 17.26}          # negative-binomial size (spread)
-STAT = {"assists": "ast"}
+RECENT_WEIGHT = {"assists": 0.3, "rebounds": 0.0}      # weight on the last-10 per-minute rate
+OPP_EXPONENT = {"assists": 1.0, "rebounds": 0.75}       # opponent allowed / league average
+NB_SIZE = {"assists": 17.26, "rebounds": 16.12}          # negative-binomial size (spread)
+STAT = {"assists": "ast", "rebounds": "reb"}
 
-# The one play taken from this projection.
-V2_OVER_THRESHOLD = {"assists": 0.65}
-V2_MIN_LINE = {"assists": 2.5}
+# The plays taken from this projection.
+# 2026-12-07 (user): rebounds OVER at 68%+. Two-season test: 39-31 -1.5u
+#   (2025-26) and 29-15 +6.9u (2026-27); 70%+ was 31-18 and 21-8.
+V2_OVER_THRESHOLD = {"assists": 0.65, "rebounds": 0.68}
+V2_MIN_LINE = {"assists": 2.5, "rebounds": 3.5}
 V2_MAX_JUICE = -200
 
 
@@ -96,14 +98,16 @@ def build_context(player_logs, injury_report, team_date_roster, team_name_to_pid
     for pv in prior.values():
         for g in pv:
             key = (g.get("team"), g.get("game_date"))
-            m = made.setdefault(key, {"ast": 0.0})
-            m["ast"] += g.get("ast", 0) or 0
+            m = made.setdefault(key, {"ast": 0.0, "reb": 0.0})
+            for _k in m:
+                m[_k] += g.get(_k, 0) or 0
             opp_of[key] = g.get("opp")
     allowed = {}
-    league = []
+    league = {}
     for key, tot in made.items():
-        allowed.setdefault(opp_of.get(key), []).append(tot["ast"])
-        league.append(tot["ast"])
+        for _k, _v in tot.items():
+            allowed.setdefault((opp_of.get(key), _k), []).append(_v)
+            league.setdefault(_k, []).append(_v)
 
     teams = {}
     for team, ds in dates_by_team.items():
@@ -161,8 +165,9 @@ def project(ctx, pid, team, opp, market):
     lam = RECENT_WEIGHT.get(market, 0.0)
     rate = (1 - lam) * rs + lam * r10
 
-    oa = ctx["allowed"].get(opp, [])
-    ratio = (_mean(oa) / _mean(ctx["league"])) if len(oa) >= 8 and ctx["league"] else 1.0
+    oa = ctx["allowed"].get((opp, k), [])
+    lg = ctx["league"].get(k, [])
+    ratio = (_mean(oa) / _mean(lg)) if len(oa) >= 8 and lg else 1.0
     return rate * pmin * ratio ** OPP_EXPONENT.get(market, 0.0), pmin
 
 
