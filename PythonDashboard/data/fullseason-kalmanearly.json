@@ -28138,7 +28138,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.04616379236755951
+        "edgeShrink": 0.048530909058283625
       },
       "weightsNext": {
         "wOFF": 1,
@@ -28160,7 +28160,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.04616379236755951
+        "edgeShrink": 0.048530909058283625
       },
       "games": [
         {
@@ -28229,8 +28229,8 @@
             "away": "lineup -0.5 pts (out: Mark Williams, Dejounte Murray)"
           },
           "trends": {
-            "away": "ATS +/- -1.4 \u00b7 Over 42.9% \u00b7 Under 57.1% \u00b7 O/U +/- 0.7",
-            "home": "ATS +/- 3.0 \u00b7 Over 59.1% \u00b7 Under 40.9% \u00b7 O/U +/- 3.8"
+            "away": "ATS +/- -1.4 \u00b7 Over 45.5% \u00b7 Under 54.6% \u00b7 O/U +/- 1.2",
+            "home": "ATS +/- 3.0 \u00b7 Over 60.9% \u00b7 Under 39.1% \u00b7 O/U +/- 4.1"
           },
           "awayScore": 110.0,
           "homeScore": 121.0
@@ -28319,7 +28319,9 @@
           "trends": {
             "away": "ATS +/- 0.2 \u00b7 Over 52.2% \u00b7 Under 47.8% \u00b7 O/U +/- -0.2",
             "home": "ATS +/- 1.0 \u00b7 Over 30.4% \u00b7 Under 69.6% \u00b7 O/U +/- -4.8"
-          }
+          },
+          "awayScore": 109.0,
+          "homeScore": 136.0
         },
         {
           "away": "Washington Wizards",
@@ -28643,21 +28645,21 @@
           "away": "Sacramento Kings",
           "home": "Denver Nuggets",
           "line": -14.5,
-          "total": 229.5,
+          "total": 230.5,
           "startTimeUTC": "2026-12-07T02:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 610,
-          "home_ml": -900,
-          "over_ml": -115,
-          "under_ml": -105,
-          "spread_price_away": -114,
-          "spread_price_home": -106,
+          "away_ml": 640,
+          "home_ml": -950,
+          "over_ml": -118,
+          "under_ml": -104,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
           "aS": 105.8,
           "hS": 116.9,
           "pT": 222.7,
           "margin": -3.4,
           "sDiff": 3.4,
-          "tDiff": -5.6,
+          "tDiff": -6.6,
           "sPick": "Sacramento Kings +14.5",
           "sConf": "elite",
           "oPick": "PASS",
@@ -28665,13 +28667,13 @@
           "injuryNote": "Away: Zach LaVine (out/star)",
           "pHomeCover": 0.415,
           "pAwayCover": 0.585,
-          "pOver": 0.369,
-          "pUnder": 0.631,
+          "pOver": 0.346,
+          "pUnder": 0.654,
           "pCover": 0.585,
           "pOU": null,
           "minGP": 20.0,
           "pCal": 0.504,
-          "marginVar": 252.9,
+          "marginVar": 253.7,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.04810000000000003,
@@ -28728,7 +28730,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         34-50-0   (40.5%)   [graded 84]\n  Elite:       34-50-0   (40.5%)   [graded 84]\n\nFAV/DOG (Spread)\n  Favorites:   17-29-0   (37.0%)   [graded 46]\n  Underdogs:   17-21-0   (44.7%)   [graded 38]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/06/2026, 05:04:06 PM"
+      "ranAt": "12/06/2026, 06:47:30 PM"
     }
   ],
   "weights": {
@@ -28761,5 +28763,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 234.3
+  "residualVar": 235.1
 }

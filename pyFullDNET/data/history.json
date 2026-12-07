@@ -26592,8 +26592,8 @@
           "h2hRecord": null,
           "h2hNote": null,
           "trends": {
-            "away": "ATS +/- -1.4 \u00b7 Over 42.9% \u00b7 Under 57.1% \u00b7 O/U +/- 0.7",
-            "home": "ATS +/- 3.0 \u00b7 Over 59.1% \u00b7 Under 40.9% \u00b7 O/U +/- 3.8"
+            "away": "ATS +/- -1.4 \u00b7 Over 45.5% \u00b7 Under 54.6% \u00b7 O/U +/- 1.2",
+            "home": "ATS +/- 3.0 \u00b7 Over 60.9% \u00b7 Under 39.1% \u00b7 O/U +/- 4.1"
           },
           "awayScore": 110.0,
           "homeScore": 121.0
@@ -26676,7 +26676,9 @@
           "trends": {
             "away": "ATS +/- 0.2 \u00b7 Over 52.2% \u00b7 Under 47.8% \u00b7 O/U +/- -0.2",
             "home": "ATS +/- 1.0 \u00b7 Over 30.4% \u00b7 Under 69.6% \u00b7 O/U +/- -4.8"
-          }
+          },
+          "awayScore": 109.0,
+          "homeScore": 136.0
         },
         {
           "away": "Washington Wizards",
@@ -26983,21 +26985,21 @@
           "away": "Sacramento Kings",
           "home": "Denver Nuggets",
           "line": -14.5,
-          "total": 229.5,
+          "total": 230.5,
           "startTimeUTC": "2026-12-07T02:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 610,
-          "home_ml": -900,
-          "over_ml": -115,
-          "under_ml": -105,
-          "spread_price_away": -114,
-          "spread_price_home": -106,
+          "away_ml": 640,
+          "home_ml": -950,
+          "over_ml": -118,
+          "under_ml": -104,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
           "aS": 108.9,
           "hS": 119.0,
           "pT": 227.9,
           "margin": -4.4,
           "sDiff": 4.4,
-          "tDiff": -5.6,
+          "tDiff": -6.6,
           "sPick": "Sacramento Kings +14.5",
           "sConf": "elite",
           "oPick": "PASS",
@@ -27005,14 +27007,14 @@
           "injuryNote": "Away: Zach LaVine (out/star)",
           "pHomeCover": 0.4,
           "pAwayCover": 0.6,
-          "pOver": 0.379,
-          "pUnder": 0.621,
+          "pOver": 0.359,
+          "pUnder": 0.641,
           "pCover": 0.6,
           "pOU": null,
           "minGP": 20.0,
           "pCal": 0.5,
-          "marginVar": 300.6,
-          "marginStd": 17.3,
+          "marginVar": 301.7,
+          "marginStd": 17.4,
           "_features": {
             "dTS": 0.04810000000000003,
             "dTO": -0.1498,
@@ -27062,7 +27064,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         38-58-0   (39.6%)   [graded 96]\n  Elite:       38-58-0   (39.6%)   [graded 96]\n\nFAV/DOG (Spread)\n  Favorites:   21-33-0   (38.9%)   [graded 54]\n  Underdogs:   17-25-0   (40.5%)   [graded 42]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/06/2026, 05:03:44 PM"
+      "ranAt": "12/06/2026, 06:47:04 PM"
     }
   ],
   "weights": {
@@ -27095,5 +27097,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 278.8
+  "residualVar": 279.9
 }
