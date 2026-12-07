@@ -684,7 +684,8 @@ function esc(v) { return String(v ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt
 function fmtNum(v, d) { return Number.isFinite(v) ? v.toFixed(d) : '\u2014'; }
 function winPct(w, l) { return (w + l) > 0 ? (100 * w / (w + l)) : 0; }
 function fmtPct(v) { return Number.isFinite(v) ? v.toFixed(2) + '%' : '\u2014'; }
-function fmtProb(v) { return Number.isFinite(v) ? (v * 100).toFixed(2) + '%' : '\u2014'; }
+// two decimals, cut not rounded, so a 57.997% pass never reads as 58.00%
+function fmtProb(v) { return Number.isFinite(v) ? (Math.floor(v * 10000 + 1e-6) / 100).toFixed(2) + '%' : '\u2014'; }
 // Per-pick unit calculation using risk-to-win-1u convention (industry std).
 //   + odds: risk 1u to win (odds/100)u   → WIN +odds/100, LOSS -1
 //   - odds: risk (|odds|/100)u to win 1u → WIN +1, LOSS -|odds|/100
