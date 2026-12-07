@@ -282,6 +282,7 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
                 team_home_lookup[home] = True
                 team_home_lookup[away] = False
 
+    _new_absence = {}   # team -> regular teammate newly out tonight
     for pid, games in player_logs.items():
         if not games:
             continue
@@ -324,6 +325,17 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
             if absent_pids:
                 recent = filter_games_by_lineup_context(
                     recent, int(pid), team, absent_pids, team_date_roster)
+
+        # A regular teammate newly out tonight: this player's recent minutes
+        # understate tonight's role, so any pick is tracked as shadow, not bet.
+        if team not in _new_absence:
+            try:
+                from sources.game_context import team_has_new_absence
+                _new_absence[team] = team_has_new_absence(
+                    team, injury_report, team_name_to_pid, team_date_roster, g_date)
+            except Exception:
+                _new_absence[team] = False
+        new_absence = _new_absence[team]
 
         # Two windows over the same games:
         #   qualified  -> per-minute RATES, needs meaningful-minutes samples
@@ -457,6 +469,9 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
 
             prop = _make_prop(name, team, market, proj, std, line_lookup, latest_opp,
                               low_data_std=low_data_std)
+            if prop and new_absence and prop.get("pick") != "PASS":
+                prop["shadow"] = True
+                prop["shadowReason"] = "teammate_out"
             if prop:
                 projections.append(prop)
 

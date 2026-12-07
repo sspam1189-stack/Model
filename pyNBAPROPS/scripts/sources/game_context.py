@@ -597,6 +597,30 @@ def get_absent_player_ids(team, injury_report, team_name_to_pid, min_mpg=15.0):
     return absent
 
 
+def team_has_new_absence(team, injury_report, team_name_to_pid, team_date_roster,
+                         before_date, min_mpg=20.0, lookback=3):
+    """
+    True when a regular (>= min_mpg) teammate is OUT/DOUBTFUL tonight but played
+    in one of the team's last `lookback` games, i.e. the absence is new and the
+    remaining players' recent minutes do not reflect it yet.
+
+    2026-12-07 (user): prop unders with such an absence went 64-61 -15.9u in
+    2026-27 (players averaged 3-6 more minutes than their last 10), against
+    65-36 +7.7u without one. Picks on these teams are tagged shadow.
+    """
+    if not injury_report or not team_date_roster or not team_name_to_pid:
+        return False
+    dates = sorted(d for (t, d) in team_date_roster
+                   if t == team and d and (not before_date or d < before_date))[-lookback:]
+    if not dates:
+        return False
+    recent = set()
+    for d in dates:
+        recent |= team_date_roster.get((team, d), set())
+    return bool(get_absent_player_ids(team, injury_report, team_name_to_pid,
+                                      min_mpg=min_mpg) & recent)
+
+
 def filter_games_by_lineup_context(player_games, player_id, team,
                                     absent_pids, team_date_roster,
                                     min_games=5):
