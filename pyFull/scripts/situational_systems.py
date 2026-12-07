@@ -488,6 +488,30 @@ SYSTEMS = [
                            and r["_fs_op"] >= 0.58 and not r["_ko_op"] >= 0.58),
     },
     {
+        # Added 2026-12-06 (user decision), CARD from the start. Eleven games,
+        # all 2026-27, found after the fact. Nothing is back-filled.
+        "id": "fade_ko1_fs2_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        "label": "KalmanOff 1u and Full Season 2u on the other team -> back this side",
+        "name": (
+            "Fade KalmanOff 1u / Full Season 2u"),
+        "rule": (
+            "KalmanOff has the OTHER team as a 1u play (58% to under 65%) and "
+            "Full Season has that same team as a 2u play (65%+) -> back this "
+            "team ATS."),
+        "why": (
+            "Fade the play when Full Season is the more confident of the two "
+            "models. Those plays went 1-10 in 2026-27 through Dec 5 (0-4 "
+            "since Nov 25), in-sample. No earlier season to test on. Carded "
+            "2026-12-06."),
+        "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
+        "mechanism": (
+            "KalmanOff wins where it disagrees with Full Season. Here Full "
+            "Season is shouting and KalmanOff only agrees quietly, so the "
+            "play is mostly the Kalman correction's opinion."),
+        "test": lambda r: (r.get("_ko_op") is not None and r.get("_fs_op") is not None
+                           and 0.58 <= r["_ko_op"] < 0.65 and r["_fs_op"] >= 0.65),
+    },
+    {
         # CARDED 2026-12-05 (user decision), a few hours after it was added.
         # Added 2026-12-05 (user decision), SHADOW: graded forward, never bet.
         # Found in a scan of about 110 ideas, on 2026-27 only -- three to five
@@ -564,6 +588,8 @@ SYSTEMS = [
 BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-05 (user): Juiced side ATS moved CARD -> SHADOW (34-34 over its first
 #: two live weeks). Its carded plays stay carded in the ledger.
+#: 2026-12-06 (user): Fade KalmanOff 1u / Full Season 2u added, CARD. The
+#: dashboard flags the matching KalmanOff play SKIP.
 #: 2026-12-06 (user): Blowout revenge ATS added, SHADOW.
 #: 2026-12-06 (user): Juiced side ATS carded again (SHADOW -> CARD). Its one
 #: graded shadow play (Dec 5) is relabelled card with was_shadow.

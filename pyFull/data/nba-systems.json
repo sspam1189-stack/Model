@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-07T02:32:35Z",
+ "generated": "2026-12-07T03:11:12Z",
  "date": "20261206",
  "dateDisplay": "2026-12-06",
  "registry_frozen": "2026-09-02",
@@ -267,6 +267,25 @@
    "rule": "Full Season has the OPPONENT at 58%+ to cover (line inside 18) and KalmanOff does not have that play -> back this team ATS.",
    "why": "Fade Full Season plays that KalmanOff does not share. 16-6 in 2026-27 through Nov 24, in-sample (1-1 through Nov 8, 15-5 after). No earlier season to test on. Carded 2026-11-25.",
    "mechanism": "The mirror of KalmanOff-only play: a play that exists only because of the Kalman correction has lost. Two weeks of it, on few games.",
+   "backtest": {
+    "w": 0,
+    "l": 0,
+    "units": null,
+    "roi": null,
+    "priced": "none"
+   },
+   "status": "card"
+  },
+  {
+   "id": "fade_ko1_fs2_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "label": "KalmanOff 1u and Full Season 2u on the other team -> back this side",
+   "name": "Fade KalmanOff 1u / Full Season 2u",
+   "rule": "KalmanOff has the OTHER team as a 1u play (58% to under 65%) and Full Season has that same team as a 2u play (65%+) -> back this team ATS.",
+   "why": "Fade the play when Full Season is the more confident of the two models. Those plays went 1-10 in 2026-27 through Dec 5 (0-4 since Nov 25), in-sample. No earlier season to test on. Carded 2026-12-06.",
+   "mechanism": "KalmanOff wins where it disagrees with Full Season. Here Full Season is shouting and KalmanOff only agrees quietly, so the play is mostly the Kalman correction's opinion.",
    "backtest": {
     "w": 0,
     "l": 0,
@@ -1579,6 +1598,63 @@
     "n": 37,
     "pct": 0.7027027027027027,
     "roi": 0.3383486486486488
+   },
+   "seeded": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "backtest": {
+    "w": 0,
+    "l": 0,
+    "units": null,
+    "roi": null,
+    "priced": "none"
+   }
+  },
+  "fade_ko1_fs2_ats": {
+   "live": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "shadow": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
+   },
+   "card": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 0,
+    "n": 0,
+    "pct": null,
+    "roi": null
    },
    "seeded": {
     "w": 0,
