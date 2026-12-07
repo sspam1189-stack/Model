@@ -177,12 +177,23 @@ def _model_probs(folder):
     out = {}
     try:
         with open(path, encoding="utf-8") as f:
-            for run in json.load(f).get("runs", []):
-                for g in run.get("games", []):
-                    if g.get("pHomeCover") is None or g.get("pAwayCover") is None or g.get("line") is None:
-                        continue
-                    out[(run.get("date"), g.get("away"), g.get("home"))] = (
-                        g["pHomeCover"], g["pAwayCover"], g["line"]) + play_units(g)
+            runs = json.load(f).get("runs", [])
+        # The warm-up: every date before the model's first official pick of
+        # the season. It logs PASS on everything then (teams short of 10
+        # games), so a side counts as a play at 58%+ (2u at 65%+) -- user,
+        # 2026-12-07: a real 58% counts. From the first official pick on, only
+        # the official play counts.
+        official = [str(run.get("date")) for run in runs
+                    if any(g.get("sPick") not in (None, "PASS") for g in run.get("games", []))]
+        first_official = min(official) if official else "99999999"
+        for run in runs:
+            warmup = str(run.get("date")) < first_official
+            for g in run.get("games", []):
+                if g.get("pHomeCover") is None or g.get("pAwayCover") is None or g.get("line") is None:
+                    continue
+                units = _pct_units(g) if warmup else play_units(g)
+                out[(run.get("date"), g.get("away"), g.get("home"))] = (
+                    g["pHomeCover"], g["pAwayCover"], g["line"]) + units
     except Exception:
         out = {}
     _MODEL_CACHE.clear()
@@ -202,6 +213,14 @@ def play_units(g):
     p = g.get("pHomeCover") if home else g.get("pAwayCover")
     u = g.get("stakeUnits") or (2 if (p or 0) >= 0.65 else 1)
     return (u, 0) if home else (0, u)
+
+
+def _pct_units(g):
+    """(home units, away units) from the cover percentage alone -- used only
+    for the warm-up, when the model makes no official picks."""
+    ph, pa = g["pHomeCover"], g["pAwayCover"]
+    u = lambda p: 2 if p >= 0.65 else (1 if p >= 0.58 else 0)
+    return (u(ph), 0) if ph >= pa else (0, u(pa))
 
 
 def _model_plays(rows):
