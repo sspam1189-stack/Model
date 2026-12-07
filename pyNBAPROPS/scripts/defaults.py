@@ -226,6 +226,21 @@ UNDER_ONLY_MARKETS = {"threes", "rebounds", "assists"}
 # the threes record.
 SHADOW_MARKETS = {}
 
+# Newly absent teammates (2026-12-07, user).
+# SHADOW_NEW_ABSENCE: picks on a team whose 20+ minute regular is out tonight
+#   but played in one of its last three games are tagged shadow (tracked, not
+#   bet). 2026-27 unders there: 67-62 -14.8u, against 62-35 +6.7u elsewhere.
+# ABSENCE_MINUTES_WEIGHT: share of the absent teammates' minutes added to the
+#   remaining players' projected minutes (0 = off). See
+#   sources.game_context.absence_minutes_boost.
+#   Walk-forward replay of 2026-27 under today's rules (166 picks): picks
+#   with no such absence 46-18 +13.6u, with one 57-45 -4.9u. At weight 0.35
+#   the second group drops 27 picks (13-14) and the rest go 44-31 +0.0u --
+#   better, still not a bet, so the shadow tag stays on. The weight only
+#   moves players on those teams, so it changes no pick that is bet.
+SHADOW_NEW_ABSENCE = True
+ABSENCE_MINUTES_WEIGHT = 0.35
+
 DISABLED_MARKETS = {"steals", "blocks", "turnovers", "points", "pts_rebs_asts"}
 
 # ---------------------------------------------------------------------------

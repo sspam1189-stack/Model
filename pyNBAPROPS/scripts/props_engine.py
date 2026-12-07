@@ -21,6 +21,7 @@ from scipy.stats import t as t_dist
 from defaults import (
     PROP_T_DF, ROLLING_WINDOW, DECAY_FACTOR, MIN_GAMES, MIN_MINUTES,
     MARKET_THRESHOLDS, VAR_MULT, MIN_EDGE, MAX_EDGE, MIN_LINE, MAX_JUICE,
+    ABSENCE_MINUTES_WEIGHT, SHADOW_NEW_ABSENCE,
     UNDER_ONLY_MARKETS, DISABLED_MARKETS,
     OPP_STAT_KEY, OPP_ADJ_WEIGHT, PACE_ADJ_WEIGHT,
     SEASON_ANCHOR_WEIGHT, PER36_STAT_KEY,
@@ -283,6 +284,14 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
                 team_home_lookup[away] = False
 
     _new_absence = {}   # team -> regular teammate newly out tonight
+    # Extra minutes for players whose regular teammates are newly out.
+    try:
+        from sources.game_context import absence_minutes_boost
+        _min_boost = absence_minutes_boost(
+            player_logs, injury_report, team_name_to_pid, team_date_roster,
+            game_date, ABSENCE_MINUTES_WEIGHT)
+    except Exception:
+        _min_boost = {}
     for pid, games in player_logs.items():
         if not games:
             continue
@@ -372,6 +381,8 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
         # --- Projected minutes ---
         is_b2b = detect_b2b_from_game_logs(games, g_date)
         proj_min = project_minutes(min_window, adv_stats=adv, is_b2b=is_b2b)
+        if _min_boost.get(pid):
+            proj_min = min(40.0, proj_min + _min_boost[pid])
 
         if proj_min < 12:
             continue  # Skip players projected for very few minutes
@@ -469,7 +480,7 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
 
             prop = _make_prop(name, team, market, proj, std, line_lookup, latest_opp,
                               low_data_std=low_data_std)
-            if prop and new_absence and prop.get("pick") != "PASS":
+            if prop and new_absence and SHADOW_NEW_ABSENCE and prop.get("pick") != "PASS":
                 prop["shadow"] = True
                 prop["shadowReason"] = "teammate_out"
             if prop:

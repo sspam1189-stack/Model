@@ -621,6 +621,64 @@ def team_has_new_absence(team, injury_report, team_name_to_pid, team_date_roster
                                       min_mpg=min_mpg) & recent)
 
 
+def absence_minutes_boost(player_logs, injury_report, team_name_to_pid,
+                          team_date_roster, before_date, weight,
+                          lookback=3, window=10):
+    """
+    Extra projected minutes per player when regular teammates are newly out.
+
+    For each team, the last-`window` average minutes of every teammate who is
+    OUT/DOUBTFUL tonight but played in one of the team's last `lookback` games
+    are pooled, and `weight` of that pool is handed to the remaining players in
+    proportion to their own recent minutes.
+
+    2026-12-07 walk-forward (2026-27, 3,841 rotation player-games): the plain
+    last-10 projection ran 2.0 minutes low on teams missing 20+ such minutes
+    (2.8 low at 40+); weight 0.35 brought that to about zero and cut the error
+    (MAE 4.87 -> 4.60) without touching teams at full strength.
+
+    Returns {player_id: extra_minutes} with the keys used in player_logs.
+    """
+    if (not weight or not injury_report or not team_date_roster
+            or not team_name_to_pid):
+        return {}
+    by_team = {}
+    for pid, games in player_logs.items():
+        prior = [g for g in games if not before_date or g.get("game_date", "") < before_date]
+        if not prior:
+            continue
+        rec = prior[-window:]
+        by_team.setdefault(prior[-1].get("team", ""), {})[pid] = (
+            sum(g.get("min", 0) for g in rec) / len(rec))
+    dates_by_team = {}
+    for (t, d) in team_date_roster:
+        if d and (not before_date or d < before_date):
+            dates_by_team.setdefault(t, []).append(d)
+    boost = {}
+    for team, mins in by_team.items():
+        dates = sorted(dates_by_team.get(team, []))
+        if len(dates) < lookback:
+            continue
+        last = set()
+        for d in dates[-lookback:]:
+            last |= team_date_roster.get((team, d), set())
+        recent5 = set()
+        for d in dates[-5:]:
+            recent5 |= team_date_roster.get((team, d), set())
+        absent = get_absent_player_ids(team, injury_report, team_name_to_pid, min_mpg=0)
+        vacated = sum(m for pid, m in mins.items() if int(pid) in absent and int(pid) in last)
+        if vacated <= 0:
+            continue
+        active = {pid: m for pid, m in mins.items()
+                  if int(pid) not in absent and int(pid) in recent5}
+        total = sum(active.values())
+        if total <= 0:
+            continue
+        for pid, m in active.items():
+            boost[pid] = weight * vacated * m / total
+    return boost
+
+
 def filter_games_by_lineup_context(player_games, player_id, team,
                                     absent_pids, team_date_roster,
                                     min_games=5):

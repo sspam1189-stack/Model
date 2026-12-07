@@ -244,6 +244,7 @@ def backfill(season="2025-26", start_game=15, start_date=None, use_real_lines=Tr
             injury_report=injury_report,
             team_date_roster=team_date_roster,
             team_name_to_pid=team_name_to_pid,
+            game_date=game_date,
         )
 
         # Phase 5: Grade projections against actuals
