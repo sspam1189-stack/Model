@@ -453,10 +453,10 @@ SYSTEMS = [
             "KalmanOff has this team at 58%+ to cover (line inside 18) and "
             "Full Season does not have the same play -> back the team ATS."),
         "why": (
-            "KalmanOff plays that Full Season does not share. 25-5 in 2026-27 "
-            "through Nov 24, in-sample (6-2 through Nov 8, 19-3 after, when "
-            "the Kalman correction became active). No earlier season to test "
-            "on. Carded 2026-11-25."),
+            "KalmanOff plays that Full Season does not share. Counted by the "
+            "models' official plays (which began Nov 9): 19-4 in 2026-27 "
+            "through Nov 24, in-sample. No earlier season to test on. Carded "
+            "2026-11-25."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "The Kalman correction moves each team toward how it has done "
@@ -477,9 +477,10 @@ SYSTEMS = [
             "Full Season has the OPPONENT at 58%+ to cover (line inside 18) "
             "and KalmanOff does not have that play -> back this team ATS."),
         "why": (
-            "Fade Full Season plays that KalmanOff does not share. 16-6 in "
-            "2026-27 through Nov 24, in-sample (1-1 through Nov 8, 15-5 "
-            "after). No earlier season to test on. Carded 2026-11-25."),
+            "Fade Full Season plays that KalmanOff does not share. Counted by "
+            "the models' official plays (which began Nov 9): 15-5 in 2026-27 "
+            "through Nov 24, in-sample. No earlier season to test on. Carded "
+            "2026-11-25."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "The mirror of KalmanOff-only play: a play that exists only "
@@ -592,6 +593,9 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: dashboard flags the matching KalmanOff play SKIP.
 #: 2026-12-06 (user): the three Kalman-family systems now read each model's
 #: official play (sPick / stakeUnits), not the rounded cover probability.
+#: 2026-12-07 (user): recount by official plays. Ten back-filled warm-up
+#: entries (Nov 2-7, before any model made an official play) removed from
+#: the ledger: eight KalmanOff-only (6-2), two Fade Full Season-only (1-1).
 #: 2026-12-06 (user): Blowout revenge ATS added, SHADOW.
 #: 2026-12-06 (user): Juiced side ATS carded again (SHADOW -> CARD). Its one
 #: graded shadow play (Dec 5) is relabelled card with was_shadow.
