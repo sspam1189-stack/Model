@@ -489,7 +489,7 @@ SYSTEMS = [
                            and r["_fs_ou"] >= 1 and r["_ko_ou"] == 0),
     },
     {
-        # Added 2026-12-06 (user decision), CARD from the start. Eleven games,
+        # Added 2026-12-06 (user decision), CARD from the start. Eight games,
         # all 2026-27, found after the fact. Nothing is back-filled.
         "id": "fade_ko1_fs2_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
         "label": "KalmanOff 1u and Full Season 2u on the other team -> back this side",
@@ -501,9 +501,9 @@ SYSTEMS = [
             "team ATS."),
         "why": (
             "Fade the play when Full Season is the more confident of the two "
-            "models. Those plays went 1-10 in 2026-27 through Dec 5 (0-4 "
-            "since Nov 25), in-sample. No earlier season to test on. Carded "
-            "2026-12-06."),
+            "models. Counted by the models' official plays, those went 0-8 "
+            "in 2026-27 through Dec 5 (0-4 since Nov 25), in-sample. No "
+            "earlier season to test on. Carded 2026-12-06."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "KalmanOff wins where it disagrees with Full Season. Here Full "

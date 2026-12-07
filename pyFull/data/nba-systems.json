@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-07T04:33:34Z",
+ "generated": "2026-12-07T04:34:45Z",
  "date": "20261206",
  "dateDisplay": "2026-12-06",
  "registry_frozen": "2026-09-02",
@@ -284,7 +284,7 @@
    "label": "KalmanOff 1u and Full Season 2u on the other team -> back this side",
    "name": "Fade KalmanOff 1u / Full Season 2u",
    "rule": "KalmanOff has the OTHER team as a 1u play (58% to under 65%) and Full Season has that same team as a 2u play (65%+) -> back this team ATS.",
-   "why": "Fade the play when Full Season is the more confident of the two models. Those plays went 1-10 in 2026-27 through Dec 5 (0-4 since Nov 25), in-sample. No earlier season to test on. Carded 2026-12-06.",
+   "why": "Fade the play when Full Season is the more confident of the two models. Counted by the models' official plays, those went 0-8 in 2026-27 through Dec 5 (0-4 since Nov 25), in-sample. No earlier season to test on. Carded 2026-12-06.",
    "mechanism": "KalmanOff wins where it disagrees with Full Season. Here Full Season is shouting and KalmanOff only agrees quietly, so the play is mostly the Kalman correction's opinion.",
    "backtest": {
     "w": 0,

@@ -209,10 +209,14 @@ function nbapTakeCard(d) {
   games.forEach(g => {
     const o = (g.official || {}).pyFullKalmanOff || ((g.models.pyFullKalmanOff || {}).units ? g.models.pyFullKalmanOff : null);
     if (!o || !o.units) return;
-    // KalmanOff 1u where Full Season has the same side at 2u: 1-10 through
-    // Dec 5, so it is flagged SKIP (user, 2026-12-06). The Systems tab cards
+    // KalmanOff 1u where Full Season has the same side at 2u: 0-8 by official
+    // plays through Dec 5, so it is flagged SKIP (user, 2026-12-06). The Systems tab cards
     // the other side as "Fade KalmanOff 1u / Full Season 2u".
-    const f = (g.official || {}).pyFull || ((g.models.pyFull || {}).units ? g.models.pyFull : null);
+    // exact, like the model: an official KalmanOff play is compared with Full
+    // Season's OFFICIAL play only (never its percentage); before the official
+    // run exists, both come from the preview
+    const koOfficial = !!(g.official || {}).pyFullKalmanOff;
+    const f = koOfficial ? (g.official || {}).pyFull : ((g.models.pyFull || {}).units ? g.models.pyFull : null);
     const skip = o.units === 1 && !!f && f.units === 2 && f.side === o.side;
     ko.push({ g, team: o.side === 'home' ? g.home : g.away, play: nbapPlay(g, o.side), units: o.units, p: o.p, res: o.result, skip });
   });
