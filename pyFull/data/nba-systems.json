@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-07T05:16:19Z",
+ "generated": "2026-12-07T07:01:06Z",
  "date": "20261206",
  "dateDisplay": "2026-12-06",
  "registry_frozen": "2026-09-02",
@@ -316,13 +316,13 @@
   },
   {
    "id": "blowout_revenge_ats",
-   "tier": "watch",
+   "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
    "label": "Lost the last meeting by 15+ within 30 days -> ATS",
    "name": "Blowout revenge ATS",
    "rule": "The team lost its most recent game against this opponent by 15 or more, and that game was within the last 30 days -> back it ATS.",
-   "why": "Lost the last meeting by 15+, rematch within 30 days -> ATS. 63-40 in 2025-26 and 20-5 in 2026-27 through Dec 5 at an assumed -110, in-sample. Rematches more than 30 days later lost (67-82 in 2025-26). Shadow from 2026-12-06.",
+   "why": "Lost the last meeting by 15+, rematch within 30 days -> ATS. 63-40 in 2025-26 and 20-5 in 2026-27 through Dec 5 at an assumed -110, in-sample. Rematches more than 30 days later lost (67-82 in 2025-26). Shadow from 2026-12-06, carded 2026-12-07 as a second unit on top of Lost last meeting (2u on the side). Through Dec 6: Lost last meeting without these plays 330-344 in 2025-26 and 36-23 in 2026-27.",
    "mechanism": "A recent blowout inflates the line against the loser. Losses by under 15 show nothing, so it is the blowout, not the revenge. Overlaps Lost last meeting ATS.",
    "backtest": {
     "w": 63,
@@ -331,7 +331,7 @@
     "roi": 0.184,
     "priced": "assumed -110"
    },
-   "status": "shadow"
+   "status": "card"
   },
   {
    "id": "home_b2b_over",

@@ -319,7 +319,8 @@ function nbasBanner(d) {
 // means two independent reasons.
 const NBAS_FAMILY = { elite_dog_ml: 'hot_dog', elite_dog_ats: 'hot_dog',
   blowout_dog_ml: 'blowout_dog', blowout_dog_ats: 'blowout_dog',
-  ko_only_ats: 'kalman', fade_fs_only_ats: 'kalman', fade_ko1_fs2_ats: 'kalman' };
+  ko_only_ats: 'kalman', fade_fs_only_ats: 'kalman', fade_ko1_fs2_ats: 'kalman',
+  revenge_ats: 'revenge', blowout_revenge_ats: 'revenge' };
 function nbasSideKey(p) {
   return (p.game || '') + '|' + (p.market === 'total' ? 'T:' + (p.side || String(p.play).split(' ')[0]) : 'S:' + (p.team || ''));
 }

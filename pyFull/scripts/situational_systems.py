@@ -538,9 +538,12 @@ SYSTEMS = [
         "test": lambda r: r.get("lost_last_meeting") is True,
     },
     {
-        # Added 2026-12-06 (user decision), SHADOW: graded forward, never bet.
-        # From a second scan of about 330 ideas. Nothing is back-filled.
-        "id": "blowout_revenge_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        # Added 2026-12-06 (user decision) as SHADOW; CARD from 2026-12-07 (user).
+        # Every play here is also a Lost last meeting play, so carding it at 1u
+        # on top of that system's 1u makes the side 2u in total -- the staking
+        # the user asked for (Lost last meeting 1u, Blowout revenge 2u). The
+        # dashboard groups the two as one family so they count as one system.
+        "id": "blowout_revenge_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
         "label": "Lost the last meeting by 15+ within 30 days -> ATS",
         "name": (
             "Blowout revenge ATS"),
@@ -552,7 +555,10 @@ SYSTEMS = [
             "Lost the last meeting by 15+, rematch within 30 days -> ATS. "
             "63-40 in 2025-26 and 20-5 in 2026-27 through Dec 5 at an assumed "
             "-110, in-sample. Rematches more than 30 days later lost (67-82 "
-            "in 2025-26). Shadow from 2026-12-06."),
+            "in 2025-26). Shadow from 2026-12-06, carded 2026-12-07 as a second "
+            "unit on top of Lost last meeting (2u on the side). Through Dec 6: "
+            "Lost last meeting without these plays 330-344 in 2025-26 and "
+            "36-23 in 2026-27."),
         "backtest": {"w": 63, "l": 40, "units": 19.0, "roi": 0.184, "priced": "assumed -110"},
         "mechanism": (
             "A recent blowout inflates the line against the loser. Losses by "
@@ -604,6 +610,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: CARD -> SHADOW. Their carded plays stay carded in the ledger.
 #: 2026-12-05 (user): every shadow system is carded again -- Blowout dog ML and
 #: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
+#: 2026-12-07 (user): Blowout revenge ATS SHADOW -> CARD, 1u on top of Lost last
+#: meeting's 1u (2u on the side). Its 25 back-filled plays stay shadow history.
 #: 2026-11-25 (user): tier now simply follows status -- every CARD system is a
 #: "candidate", every SHADOW system is "watch". Change both together.
 #: "control" is retained in the ordering only so ledger rows written before
