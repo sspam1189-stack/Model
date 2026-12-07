@@ -11,6 +11,18 @@ def _jround(x):
     return math.floor(x + 0.5)
 
 
+def _ptrunc(p):
+    """A probability cut (never rounded) to three places for storage.
+
+    Plays fire on the exact probability, and every threshold (.58, .65, WNBA's
+    .62 / .72) is itself three places, so a truncated value is on the same
+    side of each threshold as the exact one. Rounding was not: a 57.97% pass
+    was stored as 0.580, shown as 58.0%, and read downstream as a play
+    (Kings +14.5, 2026-12-06); a 64.96% play would likewise be staked 2u off
+    its stored 0.650."""
+    return math.floor(p * 1000 + 1e-9) / 1000
+
+
 def _norm_key(s: str) -> str:
     s = str(s or "").lower()
     s = re.sub(r"[^a-z0-9\s]", " ", s)
@@ -557,12 +569,12 @@ def create_model_engine(
             "oConf": o_conf,
             "injuryNote": _build_injury_note(injury_adj) if injury_adj else None,
 
-            "pHomeCover": _jround(p_home_cover * 1000) / 1000,
-            "pAwayCover": _jround(p_away_cover * 1000) / 1000,
-            "pOver": _jround(p_over * 1000) / 1000,
-            "pUnder": _jround(p_under * 1000) / 1000,
-            "pCover": _jround(p_cover * 1000) / 1000 if p_cover else None,
-            "pOU": _jround(p_ou * 1000) / 1000 if p_ou else None,
+            "pHomeCover": _ptrunc(p_home_cover),
+            "pAwayCover": _ptrunc(p_away_cover),
+            "pOver": _ptrunc(p_over),
+            "pUnder": _ptrunc(p_under),
+            "pCover": _ptrunc(p_cover) if p_cover else None,
+            "pOU": _ptrunc(p_ou) if p_ou else None,
             # games played by the less-experienced team when projected
             "minGP": min((H.get(home_key) or {}).get("GP", 0), (H.get(away_key) or {}).get("GP", 0)),
             "pCal": _jround(p_cal * 1000) / 1000 if p_cal is not None else None,
