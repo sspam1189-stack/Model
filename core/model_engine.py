@@ -12,15 +12,16 @@ def _jround(x):
 
 
 def _ptrunc(p):
-    """A probability cut (never rounded) to three places for storage.
+    """A probability cut (never rounded) to four places for storage -- two
+    decimals of a percentage, which is what NBA Picks shows (user, 2026-12-07).
 
     Plays fire on the exact probability, and every threshold (.58, .65, WNBA's
-    .62 / .72) is itself three places, so a truncated value is on the same
+    .62 / .72) fits in four places, so a truncated value is on the same
     side of each threshold as the exact one. Rounding was not: a 57.97% pass
     was stored as 0.580, shown as 58.0%, and read downstream as a play
     (Kings +14.5, 2026-12-06); a 64.96% play would likewise be staked 2u off
     its stored 0.650."""
-    return math.floor(p * 1000 + 1e-9) / 1000
+    return math.floor(p * 10000 + 1e-9) / 10000
 
 
 def _norm_key(s: str) -> str:

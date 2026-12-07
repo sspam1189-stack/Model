@@ -50,6 +50,10 @@ function nbapEsc(s) {
 }
 function nbapIso(d8) { return d8 ? `${d8.slice(0, 4)}-${d8.slice(4, 6)}-${d8.slice(6, 8)}` : ''; }
 function nbapShortDate(d8) { return d8 ? `${+d8.slice(4, 6)}/${+d8.slice(6, 8)}` : ''; }
+// A cover probability as a percentage to two decimals, cut not rounded, so a
+// 57.97% pass can never read as 58% (user, 2026-12-07). Games saved before
+// that day carry three places only and show a trailing 0.
+function nbapPct(p) { return (Math.floor(p * 10000 + 1e-6) / 100).toFixed(2) + '%'; }
 function nbapUnits(u) { return (u >= 0 ? '+' : '') + u.toFixed(1) + 'u'; }
 function nbapUClass(u) { return u > 0.001 ? 'win-text' : (u < -0.001 ? 'loss-text' : ''); }
 function nbapNick(team) { const p = String(team || '').split(' '); return p[p.length - 1]; }
@@ -138,7 +142,7 @@ function nbapModelCell(g, m, off) {
   if (!m) return `<span style="color:${NBAP_DIM}">no projection</span>`;
   const offTag = off ? `<br>${nbapBadge('OFFICIAL ' + nbapEsc(nbapPlay(g, off.side)) + ' ' + off.units + 'u', nbapOffColor(off.units))}` : '';
   const proj = `<span style="color:${NBAP_DIM};font-size:11px">${m.aS.toFixed(1)}-${m.hS.toFixed(1)}</span>`;
-  const pct = (m.p * 100).toFixed(1) + '%';
+  const pct = nbapPct(m.p);
   const res = m.units && m.result
     ? ` <span class="${m.result === 'W' ? 'win-text' : m.result === 'L' ? 'loss-text' : ''}">${m.result}</span>` : '';
   if (!m.units) {
@@ -255,7 +259,7 @@ function nbapTakeCard(d) {
   const koHtml = ko.length ? ko.sort((a, b) => b.units - a.units || String(a.g.start || '').localeCompare(String(b.g.start || '')))
       .map(x => `<div style="padding:3px 0">${mark(x.res, x.g.start)}<b${x.skip ? ` style="text-decoration:line-through;color:${NBAP_DIM}"` : ''}>${nbapEsc(x.play)}</b>
       <span style="color:${x.units === 2 ? '#3fb950' : '#58a6ff'};font-weight:700"> ${x.units}u</span>
-      <span style="color:${NBAP_DIM}">${x.p != null ? (x.p * 100).toFixed(1) + '% · ' : ''}${nbapTime(x.g.start)} · ${nbapEsc(nbapNick(x.g.away))} @ ${nbapEsc(nbapNick(x.g.home))}</span>
+      <span style="color:${NBAP_DIM}">${x.p != null ? nbapPct(x.p) + ' · ' : ''}${nbapTime(x.g.start)} · ${nbapEsc(nbapNick(x.g.away))} @ ${nbapEsc(nbapNick(x.g.home))}</span>
       ${x.skip ? `<span style="display:inline-block;margin-left:8px;padding:0 6px;border-radius:3px;font-size:10px;font-weight:700;background:rgba(248,81,73,.2);color:#f85149;white-space:nowrap">SKIP · FULL SEASON 2U</span>` : ''}
       ${sysTeams.has(x.g.away + ' @ ' + x.g.home + '|' + x.team) ? tag('ALSO A SYSTEM PLAY') : ''}</div>`).join('')
     : `<div style="color:${NBAP_DIM}">No KalmanOff play today.</div>`;

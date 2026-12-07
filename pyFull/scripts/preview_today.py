@@ -291,7 +291,7 @@ def table(date, runs, finals, total):
                 if fired:
                     _add(day[m], res, units)
             fire = f" **PLAY {units}u**" if fired else " (no play)"
-            row.append(f"{g['aS']:.1f}-{g['hS']:.1f} (home {g['hS'] - g['aS']:+.1f}) -> {team} {p:.1%}{fire}{res}")
+            row.append(f"{g['aS']:.1f}-{g['hS']:.1f} (home {g['hS'] - g['aS']:+.1f}) -> {team} {int(p * 10000 + 1e-6) / 100:.2f}%{fire}{res}")
         # consensus groups: every model in the group fired the same side, smallest stake
         by_model = dict(zip([m for m, _ in MODELS], picks))
         for k, _, members, *rest in AGREE:
