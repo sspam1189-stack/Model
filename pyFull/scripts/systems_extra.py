@@ -182,7 +182,7 @@ def _model_probs(folder):
                     if g.get("pHomeCover") is None or g.get("pAwayCover") is None or g.get("line") is None:
                         continue
                     out[(run.get("date"), g.get("away"), g.get("home"))] = (
-                        g["pHomeCover"], g["pAwayCover"], g["line"])
+                        g["pHomeCover"], g["pAwayCover"], g["line"]) + play_units(g)
     except Exception:
         out = {}
     _MODEL_CACHE.clear()
@@ -190,10 +190,24 @@ def _model_probs(folder):
     return out
 
 
+def play_units(g):
+    """(home units, away units) of the model's OFFICIAL spread play on a game:
+    the pick it actually logged (sPick), never the stored probability. That
+    number is rounded to three places, so a 57.97% pass reads as 0.580 and
+    used to count as a play (Kings +14.5, 2026-12-06; user: go off the tag)."""
+    pick = g.get("sPick")
+    if not pick or pick == "PASS":
+        return (0, 0)
+    home = str(pick).startswith(str(g.get("home")))
+    p = g.get("pHomeCover") if home else g.get("pAwayCover")
+    u = g.get("stakeUnits") or (2 if (p or 0) >= 0.65 else 1)
+    return (u, 0) if home else (0, u)
+
+
 def _model_plays(rows):
     """_ko_p / _fs_p: KalmanOff's and Full Season's P(this team covers), and
-    the opponent's. A model "plays" a side at .58+ on a line inside 18, the
-    same rule the models use. Read from each model's own history, so in a live
+    the opponent's, plus _ko_u / _fs_u (and _ou): the units of each model's
+    official play. The systems test the units, not the probability. Read from each model's own history, so in a live
     run these are current only once that model has run (the workflow rebuilds
     the systems after all the models)."""
     ko, fs = _model_probs("pyFullKalmanOff"), _model_probs("pyFull")
@@ -204,6 +218,10 @@ def _model_plays(rows):
             ok = v is not None and abs(v[2]) < 18
             mine, theirs = ((v[0], v[1]) if r["is_home"] else (v[1], v[0])) if ok else (None, None)
             r[f"_{tag}_p"], r[f"_{tag}_op"] = mine, theirs
+            # units of the model's official play on this team / on the opponent
+            # (0 = no play, None = the model has no number for the game)
+            um, ut = ((v[3], v[4]) if r["is_home"] else (v[4], v[3])) if ok else (None, None)
+            r[f"_{tag}_u"], r[f"_{tag}_ou"] = um, ut
 
 
 def _last_meeting(rows):

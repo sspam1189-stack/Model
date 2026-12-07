@@ -29,6 +29,9 @@ import subprocess
 import sys
 import tempfile
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from systems_extra import play_units  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, "..", ".."))
 # dNET (pyFullDNET) still runs live but is hidden from the preview (2026-11-02).
@@ -172,7 +175,7 @@ def systems_lines(date, runs):
     if not feed or feed.get("date") != date:
         return []
     names = {s["id"]: (s.get("name") or s["id"], s.get("status")) for s in feed.get("systems", [])}
-    plays = [p for p in feed.get("today", []) if p.get("system") not in ("ko_only_ats", "fade_fs_only_ats")]
+    plays = [p for p in feed.get("today", []) if p.get("system") not in ("ko_only_ats", "fade_fs_only_ats", "fade_ko1_fs2_ats")]
 
     def prob(model):
         out = {}
@@ -186,20 +189,22 @@ def systems_lines(date, runs):
         if key not in fs:
             continue
         a, h = key
-        for team, opp, kp, fp, line in ((h, a, ko[key]["pHomeCover"], fs[key]["pHomeCover"], ko[key]["line"]),
-                                        (a, h, ko[key]["pAwayCover"], fs[key]["pAwayCover"], -ko[key]["line"])):
-            lbl = f"{team} {'+' if line > 0 else ''}{line:g}"
-            base = {"game": f"{a} @ {h}", "play": lbl, "price": None, "market": "spread",
-                    "startTimeUTC": ko[key].get("startTimeUTC")}
-            if kp >= 0.58 and not fp >= 0.58:
-                plays.append({**base, "system": "ko_only_ats", "status": names.get("ko_only_ats", ("", "card"))[1]})
-        # fade a Full Season play KalmanOff does not share: back the other side
-        for team, fp_opp, kp_opp, line in ((h, fs[key]["pAwayCover"], ko[key]["pAwayCover"], ko[key]["line"]),
-                                           (a, fs[key]["pHomeCover"], ko[key]["pHomeCover"], -ko[key]["line"])):
-            if fp_opp >= 0.58 and not kp_opp >= 0.58:
-                plays.append({"game": f"{a} @ {h}", "play": f"{team} {'+' if line > 0 else ''}{line:g}",
-                              "price": None, "market": "spread", "system": "fade_fs_only_ats",
-                              "status": names.get("fade_fs_only_ats", ("", "card"))[1]})
+        # official plays (sPick), not the rounded probability -- see
+        # systems_extra.play_units
+        kh, ka = play_units(ko[key]); fh, fa = play_units(fs[key])
+        line_h = ko[key]["line"]
+        for team, ku, fu, kou, fou, line in ((h, kh, fh, ka, fa, line_h), (a, ka, fa, kh, fh, -line_h)):
+            base = {"game": f"{a} @ {h}", "play": f"{team} {'+' if line > 0 else ''}{line:g}",
+                    "price": None, "market": "spread", "startTimeUTC": ko[key].get("startTimeUTC")}
+            fired = []
+            if ku >= 1 and fu == 0:
+                fired.append("ko_only_ats")
+            if fou >= 1 and kou == 0:      # fade a Full Season play KalmanOff does not share
+                fired.append("fade_fs_only_ats")
+            if kou == 1 and fou == 2:      # fade KalmanOff 1u where Full Season is 2u
+                fired.append("fade_ko1_fs2_ats")
+            for sid in fired:
+                plays.append({**base, "system": sid, "status": names.get(sid, ("", "card"))[1]})
     if not plays:
         return ["## System plays (preview)", "", "No system fires on the current lines.", ""]
     out = ["## System plays (preview)", "",

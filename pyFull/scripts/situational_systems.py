@@ -464,8 +464,9 @@ SYSTEMS = [
             "keeps, the play has won -- recent form the market has already "
             "priced is being counted twice."),
         # both models must have a number for the game, or nothing fires
-        "test": lambda r: (r.get("_ko_p") is not None and r.get("_fs_p") is not None
-                           and r["_ko_p"] >= 0.58 and not r["_fs_p"] >= 0.58),
+        # official plays (the models' own picks), not the rounded probability
+        "test": lambda r: (r.get("_ko_u") is not None and r.get("_fs_u") is not None
+                           and r["_ko_u"] >= 1 and r["_fs_u"] == 0),
     },
     {
         "id": "fade_fs_only_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
@@ -484,8 +485,8 @@ SYSTEMS = [
             "The mirror of KalmanOff-only play: a play that exists only "
             "because of the Kalman correction has lost. Two weeks of it, on "
             "few games."),
-        "test": lambda r: (r.get("_fs_op") is not None and r.get("_ko_op") is not None
-                           and r["_fs_op"] >= 0.58 and not r["_ko_op"] >= 0.58),
+        "test": lambda r: (r.get("_fs_ou") is not None and r.get("_ko_ou") is not None
+                           and r["_fs_ou"] >= 1 and r["_ko_ou"] == 0),
     },
     {
         # Added 2026-12-06 (user decision), CARD from the start. Eleven games,
@@ -508,8 +509,7 @@ SYSTEMS = [
             "KalmanOff wins where it disagrees with Full Season. Here Full "
             "Season is shouting and KalmanOff only agrees quietly, so the "
             "play is mostly the Kalman correction's opinion."),
-        "test": lambda r: (r.get("_ko_op") is not None and r.get("_fs_op") is not None
-                           and 0.58 <= r["_ko_op"] < 0.65 and r["_fs_op"] >= 0.65),
+        "test": lambda r: r.get("_ko_ou") == 1 and r.get("_fs_ou") == 2,
     },
     {
         # CARDED 2026-12-05 (user decision), a few hours after it was added.
@@ -590,6 +590,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: two live weeks). Its carded plays stay carded in the ledger.
 #: 2026-12-06 (user): Fade KalmanOff 1u / Full Season 2u added, CARD. The
 #: dashboard flags the matching KalmanOff play SKIP.
+#: 2026-12-06 (user): the three Kalman-family systems now read each model's
+#: official play (sPick / stakeUnits), not the rounded cover probability.
 #: 2026-12-06 (user): Blowout revenge ATS added, SHADOW.
 #: 2026-12-06 (user): Juiced side ATS carded again (SHADOW -> CARD). Its one
 #: graded shadow play (Dec 5) is relabelled card with was_shadow.
