@@ -356,7 +356,10 @@ SYSTEMS = [
         "test": lambda r: r.get("_spread_move") is not None and r["_spread_move"] >= 1.0,
     },
     {
-        "id": "total_move_over", "tier": "candidate", "status": CARD, "market": "total", "side": "OVER",
+        # 2026-12-07 (user): CARD -> SHADOW, both halves. 21-11 through Nov 14
+        # (the games the rule was written from), 21-23 -3.8u since. Carded
+        # plays stay carded in the ledger.
+        "id": "total_move_over", "tier": "watch", "status": SHADOW, "market": "total", "side": "OVER",
         "label": "Total moved up 1.5+ during the day -> OVER",
         "name": (
             "Follow total move (over)"),
@@ -366,7 +369,8 @@ SYSTEMS = [
         "why": (
             "Follow a 1.5+ point intraday total move. Over and under halves "
             "together went 21-9 in 2026-27 through Nov 14, in-sample. No "
-            "2025-26 backtest exists. Shadow from 2026-11-15."),
+            "2025-26 backtest exists. Carded 2026-11-17; 21-23 -3.8u on "
+            "games after Nov 14. Shadow from 2026-12-07."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "The mirror of the spread result: when a total moves it has kept "
@@ -375,7 +379,8 @@ SYSTEMS = [
         "test": lambda r: r["is_home"] and r.get("_total_move") is not None and r["_total_move"] >= 1.5,
     },
     {
-        "id": "total_move_under", "tier": "candidate", "status": CARD, "market": "total", "side": "UNDER",
+        # 2026-12-07 (user): CARD -> SHADOW with total_move_over.
+        "id": "total_move_under", "tier": "watch", "status": SHADOW, "market": "total", "side": "UNDER",
         "label": "Total moved down 1.5+ during the day -> UNDER",
         "name": (
             "Follow total move (under)"),
@@ -384,7 +389,7 @@ SYSTEMS = [
             "total saved that day -> UNDER at the current number."),
         "why": (
             "The under half of the follow-total-move system; see "
-            "total_move_over. Shadow from 2026-11-15."),
+            "total_move_over. Shadow from 2026-12-07."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "See total_move_over."),
@@ -623,6 +628,7 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-05 (user): every shadow system is carded again -- Blowout dog ML and
 #: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
 #: 2026-12-07 (user): Fade spread move CARD -> SHADOW (break-even since Nov 15).
+#: 2026-12-07 (user): Follow total move (over and under) CARD -> SHADOW (21-23 since Nov 15).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
 #: 2026-12-07 (user, later): Juiced side ATS carded again, as a second-system-only
 #: confirmer (the dashboard verdicts enforce it).

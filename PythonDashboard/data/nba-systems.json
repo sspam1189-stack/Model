@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-07T18:32:49Z",
+ "generated": "2026-12-07T18:35:22Z",
  "date": "20261207",
  "dateDisplay": "2026-12-07",
  "registry_frozen": "2026-09-02",
@@ -164,13 +164,13 @@
   },
   {
    "id": "total_move_over",
-   "tier": "candidate",
+   "tier": "watch",
    "market": "total",
    "side": "OVER",
    "label": "Total moved up 1.5+ during the day -> OVER",
    "name": "Follow total move (over)",
    "rule": "The total at this run is at least 1.5 points above the first total saved that day -> OVER at the current number.",
-   "why": "Follow a 1.5+ point intraday total move. Over and under halves together went 21-9 in 2026-27 through Nov 14, in-sample. No 2025-26 backtest exists. Shadow from 2026-11-15.",
+   "why": "Follow a 1.5+ point intraday total move. Over and under halves together went 21-9 in 2026-27 through Nov 14, in-sample. No 2025-26 backtest exists. Carded 2026-11-17; 21-23 -3.8u on games after Nov 14. Shadow from 2026-12-07.",
    "mechanism": "The mirror of the spread result: when a total moves it has kept being right, as if totals under-react where spreads over-react. Half of one system; total_move_under is the other half.",
    "backtest": {
     "w": 0,
@@ -179,17 +179,17 @@
     "roi": null,
     "priced": "none"
    },
-   "status": "card"
+   "status": "shadow"
   },
   {
    "id": "total_move_under",
-   "tier": "candidate",
+   "tier": "watch",
    "market": "total",
    "side": "UNDER",
    "label": "Total moved down 1.5+ during the day -> UNDER",
    "name": "Follow total move (under)",
    "rule": "The total at this run is at least 1.5 points below the first total saved that day -> UNDER at the current number.",
-   "why": "The under half of the follow-total-move system; see total_move_over. Shadow from 2026-11-15.",
+   "why": "The under half of the follow-total-move system; see total_move_over. Shadow from 2026-12-07.",
    "mechanism": "See total_move_over.",
    "backtest": {
     "w": 0,
@@ -198,7 +198,7 @@
     "roi": null,
     "priced": "none"
    },
-   "status": "card"
+   "status": "shadow"
   },
   {
    "id": "both_hot_under",
@@ -576,26 +576,6 @@
   },
   {
    "date": "20261207",
-   "system": "total_move_under",
-   "tier": "candidate",
-   "market": "total",
-   "side": "UNDER",
-   "label": "Total moved down 1.5+ during the day -> UNDER",
-   "play": "UNDER 228.5",
-   "team": "Chicago Bulls",
-   "game": "Brooklyn Nets @ Chicago Bulls",
-   "away": "Brooklyn Nets",
-   "home": "Chicago Bulls",
-   "line": 228.5,
-   "spread": -3.5,
-   "total": 228.5,
-   "price": -106,
-   "book_price": null,
-   "status": "card",
-   "startTimeUTC": "2026-12-08T01:10:00.000+00:00"
-  },
-  {
-   "date": "20261207",
    "system": "elite_dog_ats",
    "tier": "watch",
    "market": "spread",
@@ -633,6 +613,26 @@
    "book_price": 108,
    "status": "shadow",
    "startTimeUTC": "2026-12-08T00:10:00.000+00:00"
+  },
+  {
+   "date": "20261207",
+   "system": "total_move_under",
+   "tier": "watch",
+   "market": "total",
+   "side": "UNDER",
+   "label": "Total moved down 1.5+ during the day -> UNDER",
+   "play": "UNDER 228.5",
+   "team": "Chicago Bulls",
+   "game": "Brooklyn Nets @ Chicago Bulls",
+   "away": "Brooklyn Nets",
+   "home": "Chicago Bulls",
+   "line": 228.5,
+   "spread": -3.5,
+   "total": 228.5,
+   "price": -106,
+   "book_price": null,
+   "status": "shadow",
+   "startTimeUTC": "2026-12-08T01:10:00.000+00:00"
   }
  ],
  "records": {
