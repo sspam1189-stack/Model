@@ -362,12 +362,19 @@ function nbasOpposedBadge() {
 //     - A Hot dog or Blowout dog play only counts with a non-dog system on the
 //       same team, and its moneyline is never taken when anything is against it.
 //     - Blowout revenge is a PLAY on its own when unopposed (2026-12-07).
+//     - Juiced side only counts as a second system, next to a non-dog system
+//       on the same team; alone it is a PASS (2026-12-07).
 //     - LEAN: one non-dog system, unopposed.  PASS: everything else.
 //   Overs / unders
 //     - PLAY when two or more systems agree (2026-11-30: one unopposed system
 //       is a LEAN, as on sides -- except Pick'em under, a PLAY on its own); when opposed, only the side that clearly
 //       outnumbers the other is a play.
 const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
+// Juiced side only ever counts as a SECOND system (user, 2026-12-07): alone it
+// is 59-67, with another system on the side 69-33. It needs a system that is
+// neither a dog system nor itself on the same team, and is never a lean alone.
+// On the other side it still counts as opposition.
+const NBAS_SUPPORT = { juiced_side_ats: 1 };
 function nbasVerdicts(plays) {
   const games = {};
   plays.forEach(p => {
@@ -383,7 +390,8 @@ function nbasVerdicts(plays) {
       const n = x.fam.size;
       const m = Math.max(0, ...sides.filter(y => y !== x).map(y => y.fam.size));
       const total = x.plays[0].market === 'total';
-      const nonDog = [...x.fam].filter(f => !NBAS_DOG[f]).length;
+      const nonDog = [...x.fam].filter(f => !NBAS_DOG[f] && !NBAS_SUPPORT[f]).length;
+      const onlySupport = [...x.fam].every(f => NBAS_SUPPORT[f]);
       let kind, why;
       if (m > 0) {
         if (n >= 2 && n > m && (total || nonDog >= 1)) { kind = 'play'; why = `${n} systems against ${m}`; }
@@ -403,7 +411,7 @@ function nbasVerdicts(plays) {
       // it (user, 2026-12-07): 63-40 in 2025-26 and 20-5 in 2026-27. Plain
       // Lost last meeting still needs a second system.
       else if (x.plays.some(p => p.system === 'blowout_revenge_ats')) { kind = 'play'; why = 'Blowout revenge, unopposed'; }
-      else if (nonDog === 0) { kind = 'pass'; why = 'dog system needs a second system on the same team'; }
+      else if (nonDog === 0) { kind = 'pass'; why = onlySupport ? 'Juiced side only counts as a second system' : 'dog system needs a second system on the same team'; }
       else { kind = 'lean'; why = 'one system'; }
       const spread = x.plays.filter(p => p.market === 'spread');
       const lead = spread.find(p => !NBAS_DOG[NBAS_FAMILY[p.system]]) || spread[0] || x.plays[0];

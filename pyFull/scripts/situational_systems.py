@@ -419,9 +419,13 @@ SYSTEMS = [
         # feed carried no spread prices before this season, so there is nothing
         # earlier to test it on, and the rule was written after seeing these
         # games.
-        # 2026-12-07 (user): CARD -> SHADOW again. 99-68 through Nov 24 (the games
-        # the rule was written from), 29-32 -6.9u since. Carded plays stay carded.
-        "id": "juiced_side_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
+        # 2026-12-07 (user): shadowed, then carded again the same day as a
+        # SECOND-SYSTEM-ONLY confirmer. Alone it is 59-67 -16.2u; with another
+        # system on the same side 69-33 +26.8u, and the other systems go 103-40
+        # when it agrees with them against 53-49 when it is on the other side.
+        # The dashboard verdicts never make it a lean or a play by itself, and
+        # it does not rescue a dog-only side (2-5).
+        "id": "juiced_side_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
         "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side",
         "name": (
             "Juiced side ATS"),
@@ -433,8 +437,9 @@ SYSTEMS = [
             "the real price in 2026-27 through Nov 24, in-sample; 55-40 "
             "through Nov 8 and 44-28 after, and positive in every week. No "
             "2025-26 backtest exists (no prices were saved). Carded "
-            "2026-11-25; 29-32 -6.9u from then through Dec 6. Shadow from "
-            "2026-12-07."),
+            "2026-11-25; 29-32 -6.9u from then through Dec 6. From "
+            "2026-12-07 it only counts as a second system: alone 59-67, with "
+            "another system on the side 69-33."),
         "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
         "mechanism": (
             "A book that does not want to move a spread off its number "
@@ -619,6 +624,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
 #: 2026-12-07 (user): Fade spread move CARD -> SHADOW (break-even since Nov 15).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
+#: 2026-12-07 (user, later): Juiced side ATS carded again, as a second-system-only
+#: confirmer (the dashboard verdicts enforce it).
 #: 2026-12-07 (user): Blowout revenge ATS SHADOW -> CARD, 1u on top of Lost last
 #: meeting's 1u (2u on the side). Its 25 back-filled plays stay shadow history.
 #: 2026-11-25 (user): tier now simply follows status -- every CARD system is a
