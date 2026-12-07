@@ -4,7 +4,7 @@
  "description": "Forward record for the pre-registered NBA situational systems. Seven candidates are CARDED (bet) and the model reference is SHADOW (graded, never bet); the carding decision was taken at registry freeze on in-sample evidence, without waiting for the promotion gate, and the five known-junk controls that would have served as the null were dropped the same day. The 2025-26 backtest lives in backtest_history and is held out of the live record on purpose: it is the claim being tested, not evidence for it.",
  "registry_frozen": "2026-09-02",
  "promotion_min_plays": 25,
- "generated": "2026-12-07T16:47:18Z",
+ "generated": "2026-12-07T17:48:09Z",
  "backtest_history": {
   "elite_dog_ml": {
    "w": 54,
@@ -46233,8 +46233,8 @@
    "away": "Miami Heat",
    "home": "Indiana Pacers",
    "line": -1.5,
-   "price": -112,
-   "book_price": -112,
+   "price": -114,
+   "book_price": -114,
    "stake": 1.0,
    "status": "card",
    "result": "pending",
@@ -46276,8 +46276,8 @@
    "away": "Miami Heat",
    "home": "Indiana Pacers",
    "line": 1.5,
-   "price": -108,
-   "book_price": -108,
+   "price": -106,
+   "book_price": -106,
    "stake": 1.0,
    "status": "shadow",
    "result": "pending",
@@ -46389,6 +46389,27 @@
    "profit": 0.0,
    "book_profit": 0.0,
    "startTimeUTC": "2026-12-08T01:10:00.000+00:00"
+  },
+  {
+   "date": "20261207",
+   "system": "juiced_side_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "Indiana Pacers -1.5",
+   "team": "Indiana Pacers",
+   "game": "Miami Heat @ Indiana Pacers",
+   "away": "Miami Heat",
+   "home": "Indiana Pacers",
+   "line": -1.5,
+   "price": -114,
+   "book_price": -114,
+   "stake": 1.0,
+   "status": "card",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-08T00:10:00.000+00:00"
   }
  ]
 }

@@ -28748,8 +28748,8 @@
           "home_ml": -126,
           "over_ml": -110,
           "under_ml": -110,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
+          "spread_price_away": -106,
+          "spread_price_home": -114,
           "aS": 120.1,
           "hS": 115.8,
           "pT": 235.9,
@@ -28910,40 +28910,40 @@
           "spread_price_away": -105,
           "spread_price_home": -115,
           "aS": 105.0,
-          "hS": 111.3,
-          "pT": 216.3,
-          "margin": 9.8,
-          "sDiff": 9.8,
-          "tDiff": -9.9,
+          "hS": 111.6,
+          "pT": 216.6,
+          "margin": 10.1,
+          "sDiff": 10.1,
+          "tDiff": -9.8,
           "sPick": "New Orleans Pelicans +3.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Stephen Curry (out/starter)",
-          "pHomeCover": 0.7323,
-          "pAwayCover": 0.2676,
-          "pOver": 0.2751,
-          "pUnder": 0.7248,
-          "pCover": 0.7323,
+          "pHomeCover": 0.7386,
+          "pAwayCover": 0.2613,
+          "pOver": 0.2771,
+          "pUnder": 0.7228,
+          "pCover": 0.7386,
           "pOU": null,
           "minGP": 21.0,
           "pCal": 0.514,
           "marginVar": 249.8,
           "marginStd": 15.8,
           "_features": {
-            "dTS": 0.02278749999999996,
-            "dTO": -0.3637125,
-            "dORR": -0.01315000000000005,
-            "dDEF": -0.7337500000000006,
+            "dTS": 0.02507499999999996,
+            "dTO": -0.37529999999999997,
+            "dORR": -0.013224999999999987,
+            "dDEF": -0.7599999999999909,
             "avgPace": 99.73794375
           },
           "_marginFeatures": {
-            "dTS": 0.0227,
-            "dTO": 0.3628,
-            "dORR": -0.0131,
-            "dDEF": -0.7318,
+            "dTS": 0.025,
+            "dTO": 0.3743,
+            "dORR": -0.0132,
+            "dDEF": -0.758,
             "hca": 1.0,
-            "_baseline": 4.828,
+            "_baseline": 5.2286,
             "_pace": 0.9974
           },
           "kalmanAdj": {
@@ -28956,9 +28956,9 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 0.68,
+            "homeMargin": 0.84,
             "strength": 0.5,
-            "home": "lineup -0.8 pts",
+            "home": "lineup -0.4 pts (out: Bennedict Mathurin)",
             "away": "lineup -2.1 pts (out: Stephen Curry, Jimmy Butler III, Moses Moody, Gary Payton II)"
           },
           "_adjDeltas": {
@@ -28968,6 +28968,12 @@
               "TS": -0.0207,
               "TO": 0.462,
               "ORR": 0.0049
+            },
+            "home": {
+              "OFF": 0.315,
+              "DEF": 0.035,
+              "TS": 0.003,
+              "TO": -0.0154
             }
           },
           "stakeUnits": 2,
@@ -29058,7 +29064,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         30-52-0   (36.6%)   [graded 82]\n  Elite:       30-52-0   (36.6%)   [graded 82]\n\nFAV/DOG (Spread)\n  Favorites:   10-28-0   (26.3%)   [graded 38]\n  Underdogs:   20-24-0   (45.5%)   [graded 44]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/07/2026, 10:46:03 AM"
+      "ranAt": "12/07/2026, 11:46:42 AM"
     }
   ],
   "weights": {
