@@ -361,6 +361,7 @@ function nbasOpposedBadge() {
 //       other side (2+ systems and more than the other side has).
 //     - A Hot dog or Blowout dog play only counts with a non-dog system on the
 //       same team, and its moneyline is never taken when anything is against it.
+//     - Blowout revenge is a PLAY on its own when unopposed (2026-12-07).
 //     - LEAN: one non-dog system, unopposed.  PASS: everything else.
 //   Overs / unders
 //     - PLAY when two or more systems agree (2026-11-30: one unopposed system
@@ -398,6 +399,10 @@ function nbasVerdicts(plays) {
         else { kind = 'lean'; why = 'one system'; }
       }
       else if (n >= 2 && nonDog >= 1) { kind = 'play'; why = `${n} systems agree`; }
+      // Blowout revenge is a play on its own when nothing carded is against
+      // it (user, 2026-12-07): 63-40 in 2025-26 and 20-5 in 2026-27. Plain
+      // Lost last meeting still needs a second system.
+      else if (x.plays.some(p => p.system === 'blowout_revenge_ats')) { kind = 'play'; why = 'Blowout revenge, unopposed'; }
       else if (nonDog === 0) { kind = 'pass'; why = 'dog system needs a second system on the same team'; }
       else { kind = 'lean'; why = 'one system'; }
       const spread = x.plays.filter(p => p.market === 'spread');
