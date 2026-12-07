@@ -292,6 +292,28 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
             game_date, ABSENCE_MINUTES_WEIGHT)
     except Exception:
         _min_boost = {}
+    # Second projection (projection_v2): used only for the assists-over play.
+    _v2 = None
+    try:
+        import projection_v2 as _pv2
+        from sources.nba_player_stats import PLAYER_CACHE_DIR as _PCD
+        _expected = set()
+        for _pid, _gs in player_logs.items():
+            if _gs:
+                _nk = _name_key(_gs[-1].get("player_name", ""))
+                if any((_nk[0], _nk[1], _m) in line_lookup for _m in STAT_KEYS):
+                    _expected.add(int(_pid))
+        _season = current_season()
+        if game_date:
+            _y = int(game_date[:4]) if int(game_date[5:7]) >= 10 else int(game_date[:4]) - 1
+            _season = f"{_y}-{str(_y + 1)[-2:]}"
+        _v2 = _pv2.build_context(
+            player_logs, injury_report, team_date_roster or {}, team_name_to_pid or {},
+            game_date, _expected, _pv2.load_prior_season_totals(_season, _PCD))
+    except Exception as _e:
+        print(f"  [v2] second projection unavailable (non-fatal): {_e}")
+        _v2 = None
+
     for pid, games in player_logs.items():
         if not games:
             continue
@@ -483,6 +505,27 @@ def project_player_props(player_logs, team_def_stats=None, prop_lines=None,
             if prop and new_absence and SHADOW_NEW_ABSENCE and prop.get("pick") != "PASS":
                 prop["shadow"] = True
                 prop["shadowReason"] = "teammate_out"
+            # Assists OVER at 65%+ on the second projection (2026-12-07, user).
+            if (prop and _v2 is not None and prop.get("pick") == "PASS"
+                    and market in _pv2.V2_OVER_THRESHOLD and not low_data_std):
+                try:
+                    _o = _pv2.over_pick(_v2, pid, team, latest_opp, market,
+                                        prop.get("line"), prop.get("over_price"))
+                except Exception:
+                    _o = None
+                if _o:
+                    _price = prop.get("over_price")
+                    prop["projEngine"] = prop["proj"]
+                    prop["proj"] = round(_o["proj"], 1)
+                    prop["edge"] = round(_o["proj"] - prop["line"], 1)
+                    prop["pCover"] = math.floor(_o["p"] * 1000) / 1000
+                    prop["pick"] = "OVER"
+                    prop["conf"] = "high"
+                    prop["model"] = "v2"
+                    prop["odds"] = _price
+                    prop["to_win_1u"] = _to_win_1u(_price)
+                    prop["implied"] = round(implied_prob(_price), 4)
+                    prop["ev"] = ev_per_unit(_o["p"], _price)
             if prop:
                 projections.append(prop)
 

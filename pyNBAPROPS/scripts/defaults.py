@@ -210,6 +210,12 @@ MIN_LINE = {
 #   almost entirely on the over. The 2025-26 backfill had assists OVER at
 #   +10.9% / +3.9%, but that record was produced by a model calibrated on the
 #   same months, so it is not a forward result.
+#
+# 2026-12-07 (user): assists OVER is back on at 65%+, but from the second
+#   projection (projection_v2.py), not this engine -- the engine almost never
+#   reaches 65% on an over. Two-season test: 67-35 +11.0u (2025-26) and
+#   34-19 +4.6u (2026-27); replayed through this engine 33-19 +3.7u. This set
+#   still blocks the engine's own overs in all three markets.
 UNDER_ONLY_MARKETS = {"threes", "rebounds", "assists"}
 
 # Shadow markets (2026-11-17, user): still projected, picked and graded, but
