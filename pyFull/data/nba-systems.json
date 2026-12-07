@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-07T00:47:54Z",
+ "generated": "2026-12-07T02:32:35Z",
  "date": "20261206",
  "dateDisplay": "2026-12-06",
  "registry_frozen": "2026-09-02",
@@ -467,9 +467,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
    "started": true,
    "label": "Spread moved 1+ against a team during the day -> back it"
@@ -490,9 +490,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
    "started": true,
    "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side"
@@ -513,9 +513,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
    "started": true,
    "label": "KalmanOff plays this side, Full Season does not -> back it"
@@ -536,9 +536,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
    "started": true,
    "label": "Pick'em (|spread| <= 2) -> UNDER"
@@ -559,9 +559,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00",
    "started": true,
    "label": "Total moved down 1.5+ during the day -> UNDER"
@@ -628,9 +628,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8929,
+   "book_profit": 0.8929,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
    "started": true,
    "label": "KalmanOff plays this side, Full Season does not -> back it"
@@ -651,9 +651,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
    "started": true,
    "label": "Pick'em (|spread| <= 2) -> UNDER"
@@ -697,9 +697,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
    "started": true,
    "label": "Total moved down 1.5+ during the day -> UNDER"
@@ -710,19 +710,22 @@
    "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
-   "label": "Full Season plays the other side, KalmanOff does not -> fade it",
    "play": "Denver Nuggets -14.5",
    "team": "Denver Nuggets",
    "game": "Sacramento Kings @ Denver Nuggets",
    "away": "Sacramento Kings",
    "home": "Denver Nuggets",
    "line": -14.5,
-   "spread": -14.5,
-   "total": 230.5,
    "price": -115,
-   "book_price": null,
+   "book_price": -115,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-07T02:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-07T02:10:00.000+00:00",
+   "started": true,
+   "label": "Full Season plays the other side, KalmanOff does not -> fade it"
   },
   {
    "date": "20261206",
@@ -730,19 +733,22 @@
    "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
-   "label": "Spread moved 1+ against a team during the day -> back it",
    "play": "Sacramento Kings +14.5",
    "team": "Sacramento Kings",
    "game": "Sacramento Kings @ Denver Nuggets",
    "away": "Sacramento Kings",
    "home": "Denver Nuggets",
    "line": 14.5,
-   "spread": 14.5,
-   "total": 230.5,
    "price": -105,
-   "book_price": null,
+   "book_price": -105,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-07T02:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-07T02:10:00.000+00:00",
+   "started": true,
+   "label": "Spread moved 1+ against a team during the day -> back it"
   },
   {
    "date": "20261206",
@@ -750,19 +756,22 @@
    "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
-   "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side",
    "play": "Denver Nuggets -14.5",
    "team": "Denver Nuggets",
    "game": "Sacramento Kings @ Denver Nuggets",
    "away": "Sacramento Kings",
    "home": "Denver Nuggets",
    "line": -14.5,
-   "spread": -14.5,
-   "total": 230.5,
    "price": -115,
-   "book_price": null,
+   "book_price": -115,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-07T02:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-07T02:10:00.000+00:00",
+   "started": true,
+   "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side"
   },
   {
    "date": "20261206",
@@ -770,19 +779,22 @@
    "tier": "candidate",
    "market": "total",
    "side": "OVER",
-   "label": "Total moved up 1.5+ during the day -> OVER",
    "play": "OVER 230.5",
    "team": "Denver Nuggets",
    "game": "Sacramento Kings @ Denver Nuggets",
    "away": "Sacramento Kings",
    "home": "Denver Nuggets",
    "line": 230.5,
-   "spread": -14.5,
-   "total": 230.5,
    "price": -118,
-   "book_price": null,
+   "book_price": -118,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-07T02:10:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-07T02:10:00.000+00:00",
+   "started": true,
+   "label": "Total moved up 1.5+ during the day -> OVER"
   },
   {
    "date": "20261206",
@@ -800,9 +812,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8929,
+   "book_profit": 0.8929,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
    "started": true,
    "label": ".650+ SU team as a dog -> ATS"
@@ -824,9 +836,9 @@
    "conv_price": 111,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 1.0,
+   "book_profit": 1.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00",
    "started": true,
    "label": ".650+ SU team as a dog -> ML"
@@ -835,28 +847,28 @@
  "records": {
   "elite_dog_ml": {
    "live": {
-    "w": 8,
+    "w": 9,
     "l": 18,
     "p": 0,
-    "pending": 1,
-    "units": -7.06,
-    "book_units": -7.06,
-    "book_n": 26,
-    "n": 26,
-    "pct": 0.3076923076923077,
-    "roi": -0.2715230769230769
+    "pending": 0,
+    "units": -6.06,
+    "book_units": -6.06,
+    "book_n": 27,
+    "n": 27,
+    "pct": 0.3333333333333333,
+    "roi": -0.22442962962962962
    },
    "shadow": {
-    "w": 0,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "pending": 1,
-    "units": -1.0,
-    "book_units": -1.0,
-    "book_n": 1,
-    "n": 1,
-    "pct": 0.0,
-    "roi": -1.0
+    "pending": 0,
+    "units": 0.0,
+    "book_units": 0.0,
+    "book_n": 2,
+    "n": 2,
+    "pct": 0.5,
+    "roi": 0.0
    },
    "card": {
     "w": 8,
@@ -951,28 +963,28 @@
   },
   "elite_dog_ats": {
    "live": {
-    "w": 11,
+    "w": 12,
     "l": 15,
     "p": 0,
-    "pending": 1,
-    "units": -5.129,
-    "book_units": -5.129,
-    "book_n": 26,
-    "n": 26,
-    "pct": 0.4230769230769231,
-    "roi": -0.19728846153846152
+    "pending": 0,
+    "units": -4.237,
+    "book_units": -4.237,
+    "book_n": 27,
+    "n": 27,
+    "pct": 0.4444444444444444,
+    "roi": -0.15691111111111108
    },
    "shadow": {
-    "w": 0,
+    "w": 1,
     "l": 1,
     "p": 0,
-    "pending": 1,
-    "units": -1.0,
-    "book_units": -1.0,
-    "book_n": 1,
-    "n": 1,
-    "pct": 0.0,
-    "roi": -1.0
+    "pending": 0,
+    "units": -0.107,
+    "book_units": -0.107,
+    "book_n": 2,
+    "n": 2,
+    "pct": 0.5,
+    "roi": -0.053549999999999986
    },
    "card": {
     "w": 11,
@@ -1012,15 +1024,15 @@
   "pickem_under": {
    "live": {
     "w": 24,
-    "l": 11,
+    "l": 13,
     "p": 0,
-    "pending": 2,
-    "units": 10.672,
-    "book_units": 10.672,
-    "book_n": 35,
-    "n": 35,
-    "pct": 0.6857142857142857,
-    "roi": 0.3049200000000001
+    "pending": 0,
+    "units": 8.672,
+    "book_units": 8.672,
+    "book_n": 37,
+    "n": 37,
+    "pct": 0.6486486486486487,
+    "roi": 0.23438378378378383
    },
    "shadow": {
     "w": 0,
@@ -1036,15 +1048,15 @@
    },
    "card": {
     "w": 24,
-    "l": 11,
+    "l": 13,
     "p": 0,
-    "pending": 2,
-    "units": 10.672,
-    "book_units": 10.672,
-    "book_n": 35,
-    "n": 35,
-    "pct": 0.6857142857142857,
-    "roi": 0.3049200000000001
+    "pending": 0,
+    "units": 8.672,
+    "book_units": 8.672,
+    "book_n": 37,
+    "n": 37,
+    "pct": 0.6486486486486487,
+    "roi": 0.23438378378378383
    },
    "seeded": {
     "w": 87,
@@ -1192,15 +1204,15 @@
   "fade_spread_move": {
    "live": {
     "w": 91,
-    "l": 64,
+    "l": 65,
     "p": 0,
-    "pending": 2,
-    "units": 17.569,
-    "book_units": 17.569,
-    "book_n": 155,
-    "n": 155,
-    "pct": 0.5870967741935483,
-    "roi": 0.11334709677419338
+    "pending": 1,
+    "units": 16.569,
+    "book_units": 16.569,
+    "book_n": 156,
+    "n": 156,
+    "pct": 0.5833333333333334,
+    "roi": 0.10621025641025625
    },
    "shadow": {
     "w": 0,
@@ -1216,15 +1228,15 @@
    },
    "card": {
     "w": 91,
-    "l": 64,
+    "l": 65,
     "p": 0,
-    "pending": 2,
-    "units": 17.569,
-    "book_units": 17.569,
-    "book_n": 155,
-    "n": 155,
-    "pct": 0.5870967741935483,
-    "roi": 0.11334709677419338
+    "pending": 1,
+    "units": 16.569,
+    "book_units": 16.569,
+    "book_n": 156,
+    "n": 156,
+    "pct": 0.5833333333333334,
+    "roi": 0.10621025641025625
    },
    "seeded": {
     "w": 0,
@@ -1306,15 +1318,15 @@
   "total_move_under": {
    "live": {
     "w": 27,
-    "l": 19,
+    "l": 21,
     "p": 0,
-    "pending": 2,
-    "units": 5.705,
-    "book_units": 5.705,
-    "book_n": 46,
-    "n": 46,
-    "pct": 0.5869565217391305,
-    "roi": 0.12402608695652181
+    "pending": 0,
+    "units": 3.705,
+    "book_units": 3.705,
+    "book_n": 48,
+    "n": 48,
+    "pct": 0.5625,
+    "roi": 0.07719166666666673
    },
    "shadow": {
     "w": 0,
@@ -1330,15 +1342,15 @@
    },
    "card": {
     "w": 27,
-    "l": 19,
+    "l": 21,
     "p": 0,
-    "pending": 2,
-    "units": 5.705,
-    "book_units": 5.705,
-    "book_n": 46,
-    "n": 46,
-    "pct": 0.5869565217391305,
-    "roi": 0.12402608695652181
+    "pending": 0,
+    "units": 3.705,
+    "book_units": 3.705,
+    "book_n": 48,
+    "n": 48,
+    "pct": 0.5625,
+    "roi": 0.07719166666666673
    },
    "seeded": {
     "w": 0,
@@ -1419,16 +1431,16 @@
   },
   "juiced_side_ats": {
    "live": {
-    "w": 126,
+    "w": 127,
     "l": 99,
     "p": 0,
-    "pending": 3,
-    "units": 9.832,
-    "book_units": 9.832,
-    "book_n": 225,
-    "n": 225,
-    "pct": 0.56,
-    "roi": 0.043696888888888945
+    "pending": 2,
+    "units": 10.701,
+    "book_units": 10.701,
+    "book_n": 226,
+    "n": 226,
+    "pct": 0.5619469026548672,
+    "roi": 0.047351327433628375
    },
    "shadow": {
     "w": 0,
@@ -1443,16 +1455,16 @@
     "roi": null
    },
    "card": {
-    "w": 126,
+    "w": 127,
     "l": 99,
     "p": 0,
-    "pending": 3,
-    "units": 9.832,
-    "book_units": 9.832,
-    "book_n": 225,
-    "n": 225,
-    "pct": 0.56,
-    "roi": 0.043696888888888945
+    "pending": 2,
+    "units": 10.701,
+    "book_units": 10.701,
+    "book_n": 226,
+    "n": 226,
+    "pct": 0.5619469026548672,
+    "roi": 0.047351327433628375
    },
    "seeded": {
     "w": 0,
@@ -1476,16 +1488,16 @@
   },
   "ko_only_ats": {
    "live": {
-    "w": 35,
+    "w": 37,
     "l": 9,
     "p": 0,
-    "pending": 2,
-    "units": 22.465,
-    "book_units": 22.465,
-    "book_n": 44,
-    "n": 44,
-    "pct": 0.7954545454545454,
-    "roi": 0.5105795454545454
+    "pending": 0,
+    "units": 24.267,
+    "book_units": 24.267,
+    "book_n": 46,
+    "n": 46,
+    "pct": 0.8043478260869565,
+    "roi": 0.5275543478260869
    },
    "shadow": {
     "w": 0,
@@ -1500,16 +1512,16 @@
     "roi": null
    },
    "card": {
-    "w": 35,
+    "w": 37,
     "l": 9,
     "p": 0,
-    "pending": 2,
-    "units": 22.465,
-    "book_units": 22.465,
-    "book_n": 44,
-    "n": 44,
-    "pct": 0.7954545454545454,
-    "roi": 0.5105795454545454
+    "pending": 0,
+    "units": 24.267,
+    "book_units": 24.267,
+    "book_n": 46,
+    "n": 46,
+    "pct": 0.8043478260869565,
+    "roi": 0.5275543478260869
    },
    "seeded": {
     "w": 0,
@@ -47309,9 +47321,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00"
   },
   {
@@ -47330,9 +47342,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00"
   },
   {
@@ -47478,9 +47490,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00"
   },
   {
@@ -47500,9 +47512,9 @@
    "conv_price": 111,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 1.0,
+   "book_profit": 1.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00"
   },
   {
@@ -47521,9 +47533,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8929,
+   "book_profit": 0.8929,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00"
   },
   {
@@ -47563,9 +47575,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.9091,
+   "book_profit": 0.9091,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00"
   },
   {
@@ -47584,9 +47596,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8929,
+   "book_profit": 0.8929,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00"
   },
   {
@@ -47605,9 +47617,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-07T00:10:00.000+00:00"
   },
   {
@@ -47668,9 +47680,9 @@
    "book_price": -110,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00"
   },
   {
@@ -47710,9 +47722,9 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-06T23:10:00.000+00:00"
   },
   {
@@ -47760,52 +47772,52 @@
  ],
  "totals": {
   "live": {
-   "w": 484,
-   "l": 350,
+   "w": 489,
+   "l": 355,
    "p": 0,
-   "pending": 17,
-   "units": 97.379,
-   "book_units": 90.561,
-   "book_n": 795,
-   "n": 834,
-   "pct": 0.580335731414868,
-   "roi": 0.11676199040767377
+   "pending": 7,
+   "units": 96.944,
+   "book_units": 90.126,
+   "book_n": 805,
+   "n": 844,
+   "pct": 0.5793838862559242,
+   "roi": 0.11486255924170606
   },
   "card": {
-   "w": 464,
-   "l": 343,
+   "w": 467,
+   "l": 348,
    "p": 0,
-   "pending": 15,
-   "units": 86.277,
-   "book_units": 79.458,
-   "book_n": 768,
-   "n": 807,
-   "pct": 0.5749690210656754,
-   "roi": 0.10691065675340766
+   "pending": 7,
+   "units": 83.948,
+   "book_units": 77.13,
+   "book_n": 776,
+   "n": 815,
+   "pct": 0.5730061349693252,
+   "roi": 0.10300429447852759
   },
   "shadow": {
-   "w": 20,
+   "w": 22,
    "l": 7,
    "p": 0,
-   "pending": 2,
-   "units": 11.103,
-   "book_units": 11.103,
-   "book_n": 27,
-   "n": 27,
-   "pct": 0.7407407407407407,
-   "roi": 0.4112074074074075
+   "pending": 0,
+   "units": 12.996,
+   "book_units": 12.996,
+   "book_n": 29,
+   "n": 29,
+   "pct": 0.7586206896551724,
+   "roi": 0.44812068965517254
   },
   "candidate": {
-   "w": 413,
-   "l": 294,
+   "w": 416,
+   "l": 299,
    "p": 0,
-   "pending": 15,
-   "units": 82.776,
-   "book_units": 82.776,
-   "book_n": 707,
-   "n": 707,
-   "pct": 0.5841584158415841,
-   "roi": 0.11708104667609613
+   "pending": 7,
+   "units": 80.448,
+   "book_units": 80.448,
+   "book_n": 715,
+   "n": 715,
+   "pct": 0.5818181818181818,
+   "roi": 0.1125145454545454
   }
  },
  "notes": [

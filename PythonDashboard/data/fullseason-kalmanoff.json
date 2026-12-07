@@ -28141,7 +28141,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.13929514094841022
+        "edgeShrink": 0.1389191902220778
       },
       "weightsNext": {
         "wOFF": 1,
@@ -28163,7 +28163,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.13929514094841022
+        "edgeShrink": 0.1389191902220778
       },
       "games": [
         {
@@ -28320,8 +28320,8 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 0.2 \u00b7 Over 52.2% \u00b7 Under 47.8% \u00b7 O/U +/- -0.2",
-            "home": "ATS +/- 1.0 \u00b7 Over 30.4% \u00b7 Under 69.6% \u00b7 O/U +/- -4.8"
+            "away": "ATS +/- -0.9 \u00b7 Over 54.2% \u00b7 Under 45.8% \u00b7 O/U +/- 0.4",
+            "home": "ATS +/- 2.0 \u00b7 Over 33.3% \u00b7 Under 66.7% \u00b7 O/U +/- -4.0"
           },
           "awayScore": 109.0,
           "homeScore": 136.0
@@ -28411,7 +28411,10 @@
           "trends": {
             "away": "ATS +/- -1.2 \u00b7 Over 40.9% \u00b7 Under 59.1% \u00b7 O/U +/- -1.0",
             "home": "ATS +/- -2.2 \u00b7 Over 36.4% \u00b7 Under 63.6% \u00b7 O/U +/- -6.0"
-          }
+          },
+          "awayScore": 115.0,
+          "homeScore": 112.0,
+          "sResult": "WIN"
         },
         {
           "away": "Orlando Magic",
@@ -28490,7 +28493,9 @@
           "trends": {
             "away": "ATS +/- -2.4 \u00b7 Over 45.0% \u00b7 Under 55.0% \u00b7 O/U +/- -3.5",
             "home": "ATS +/- -2.2 \u00b7 Over 54.6% \u00b7 Under 45.5% \u00b7 O/U +/- 1.5"
-          }
+          },
+          "awayScore": 118.0,
+          "homeScore": 105.0
         },
         {
           "away": "LA Clippers",
@@ -28643,7 +28648,10 @@
           "trends": {
             "away": "ATS +/- 1.1 \u00b7 Over 54.6% \u00b7 Under 45.5% \u00b7 O/U +/- 0.0",
             "home": "ATS +/- -3.8 \u00b7 Over 54.6% \u00b7 Under 45.5% \u00b7 O/U +/- -2.3"
-          }
+          },
+          "awayScore": 117.0,
+          "homeScore": 113.0,
+          "sResult": "WIN"
         },
         {
           "away": "Sacramento Kings",
@@ -28732,8 +28740,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         49-33-0   (59.8%)   [graded 82]\n  Elite:       49-33-0   (59.8%)   [graded 82]\n\nFAV/DOG (Spread)\n  Favorites:   12-9-0   (57.1%)   [graded 21]\n  Underdogs:   37-24-0   (60.7%)   [graded 61]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/06/2026, 06:46:35 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         51-33-0   (60.7%)   [graded 84]\n  Elite:       51-33-0   (60.7%)   [graded 84]\n\nFAV/DOG (Spread)\n  Favorites:   12-9-0   (57.1%)   [graded 21]\n  Underdogs:   39-24-0   (61.9%)   [graded 63]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/06/2026, 08:31:29 PM"
     }
   ],
   "weights": {
@@ -28766,5 +28774,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 219.9
+  "residualVar": 219.1
 }
