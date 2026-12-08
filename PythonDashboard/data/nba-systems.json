@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-08T14:48:03Z",
+ "generated": "2026-12-08T15:20:24Z",
  "date": "20261208",
  "dateDisplay": "2026-12-08",
  "registry_frozen": "2026-09-02",
@@ -123,13 +123,13 @@
   },
   {
    "id": "home_dog_5_under",
-   "tier": "candidate",
+   "tier": "watch",
    "market": "total",
    "side": "UNDER",
    "label": "Home dog of +5 or more -> UNDER",
    "name": "Home dog under",
    "rule": "Home team getting 5 or more points (home spread >= +5) -> UNDER.",
-   "why": "Home dog of +5 or more -> under, flipped from the over on 2026-11-12: this season the over went 11-18 (under 18-11). CAUTION -- the 2025-26 backtest ran the other way (over 166-120, under 120-166 -56.9u); this rides the current season only.",
+   "why": "Home dog of +5 or more -> under, flipped from the over on 2026-11-12: this season the over went 11-18 (under 18-11). CAUTION -- the 2025-26 backtest ran the other way (over 166-120, under 120-166 -56.9u); this rides the current season only. 16-17 -2.6u from 2026-11-12 through Dec 7. Shadow from 2026-12-08.",
    "mechanism": "Mirror of the paused home-dog OVER. The 2025-26 screen found the over (166-120); 2026-27 opened 11-18 on it, so the card takes the under for this season and re-checks it as the sample grows.",
    "backtest": {
     "w": 120,
@@ -141,7 +141,7 @@
     "h2": null,
     "priced": "real -110"
    },
-   "status": "card"
+   "status": "shadow"
   },
   {
    "id": "fade_spread_move",
@@ -356,26 +356,6 @@
  "today": [
   {
    "date": "20261208",
-   "system": "home_dog_5_under",
-   "tier": "candidate",
-   "market": "total",
-   "side": "UNDER",
-   "label": "Home dog of +5 or more -> UNDER",
-   "play": "UNDER 217.5",
-   "team": "Atlanta Hawks",
-   "game": "Boston Celtics @ Atlanta Hawks",
-   "away": "Boston Celtics",
-   "home": "Atlanta Hawks",
-   "line": 217.5,
-   "spread": 5.5,
-   "total": 217.5,
-   "price": -110,
-   "book_price": null,
-   "status": "card",
-   "startTimeUTC": "2026-12-09T00:10:00.000+00:00"
-  },
-  {
-   "date": "20261208",
    "system": "juiced_side_ats",
    "tier": "candidate",
    "market": "spread",
@@ -416,26 +396,6 @@
   },
   {
    "date": "20261208",
-   "system": "home_dog_5_under",
-   "tier": "candidate",
-   "market": "total",
-   "side": "UNDER",
-   "label": "Home dog of +5 or more -> UNDER",
-   "play": "UNDER 218.5",
-   "team": "Memphis Grizzlies",
-   "game": "San Antonio Spurs @ Memphis Grizzlies",
-   "away": "San Antonio Spurs",
-   "home": "Memphis Grizzlies",
-   "line": 218.5,
-   "spread": 8.5,
-   "total": 218.5,
-   "price": -105,
-   "book_price": null,
-   "status": "card",
-   "startTimeUTC": "2026-12-09T02:40:00.000+00:00"
-  },
-  {
-   "date": "20261208",
    "system": "juiced_side_ats",
    "tier": "candidate",
    "market": "spread",
@@ -453,6 +413,26 @@
    "book_price": null,
    "status": "card",
    "startTimeUTC": "2026-12-09T02:40:00.000+00:00"
+  },
+  {
+   "date": "20261208",
+   "system": "home_dog_5_under",
+   "tier": "watch",
+   "market": "total",
+   "side": "UNDER",
+   "label": "Home dog of +5 or more -> UNDER",
+   "play": "UNDER 217.5",
+   "team": "Atlanta Hawks",
+   "game": "Boston Celtics @ Atlanta Hawks",
+   "away": "Boston Celtics",
+   "home": "Atlanta Hawks",
+   "line": 217.5,
+   "spread": 5.5,
+   "total": 217.5,
+   "price": -110,
+   "book_price": null,
+   "status": "shadow",
+   "startTimeUTC": "2026-12-09T00:10:00.000+00:00"
   },
   {
    "date": "20261208",
@@ -491,6 +471,26 @@
    "total": 218.5,
    "price": 285,
    "book_price": 285,
+   "status": "shadow",
+   "startTimeUTC": "2026-12-09T02:40:00.000+00:00"
+  },
+  {
+   "date": "20261208",
+   "system": "home_dog_5_under",
+   "tier": "watch",
+   "market": "total",
+   "side": "UNDER",
+   "label": "Home dog of +5 or more -> UNDER",
+   "play": "UNDER 218.5",
+   "team": "Memphis Grizzlies",
+   "game": "San Antonio Spurs @ Memphis Grizzlies",
+   "away": "San Antonio Spurs",
+   "home": "Memphis Grizzlies",
+   "line": 218.5,
+   "spread": 8.5,
+   "total": 218.5,
+   "price": -105,
+   "book_price": null,
    "status": "shadow",
    "startTimeUTC": "2026-12-09T02:40:00.000+00:00"
   }

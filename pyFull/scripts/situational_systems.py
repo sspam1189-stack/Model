@@ -269,7 +269,10 @@ SYSTEMS = [
         # 2026-27 plays went 11-18 on the over -- 18-11 on the under. The
         # 2025-26 backtest pointed the other way (over 166-120), so this is
         # a this-season read, not the backtest's claim.
-        "id": "home_dog_5_under", "tier": "candidate", "status": CARD, "market": "total", "side": "UNDER",
+        # 2026-12-08 (user): CARD -> SHADOW. 24-15 through Nov 11 (the games
+        # behind the flip), 16-17 -2.6u since it was carded. Neither side is
+        # bet: the over is 32-40 this season. Carded plays stay carded.
+        "id": "home_dog_5_under", "tier": "watch", "status": SHADOW, "market": "total", "side": "UNDER",
         "label": "Home dog of +5 or more -> UNDER",
         "name": (
             "Home dog under"),
@@ -279,7 +282,8 @@ SYSTEMS = [
             "Home dog of +5 or more -> under, flipped from the over on "
             "2026-11-12: this season the over went 11-18 (under 18-11). "
             "CAUTION -- the 2025-26 backtest ran the other way (over 166-120, "
-            "under 120-166 -56.9u); this rides the current season only."),
+            "under 120-166 -56.9u); this rides the current season only. "
+            "16-17 -2.6u from 2026-11-12 through Dec 7. Shadow from 2026-12-08."),
         "backtest": {"w": 120, "l": 166, "units": -56.9, "roi": -0.199, "p": None,
                      "h1": None, "h2": None, "priced": "real -110"},
         "mechanism": (
@@ -629,6 +633,7 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: ATS, Home dog under, Unlucky team ATS. Nothing is shadow now.
 #: 2026-12-07 (user): Fade spread move CARD -> SHADOW (break-even since Nov 15).
 #: 2026-12-07 (user): Follow total move (over and under) CARD -> SHADOW (21-23 since Nov 15).
+#: 2026-12-08 (user): Home dog under CARD -> SHADOW (16-17 since it was carded Nov 12).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
 #: 2026-12-07 (user, later): Juiced side ATS carded again, as a second-system-only
 #: confirmer (the dashboard verdicts enforce it).
