@@ -420,6 +420,54 @@ SYSTEMS = [
         "test": lambda r: (r["is_home"] and r.get("_3own") is not None and r.get("_o_3own") is not None
                            and r["_3own"] >= 6 and r["_o_3own"] >= 6),
     },
+    {
+        # 2026-12-08 (user): added and carded the same day. Found by a search
+        # of 234 totals situations run both ways (found on 2025-26 and checked
+        # on 2026-27, then the reverse); one of two that held both ways. The
+        # games before Dec 8 are back-filled as shadow history.
+        "id": "road_off_under", "tier": "candidate", "status": CARD, "market": "total", "side": "UNDER",
+        "label": "Road team's last game finished 15+ under its total -> UNDER",
+        "name": (
+            "Road team off an under"),
+        "rule": (
+            "The road team's previous game finished 15 or more points under "
+            "its total -> UNDER."),
+        "why": (
+            "Road team coming off a game that landed 15+ under the total -> "
+            "under. 148-109 in 2025-26 at an assumed -110 and 48-28 in 2026-27 "
+            "through Dec 7; nine winning months of ten. Holds from 10 to 25 "
+            "points and whether the road team is the favourite or the dog. "
+            "CAUTION -- the home-team version shows nothing (123-105, 29-31), "
+            "and both seasons were in view when it was picked."),
+        "backtest": {"w": 148, "l": 109, "units": 25.5, "roi": 0.099, "priced": "assumed -110"},
+        "mechanism": (
+            "A road team that just played a slow, low-scoring game tends to "
+            "play another one; the total does not come down enough for it."),
+        "test": lambda r: (r["is_home"] and r.get("_o_p_tot_diff") is not None
+                           and r["_o_p_tot_diff"] <= -15),
+    },
+    {
+        # 2026-12-08 (user): added and carded with road_off_under.
+        "id": "strong_teams_under", "tier": "candidate", "status": CARD, "market": "total", "side": "UNDER",
+        "label": "Both teams net rating +4 or better -> UNDER",
+        "name": (
+            "Two strong teams under"),
+        "rule": (
+            "Both teams have a season net rating of +4 or better coming into "
+            "the game -> UNDER."),
+        "why": (
+            "Both teams +4 net rating or better -> under. 61-41 in 2025-26 at "
+            "an assumed -110 and 18-12 in 2026-27 through Dec 7. Strengthens "
+            "with the bar (54% at +3, 60% at +4, 64% at +5 in 2025-26). About "
+            "one game in ten. Overlaps Pick'em under; outside pick'em games "
+            "it is 47-34 and 14-12."),
+        "backtest": {"w": 61, "l": 41, "units": 14.4, "roi": 0.141, "priced": "assumed -110"},
+        "mechanism": (
+            "Two good teams defend each other properly and play a tighter "
+            "game than the total, set from their season scoring, allows for."),
+        "test": lambda r: (r["is_home"] and r.get("net") is not None and r.get("onet") is not None
+                           and r["net"] >= 4 and r["onet"] >= 4),
+    },
     # unlucky_team_ats REMOVED 2026-12-05 (user decision: a false system). Its
     # ledger rows were deleted with it; both are in git history.
     {
@@ -634,6 +682,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-07 (user): Fade spread move CARD -> SHADOW (break-even since Nov 15).
 #: 2026-12-07 (user): Follow total move (over and under) CARD -> SHADOW (21-23 since Nov 15).
 #: 2026-12-08 (user): Home dog under CARD -> SHADOW (16-17 since it was carded Nov 12).
+#: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
+#: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
 #: 2026-12-07 (user, later): Juiced side ATS carded again, as a second-system-only
 #: confirmer (the dashboard verdicts enforce it).

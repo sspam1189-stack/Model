@@ -257,6 +257,16 @@ def _last_meeting(rows):
             last[k] = (r["d"], r["margin"])
 
 
+def _prev_total(rows):
+    """_p_tot_diff: how far the team's most recent settled game finished from
+    its total (points minus the line; negative = under). road_off_under."""
+    last = {}
+    for r in sorted(rows, key=lambda r: (r["d"], r["gi"])):
+        r["_p_tot_diff"] = last.get(r["team"])
+        if r.get("settled") and r.get("_pts") is not None and r.get("total") is not None:
+            last[r["team"]] = r["_pts"] - r["total"]
+
+
 def attach(rows):
     """Add the extra fields to every team-row, then the opponent's _3own."""
     try:
@@ -275,11 +285,16 @@ def attach(rows):
         _last_meeting(rows)
     except Exception as e:
         print(f"  [systems] last-meeting context failed (non-fatal): {e}")
+    try:
+        _prev_total(rows)
+    except Exception as e:
+        print(f"  [systems] previous-total context failed (non-fatal): {e}")
     by_gi = collections.defaultdict(dict)
     for r in rows:
         by_gi[r["gi"]][r["is_home"]] = r
     for r in rows:
         o = by_gi[r["gi"]].get(not r["is_home"])
         r["_o_3own"] = o.get("_3own") if o else None
+        r["_o_p_tot_diff"] = o.get("_p_tot_diff") if o else None      # road_off_under
         r["_o_spread_price"] = o.get("spread_price") if o else None   # juiced_side_ats
     return rows
