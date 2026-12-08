@@ -264,7 +264,10 @@ function nbapTakeCard(d) {
       ${sysTeams.has(x.g.away + ' @ ' + x.g.home + '|' + x.team) ? tag('ALSO A SYSTEM PLAY') : ''}</div>`).join('')
     : `<div style="color:${NBAP_DIM}">No KalmanOff play today.</div>`;
   const tr = nbapTakeTrack(d);
-  const recTag = r => (r.w + r.l + r.p) ? ` <span style="font-weight:400;color:${NBAP_DIM}">· since ${nbapTakeFromLabel()}: </span><span style="font-weight:400">${nbapRecCell(r)}</span>` : '';
+  // ROI on 1u risked per graded play
+  const roiTag = r => { const n = r.w + r.l; if (!n) return ''; const v = 100 * r.u / n;
+    return ` <span class="${nbapUClass(r.u)}" style="font-size:11px">ROI ${v >= 0 ? '+' : ''}${v.toFixed(1)}%</span>`; };
+  const recTag = r => (r.w + r.l + r.p) ? ` <span style="font-weight:400;color:${NBAP_DIM}">· since ${nbapTakeFromLabel()}: </span><span style="font-weight:400">${nbapRecCell(r)}${roiTag(r)}</span>` : '';
   return `<div class="card card-games" style="border-left:3px solid #3fb950">
     <div class="card-title">What to take — ${nbapIso(d.today)}
       <span style="color:${NBAP_DIM};font-weight:400;font-size:11px">every play today, started games included</span></div>
