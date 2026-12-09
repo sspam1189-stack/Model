@@ -265,13 +265,12 @@ function nbapTakeCard(d) {
     : `<div style="color:${NBAP_DIM}">No KalmanOff play today.</div>`;
   const tr = nbapTakeTrack(d);
   // ROI on 1u risked per graded play
-  const roiTag = r => { const n = r.w + r.l; if (!n) return ''; const v = 100 * r.u / n;
-    return ` <span class="${nbapUClass(r.u)}" style="font-size:11px">ROI ${v >= 0 ? '+' : ''}${v.toFixed(1)}%</span>`; };
+  const roiTag = r => ' ' + nbapRoi(r);
   const recTag = r => (r.w + r.l + r.p) ? ` <span style="font-weight:400;color:${NBAP_DIM}">· since ${nbapTakeFromLabel()}: </span><span style="font-weight:400">${nbapRecCell(r)}${roiTag(r)}</span>` : '';
   return `<div class="card card-games" style="border-left:3px solid #3fb950">
     <div class="card-title">What to take — ${nbapIso(d.today)}
       <span style="color:${NBAP_DIM};font-weight:400;font-size:11px">every play today, started games included</span></div>
-    ${box('System plays' + recTag(tr.sys), '#3fb950', '63,185,80', sysHtml)}
+    ${box('System plays' + recTag(tr.sys), '#3fb950', '63,185,80', sysHtml + nbapTakeWeeks(tr, d.today))}
     ${box('KalmanOff plays', '#58a6ff', '88,166,255', koHtml)}
     ${nbapTakeLog(tr)}
   </div>`;
@@ -285,8 +284,25 @@ function nbapTakeFromLabel() {
   return new Date(Date.UTC(+NBAP_TAKE_FROM.slice(0, 4), +NBAP_TAKE_FROM.slice(4, 6) - 1, +NBAP_TAKE_FROM.slice(6, 8)))
     .toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 }
+// Monday (YYYYMMDD) of the Monday-Sunday week a date falls in.
+function nbapWeekStart(d8) {
+  const dt = new Date(Date.UTC(+d8.slice(0, 4), +d8.slice(4, 6) - 1, +d8.slice(6, 8)));
+  dt.setUTCDate(dt.getUTCDate() - ((dt.getUTCDay() + 6) % 7));
+  return dt.toISOString().slice(0, 10).replace(/-/g, '');
+}
+function nbapWeekLabel(mon) {
+  const a = new Date(Date.UTC(+mon.slice(0, 4), +mon.slice(4, 6) - 1, +mon.slice(6, 8)));
+  const b = new Date(a); b.setUTCDate(b.getUTCDate() + 6);
+  const f = x => x.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+  return `${f(a)} – ${f(b)}`;
+}
+function nbapRoi(r) {
+  const n = r.w + r.l; if (!n) return '';
+  const v = 100 * r.u / n;
+  return `<span class="${nbapUClass(r.u)}" style="font-size:11px">ROI ${v >= 0 ? '+' : ''}${v.toFixed(1)}%</span>`;
+}
 function nbapTakeTrack(d) {
-  const sys = nbapNewRec(), rows = [];
+  const sys = nbapNewRec(), rows = [], weeks = {};
   const feed = d.systemsFeed;
   if (feed && typeof nbasVerdicts === 'function') {
     const names = {};
@@ -300,13 +316,26 @@ function nbapTakeTrack(d) {
     Object.keys(byDay).forEach(date => Object.values(nbasVerdicts(byDay[date])).forEach(v => {
       if (v.kind !== 'play') return;
       const e = v.lead, res = e.result === 'WIN' ? 'W' : e.result === 'LOSS' ? 'L' : e.result === 'PUSH' ? 'P' : '';
-      if (res === 'W') { sys.w++; sys.u += e.profit || 0; } else if (res === 'L') { sys.l++; sys.u += e.profit || 0; } else if (res === 'P') sys.p++;
+      const wk = weeks[nbapWeekStart(String(date))] || (weeks[nbapWeekStart(String(date))] = nbapNewRec());
+      [sys, wk].forEach(t => { if (res === 'W') { t.w++; t.u += e.profit || 0; } else if (res === 'L') { t.l++; t.u += e.profit || 0; } else if (res === 'P') t.p++; });
       rows.push({ date: String(date), kind: 'System', play: e.play, game: e.game, res, u: res ? (e.profit || 0) : null,
         why: [...new Set(v.plays.map(p => names[p.system] || p.system))].join(', '), t: e.startTimeUTC || '' });
     }));
   }
   rows.sort((a, b) => b.date.localeCompare(a.date) || String(a.t).localeCompare(String(b.t)));
-  return { sys, rows };
+  return { sys, rows, weeks };
+}
+// Week-by-week record of the system plays, Monday to Sunday, newest first.
+function nbapTakeWeeks(tr, today) {
+  const keys = Object.keys(tr.weeks).filter(k => tr.weeks[k].w + tr.weeks[k].l + tr.weeks[k].p).sort().reverse();
+  if (!keys.length) return '';
+  const cur = today ? nbapWeekStart(today) : '';
+  const row = k => `<tr style="border-top:1px solid #21262d"><td style="padding:2px 10px 2px 0;white-space:nowrap">${nbapWeekLabel(k)}${k === cur ? ` <span style="color:${NBAP_DIM}">this week</span>` : ''}</td>
+      <td style="padding:2px 10px 2px 0;white-space:nowrap">${nbapRecCell(tr.weeks[k])}</td><td style="padding:2px 0;white-space:nowrap">${nbapRoi(tr.weeks[k])}</td></tr>`;
+  const head = keys.slice(0, 4).map(row).join(''), rest = keys.slice(4).map(row).join('');
+  return `<div style="margin-top:8px;font-size:12px"><div style="color:${NBAP_DIM};font-weight:700;margin-bottom:2px">By week (Mon–Sun)</div>
+    <table style="border-collapse:collapse">${head}</table>
+    ${rest ? `<details style="margin-top:2px"><summary style="cursor:pointer;color:${NBAP_DIM}">Earlier weeks (${keys.length - 4})</summary><table style="border-collapse:collapse">${rest}</table></details>` : ''}</div>`;
 }
 function nbapTakeLog(tr) {
   const graded = tr.rows;
