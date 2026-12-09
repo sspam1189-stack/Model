@@ -29187,7 +29187,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.02540098024713645
+        "edgeShrink": 0.02317153928576596
       },
       "weightsNext": {
         "wOFF": 1,
@@ -29209,7 +29209,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.02540098024713645
+        "edgeShrink": 0.02317153928576596
       },
       "games": [
         {
@@ -29290,19 +29290,22 @@
           "trends": {
             "away": "ATS +/- 0.8 \u00b7 Over 39.1% \u00b7 Under 60.9% \u00b7 O/U +/- -4.5",
             "home": "ATS +/- 1.7 \u00b7 Over 45.5% \u00b7 Under 54.6% \u00b7 O/U +/- -3.7"
-          }
+          },
+          "awayScore": 111.0,
+          "homeScore": 97.0,
+          "sResult": "LOSS"
         },
         {
           "away": "San Antonio Spurs",
           "home": "Memphis Grizzlies",
           "line": 9.5,
-          "total": 216.5,
+          "total": 217.5,
           "startTimeUTC": "2026-12-09T02:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -400,
-          "home_ml": 315,
-          "over_ml": -112,
-          "under_ml": -108,
+          "away_ml": -390,
+          "home_ml": 310,
+          "over_ml": -114,
+          "under_ml": -106,
           "spread_price_away": -110,
           "spread_price_home": -110,
           "aS": 121.0,
@@ -29310,7 +29313,7 @@
           "pT": 233.4,
           "margin": 0.9,
           "sDiff": 0.9,
-          "tDiff": 5.9,
+          "tDiff": 4.9,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -29318,13 +29321,13 @@
           "injuryNote": "Home: Ty Jerome (out/bench)",
           "pHomeCover": 0.5224,
           "pAwayCover": 0.4775,
-          "pOver": 0.6376,
-          "pUnder": 0.3623,
+          "pOver": 0.615,
+          "pUnder": 0.3849,
           "pCover": null,
           "pOU": null,
           "minGP": 24.0,
           "pCal": 0.501,
-          "marginVar": 255.1,
+          "marginVar": 254.9,
           "marginStd": 16.0,
           "_features": {
             "dTS": 0.006325000000000136,
@@ -29379,8 +29382,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         37-53-0   (41.1%)   [graded 90]\n  Elite:       37-53-0   (41.1%)   [graded 90]\n\nFAV/DOG (Spread)\n  Favorites:   17-31-0   (35.4%)   [graded 48]\n  Underdogs:   20-22-0   (47.6%)   [graded 42]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/08/2026, 06:47:12 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         37-54-0   (40.7%)   [graded 91]\n  Elite:       37-54-0   (40.7%)   [graded 91]\n\nFAV/DOG (Spread)\n  Favorites:   17-31-0   (35.4%)   [graded 48]\n  Underdogs:   20-23-0   (46.5%)   [graded 43]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/08/2026, 08:32:16 PM"
     }
   ],
   "weights": {
@@ -29413,5 +29416,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 237.5
+  "residualVar": 237.3
 }

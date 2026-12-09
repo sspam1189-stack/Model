@@ -27595,19 +27595,22 @@
           "trends": {
             "away": "ATS +/- 0.8 \u00b7 Over 39.1% \u00b7 Under 60.9% \u00b7 O/U +/- -4.5",
             "home": "ATS +/- 1.7 \u00b7 Over 45.5% \u00b7 Under 54.6% \u00b7 O/U +/- -3.7"
-          }
+          },
+          "awayScore": 111.0,
+          "homeScore": 97.0,
+          "sResult": "LOSS"
         },
         {
           "away": "San Antonio Spurs",
           "home": "Memphis Grizzlies",
           "line": 9.5,
-          "total": 216.5,
+          "total": 217.5,
           "startTimeUTC": "2026-12-09T02:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -400,
-          "home_ml": 315,
-          "over_ml": -112,
-          "under_ml": -108,
+          "away_ml": -390,
+          "home_ml": 310,
+          "over_ml": -114,
+          "under_ml": -106,
           "spread_price_away": -110,
           "spread_price_home": -110,
           "aS": 112.5,
@@ -27615,21 +27618,21 @@
           "pT": 221.2,
           "margin": 5.7,
           "sDiff": 5.7,
-          "tDiff": 5.9,
+          "tDiff": 4.9,
           "sPick": "Memphis Grizzlies +9.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Ty Jerome (out/bench)",
-          "pHomeCover": 0.6289,
-          "pAwayCover": 0.371,
-          "pOver": 0.6273,
-          "pUnder": 0.3726,
-          "pCover": 0.6289,
+          "pHomeCover": 0.629,
+          "pAwayCover": 0.3709,
+          "pOver": 0.6063,
+          "pUnder": 0.3936,
+          "pCover": 0.629,
           "pOU": null,
           "minGP": 24.0,
           "pCal": 0.5,
-          "marginVar": 299.8,
+          "marginVar": 299.6,
           "marginStd": 17.3,
           "_features": {
             "dTS": 0.006325000000000136,
@@ -27679,8 +27682,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         42-61-0   (40.8%)   [graded 103]\n  Elite:       42-61-0   (40.8%)   [graded 103]\n\nFAV/DOG (Spread)\n  Favorites:   21-35-0   (37.5%)   [graded 56]\n  Underdogs:   21-26-0   (44.7%)   [graded 47]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/08/2026, 06:46:53 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         42-62-0   (40.4%)   [graded 104]\n  Elite:       42-62-0   (40.4%)   [graded 104]\n\nFAV/DOG (Spread)\n  Favorites:   21-35-0   (37.5%)   [graded 56]\n  Underdogs:   21-27-0   (43.8%)   [graded 48]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/08/2026, 08:31:56 PM"
     }
   ],
   "weights": {
@@ -27713,5 +27716,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 282.7
+  "residualVar": 282.5
 }

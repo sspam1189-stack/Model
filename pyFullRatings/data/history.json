@@ -28730,28 +28730,31 @@
             "flagSide": "home",
             "flagAt": "2026-12-08T08:48:00-06:00",
             "lineLast": 5.5,
-            "atLast": "2026-12-08T18:47:31-06:00"
-          }
+            "atLast": "2026-12-08T20:32:34-06:00"
+          },
+          "awayScore": 111.0,
+          "homeScore": 97.0,
+          "sResult": "LOSS"
         },
         {
           "away": "San Antonio Spurs",
           "home": "Memphis Grizzlies",
           "line": 9.5,
-          "total": 216.5,
+          "total": 217.5,
           "startTimeUTC": "2026-12-09T02:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -400,
-          "home_ml": 315,
-          "over_ml": -112,
-          "under_ml": -108,
+          "away_ml": -390,
+          "home_ml": 310,
+          "over_ml": -114,
+          "under_ml": -106,
           "spread_price_away": -110,
           "spread_price_home": -110,
-          "aS": 115.7,
-          "hS": 107.3,
-          "pT": 223.0,
+          "aS": 115.6,
+          "hS": 107.2,
+          "pT": 222.8,
           "margin": 1.1,
           "sDiff": 1.1,
-          "tDiff": 4.0,
+          "tDiff": 2.9,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -28759,28 +28762,28 @@
           "injuryNote": "Home: Ty Jerome (out/bench)",
           "pHomeCover": 0.5313,
           "pAwayCover": 0.4686,
-          "pOver": 0.6073,
-          "pUnder": 0.3926,
+          "pOver": 0.5783,
+          "pUnder": 0.4216,
           "pCover": null,
           "pOU": null,
           "minGP": 24,
           "pCal": 0.5,
-          "marginVar": 195.9,
+          "marginVar": 195.7,
           "marginStd": 14.0,
           "_features": {
             "dTS": 0.0044999999999999485,
             "dTO": 0.028200000000000003,
             "dORR": 0.030399999999999983,
-            "dDEF": -2.680000000000007,
+            "dDEF": -2.6300000000000097,
             "avgPace": 99.775
           },
           "_marginFeatures": {
             "dTS": 0.0045,
             "dTO": -0.0281,
             "dORR": 0.0303,
-            "dDEF": -2.6741,
+            "dDEF": -2.6242,
             "hca": 1.0,
-            "_baseline": -7.1542,
+            "_baseline": -7.1941,
             "_pace": 0.9978
           },
           "kalmanAdj": {
@@ -28806,12 +28809,12 @@
             "flagSide": "home",
             "flagAt": "2026-12-08T08:48:00-06:00",
             "lineLast": 9.5,
-            "atLast": "2026-12-08T18:47:31-06:00"
+            "atLast": "2026-12-08T20:32:34-06:00"
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         25-22-0   (53.2%)   [graded 47]\n  Elite:       25-22-0   (53.2%)   [graded 47]\n\nFAV/DOG (Spread)\n  Favorites:   10-10-0   (50.0%)   [graded 20]\n  Underdogs:   15-12-0   (55.6%)   [graded 27]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/08/2026, 06:47:31 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         25-23-0   (52.1%)   [graded 48]\n  Elite:       25-23-0   (52.1%)   [graded 48]\n\nFAV/DOG (Spread)\n  Favorites:   10-10-0   (50.0%)   [graded 20]\n  Underdogs:   15-13-0   (53.6%)   [graded 28]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/08/2026, 08:32:34 PM"
     }
   ],
   "weights": {
@@ -28843,5 +28846,5 @@
     "hca": 0.2,
     "constant": 4.0
   },
-  "residualVar": 194.8
+  "residualVar": 194.6
 }
