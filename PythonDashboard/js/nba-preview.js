@@ -332,6 +332,16 @@ function nbapTakeWeeks(tr, today) {
   const rec = (r.w + r.l + r.p) ? `${nbapRecCell(r)} ${nbapRoi(r)}` : `<span style="color:${NBAP_DIM}">no graded plays yet</span>`;
   return `<div style="margin-top:8px;font-size:12px"><span style="color:${NBAP_DIM}">This week (${nbapWeekLabel(k)}):</span> ${rec}</div>`;
 }
+// Every Monday-Sunday week, newest first; shown inside the tracked-plays log.
+function nbapTakeWeekTable(tr) {
+  const keys = Object.keys(tr.weeks).filter(k => tr.weeks[k].w + tr.weeks[k].l + tr.weeks[k].p).sort().reverse();
+  if (!keys.length) return '';
+  return `<div style="margin-top:6px"><div style="color:${NBAP_DIM};font-weight:700;margin-bottom:2px">By week (Mon–Sun)</div>
+    <table style="border-collapse:collapse">${keys.map(k => `<tr style="border-top:1px solid #21262d">
+      <td style="padding:2px 10px 2px 0;white-space:nowrap">${nbapWeekLabel(k)}</td>
+      <td style="padding:2px 10px 2px 0;white-space:nowrap">${nbapRecCell(tr.weeks[k])}</td>
+      <td style="padding:2px 0;white-space:nowrap">${nbapRoi(tr.weeks[k])}</td></tr>`).join('')}</table></div>`;
+}
 function nbapTakeLog(tr) {
   const graded = tr.rows;
   if (!graded.length) return '';
@@ -345,7 +355,7 @@ function nbapTakeLog(tr) {
       <span style="flex:1"><b>${nbapEsc(r.play)}</b> <span style="color:${NBAP_DIM}">${nbapEsc(String(r.game || '').split(' @ ').map(nbapNick).join(' @ '))}${r.why ? ' · ' + nbapEsc(r.why) : ''}</span></span>
       <span style="flex:0 0 auto" class="${r.u == null ? '' : nbapUClass(r.u)}">${r.u == null ? '<span style="color:' + NBAP_DIM + '">pending</span>' : nbapUnits(r.u)}</span></div>`;
   }).join('');
-  return `<details style="margin:2px 10px 10px;font-size:12px"><summary style="cursor:pointer;color:${NBAP_DIM}">Tracked system plays since ${nbapTakeFromLabel()} (${graded.length})</summary>${body}</details>`;
+  return `<details style="margin:2px 10px 10px;font-size:12px"><summary style="cursor:pointer;color:${NBAP_DIM}">Tracked system plays since ${nbapTakeFromLabel()} (${graded.length})</summary>${nbapTakeWeekTable(tr)}${body}</details>`;
 }
 
 function nbapTodayCard(d) {
