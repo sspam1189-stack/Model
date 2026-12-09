@@ -325,17 +325,12 @@ function nbapTakeTrack(d) {
   rows.sort((a, b) => b.date.localeCompare(a.date) || String(a.t).localeCompare(String(b.t)));
   return { sys, rows, weeks };
 }
-// Week-by-week record of the system plays, Monday to Sunday, newest first.
+// The current Monday-Sunday week's record of the system plays.
 function nbapTakeWeeks(tr, today) {
-  const keys = Object.keys(tr.weeks).filter(k => tr.weeks[k].w + tr.weeks[k].l + tr.weeks[k].p).sort().reverse();
-  if (!keys.length) return '';
-  const cur = today ? nbapWeekStart(today) : '';
-  const row = k => `<tr style="border-top:1px solid #21262d"><td style="padding:2px 10px 2px 0;white-space:nowrap">${nbapWeekLabel(k)}${k === cur ? ` <span style="color:${NBAP_DIM}">this week</span>` : ''}</td>
-      <td style="padding:2px 10px 2px 0;white-space:nowrap">${nbapRecCell(tr.weeks[k])}</td><td style="padding:2px 0;white-space:nowrap">${nbapRoi(tr.weeks[k])}</td></tr>`;
-  const head = keys.slice(0, 4).map(row).join(''), rest = keys.slice(4).map(row).join('');
-  return `<div style="margin-top:8px;font-size:12px"><div style="color:${NBAP_DIM};font-weight:700;margin-bottom:2px">By week (Mon–Sun)</div>
-    <table style="border-collapse:collapse">${head}</table>
-    ${rest ? `<details style="margin-top:2px"><summary style="cursor:pointer;color:${NBAP_DIM}">Earlier weeks (${keys.length - 4})</summary><table style="border-collapse:collapse">${rest}</table></details>` : ''}</div>`;
+  if (!today) return '';
+  const k = nbapWeekStart(today), r = tr.weeks[k] || nbapNewRec();
+  const rec = (r.w + r.l + r.p) ? `${nbapRecCell(r)} ${nbapRoi(r)}` : `<span style="color:${NBAP_DIM}">no graded plays yet</span>`;
+  return `<div style="margin-top:8px;font-size:12px"><span style="color:${NBAP_DIM}">This week (${nbapWeekLabel(k)}):</span> ${rec}</div>`;
 }
 function nbapTakeLog(tr) {
   const graded = tr.rows;
