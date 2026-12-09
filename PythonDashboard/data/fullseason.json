@@ -1487,7 +1487,7 @@
           "b2bNote": "Miami Heat: B2B: OFF -1.5, DEF +0.8 | Charlotte Hornets: B2B: OFF -1.5, DEF +0.8",
           "awayScore": 110.0,
           "homeScore": 115.0,
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -1557,7 +1557,7 @@
           "awayScore": 121.0,
           "homeScore": 125.0,
           "sResult": "WIN",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -1640,7 +1640,7 @@
           "awayScore": 116.0,
           "homeScore": 127.0,
           "sResult": "WIN",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -1727,7 +1727,7 @@
           "awayScore": 124.0,
           "homeScore": 120.0,
           "sResult": "WIN",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -1814,7 +1814,7 @@
           "awayScore": 122.0,
           "homeScore": 106.0,
           "sResult": "LOSS",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -1901,7 +1901,7 @@
           "awayScore": 121.0,
           "homeScore": 114.0,
           "sResult": "LOSS",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -1984,7 +1984,7 @@
           "awayScore": 135.0,
           "homeScore": 141.0,
           "sResult": "WIN",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -2067,7 +2067,7 @@
           "awayScore": 122.0,
           "homeScore": 131.0,
           "sResult": "WIN",
-          "_recencyWeight": 0.5,
+          "_recencyWeight": 0.25,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         }
@@ -10938,7 +10938,7 @@
           "awayScore": 127.0,
           "homeScore": 121.0,
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -11015,7 +11015,7 @@
           "homeScore": 116.0,
           "sResult": "WIN",
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -11092,7 +11092,7 @@
           "homeScore": 115.0,
           "sResult": "WIN",
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -11175,7 +11175,7 @@
           "awayScore": 93.0,
           "homeScore": 130.0,
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -11251,7 +11251,7 @@
           "awayScore": 117.0,
           "homeScore": 97.0,
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -11328,7 +11328,7 @@
           "homeScore": 108.0,
           "sResult": "WIN",
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         },
@@ -11399,7 +11399,7 @@
           "homeScore": 139.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261108",
-          "_recencyWeight": 0.75,
+          "_recencyWeight": 0.5,
           "burnIn": true,
           "note": "Seeded from the walk-forward preview (stats through the day before)"
         }
@@ -20676,7 +20676,7 @@
           "awayScore": 128.0,
           "homeScore": 111.0,
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Memphis Grizzlies",
@@ -20768,7 +20768,7 @@
           "homeScore": 111.0,
           "sResult": "WIN",
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Brooklyn Nets",
@@ -20851,7 +20851,7 @@
           "awayScore": 116.0,
           "homeScore": 142.0,
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Milwaukee Bucks",
@@ -20936,7 +20936,7 @@
           "homeScore": 111.0,
           "sResult": "WIN",
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Oklahoma City Thunder",
@@ -21027,7 +21027,7 @@
           "awayScore": 120.0,
           "homeScore": 125.0,
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Phoenix Suns",
@@ -21097,7 +21097,7 @@
           "homeScore": 119.0,
           "sResult": "WIN",
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Cleveland Cavaliers",
@@ -21183,7 +21183,7 @@
           "homeScore": 122.0,
           "sResult": "WIN",
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "LA Clippers",
@@ -21251,7 +21251,7 @@
           "awayScore": 104.0,
           "homeScore": 116.0,
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "San Antonio Spurs",
@@ -21334,7 +21334,7 @@
           "awayScore": 123.0,
           "homeScore": 107.0,
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         },
         {
           "away": "Utah Jazz",
@@ -21420,7 +21420,7 @@
           "homeScore": 109.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261123",
-          "_recencyWeight": 1.0
+          "_recencyWeight": 0.75
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         13-31-0   (29.5%)   [graded 44]\n  Elite:       13-31-0   (29.5%)   [graded 44]\n\nFAV/DOG (Spread)\n  Favorites:   6-19-0   (24.0%)   [graded 25]\n  Underdogs:   7-12-0   (36.8%)   [graded 19]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
@@ -29222,7 +29222,9 @@
           },
           "awayScore": 111.0,
           "homeScore": 97.0,
-          "sResult": "LOSS"
+          "sResult": "LOSS",
+          "_kalmanDate": "20261208",
+          "_recencyWeight": 1.0
         },
         {
           "away": "San Antonio Spurs",
@@ -29308,11 +29310,67 @@
           "trends": {
             "away": "ATS +/- -0.8 \u00b7 Over 45.8% \u00b7 Under 54.2% \u00b7 O/U +/- -1.0",
             "home": "ATS +/- 7.0 \u00b7 Over 45.8% \u00b7 Under 54.2% \u00b7 O/U +/- -4.6"
-          }
+          },
+          "awayScore": 109.0,
+          "homeScore": 91.0,
+          "_kalmanDate": "20261208",
+          "_recencyWeight": 1.0
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         31-55-0   (36.0%)   [graded 86]\n  Elite:       31-55-0   (36.0%)   [graded 86]\n\nFAV/DOG (Spread)\n  Favorites:   10-29-0   (25.6%)   [graded 39]\n  Underdogs:   21-26-0   (44.7%)   [graded 47]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
       "ranAt": "12/08/2026, 08:31:04 PM"
+    },
+    {
+      "date": "20261209",
+      "dateDisplay": "2026-12-09",
+      "burnIn": false,
+      "weightsUsed": {
+        "wOFF": 1,
+        "wTS": 1,
+        "wTO": 1,
+        "wORR": 1,
+        "wDEF": 0.4,
+        "constant": 0,
+        "paceAdj": 1,
+        "hca": 1.5,
+        "sprHigh": 4,
+        "ouHigh": 5,
+        "sprEliteBump": 3,
+        "ouEliteBump": 3,
+        "probHigh": 0.58,
+        "probElite": 0.63,
+        "probOUHigh": 0.58,
+        "probOUElite": 0.64,
+        "recentWeight": 0.35,
+        "locationWeight": 0.25,
+        "h2hWeight": 0.0,
+        "edgeShrink": 0.032429127338964636
+      },
+      "weightsNext": {
+        "wOFF": 1,
+        "wTS": 1,
+        "wTO": 1,
+        "wORR": 1,
+        "wDEF": 0.4,
+        "constant": 0,
+        "paceAdj": 1,
+        "hca": 1.5,
+        "sprHigh": 4,
+        "ouHigh": 5,
+        "sprEliteBump": 3,
+        "ouEliteBump": 3,
+        "probHigh": 0.58,
+        "probElite": 0.63,
+        "probOUHigh": 0.58,
+        "probOUElite": 0.64,
+        "recentWeight": 0.35,
+        "locationWeight": 0.25,
+        "h2hWeight": 0.0,
+        "edgeShrink": 0.032429127338964636
+      },
+      "games": [],
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         31-55-0   (36.0%)   [graded 86]\n  Elite:       31-55-0   (36.0%)   [graded 86]\n\nFAV/DOG (Spread)\n  Favorites:   10-29-0   (25.6%)   [graded 39]\n  Underdogs:   21-26-0   (44.7%)   [graded 47]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/09/2026, 08:46:25 AM"
     }
   ],
   "weights": {
@@ -29345,5 +29403,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 234.7
+  "residualVar": 234.4
 }
