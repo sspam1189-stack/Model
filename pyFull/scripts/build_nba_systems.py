@@ -154,6 +154,12 @@ def build(date=None, store=None, pending=None, write_dashboard=True):
                 continue
             p = cur[k]
             e["play"], e["line"], e["price"] = p["play"], p["line"], p["price"]
+            # A system carded or shadowed before tip takes effect on today's
+            # games too (user, 2026-12-10): an unstarted play follows the
+            # registry as it stands at this run.
+            _s = R.BY_ID.get(e["system"])
+            if _s:
+                e["status"], e["tier"] = _s.get("status", e.get("status")), _s.get("tier", e.get("tier"))
             if p["market"] == "h2h":
                 e["book_price"] = p.get("book_price")
                 e["conv_price"] = R.ml_american(p["spread"])

@@ -588,7 +588,10 @@ SYSTEMS = [
         # Found in a scan of about 110 ideas, on 2026-27 only -- three to five
         # of those would look this good by chance. Nothing is back-filled: its
         # record starts with the first play logged.
-        "id": "revenge_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        # 2026-12-10 (user): CARD -> SHADOW. 60-29 this season, but last season
+        # it ran 40-25 in November and 362-369 after; teams are now at the
+        # games-played mark where it stopped. Blowout revenge stays carded.
+        "id": "revenge_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
         "label": "Lost the last meeting with this opponent -> ATS",
         "name": (
             "Lost last meeting ATS"),
@@ -598,7 +601,9 @@ SYSTEMS = [
         "why": (
             "Lost the last meeting -> ATS. 56-26 in 2026-27 through Dec 4 at "
             "an assumed -110 (34-18 before Nov 25, 22-8 after), in-sample. A "
-            "coin flip in 2025-26 (404-395). Carded 2026-12-05."),
+            "coin flip in 2025-26 (404-395). Carded 2026-12-05. "
+            "Shadow from 2026-12-10: last season it was 40-25 in November "
+            "and 362-369 after."),
         "backtest": {"w": 404, "l": 395, "units": -30.5, "roi": -0.038, "priced": "assumed -110"},
         "mechanism": (
             "A revenge spot: the market may carry the first result forward. "
@@ -607,6 +612,8 @@ SYSTEMS = [
         "test": lambda r: r.get("lost_last_meeting") is True,
     },
     {
+        # 2026-12-10 (user): Lost last meeting moved to shadow; this stays on
+        # the card on its own at 1u (the second unit was Lost last meeting's).
         # Added 2026-12-06 (user decision) as SHADOW; CARD from 2026-12-07 (user).
         # Every play here is also a Lost last meeting play, so carding it at 1u
         # on top of that system's 1u makes the side 2u in total -- the staking
@@ -684,6 +691,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-08 (user): Home dog under CARD -> SHADOW (16-17 since it was carded Nov 12).
 #: 2026-12-10 (user): Lost last meeting ATS's games before Dec 5 back-filled as shadow
 #: history, like Blowout revenge; the dashboard shows season and live records.
+#: 2026-12-10 (user): Lost last meeting ATS CARD -> SHADOW (an early-season effect
+#: last year: 40-25 in November, 362-369 after). Blowout revenge ATS stays CARD, 1u.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
