@@ -243,7 +243,9 @@ SYSTEMS = [
         "test": lambda r: r["is_home"] and abs(r["spread"]) <= 2,
     },
     {
-        "id": "blowout_dog_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        # 2026-12-10 (user): CARD -> SHADOW. 18-15 +1.2u this season. The
+        # moneyline half (blowout_dog_ml) stays carded.
+        "id": "blowout_dog_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
         "label": "Dog off a 15+ point win -> ATS",
         "name": (
             "Blowout dog ATS"),
@@ -693,6 +695,7 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: history, like Blowout revenge; the dashboard shows season and live records.
 #: 2026-12-10 (user): Lost last meeting ATS CARD -> SHADOW (an early-season effect
 #: last year: 40-25 in November, 362-369 after). Blowout revenge ATS stays CARD, 1u.
+#: 2026-12-10 (user): Blowout dog ATS CARD -> SHADOW (18-15 this season). Blowout dog ML stays CARD.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
