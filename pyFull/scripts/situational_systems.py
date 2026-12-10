@@ -134,6 +134,22 @@ def _blowout_dog(r):
     return r["dog"] and r["prev_margin"] is not None and r["prev_margin"] >= 15
 
 
+#: Blowout dog ML is not played at a price longer than this (user, 2026-12-10).
+BLOWOUT_DOG_ML_MAX_PRICE = 250
+
+
+def _blowout_dog_ml(r):
+    """Blowout dog, moneyline: skipped when the dog is longer than +250. At
+    +251 and up it went 8-29 in 2025-26 and 1-6 in 2026-27 through Dec 9. Uses
+    the real moneyline when the feed has one, else the converted price."""
+    if not _blowout_dog(r):
+        return False
+    price = r.get("ml_price")
+    if price is None:
+        price = ml_american(r["spread"])
+    return price <= BLOWOUT_DOG_ML_MAX_PRICE
+
+
 def _rematch_dog(r):
     """A dog facing the same opponent it just played."""
     return r["dog"] and r["rematch"]
@@ -172,19 +188,23 @@ SYSTEMS = [
     # the ledger as carded plays; the system no longer fires. Recoverable from
     # git history.
     {
+        # 2026-12-10 (user): price cap added -- not played longer than +250.
         "id": "blowout_dog_ml", "tier": "candidate", "status": CARD, "market": "h2h", "side": "TEAM",
-        "label": "Dog off a 15+ point win -> ML",
+        "label": "Dog off a 15+ point win, +250 or shorter -> ML",
         "name": (
             "Blowout dog ML"),
         "rule": (
             "Getting points (spread > 0) AND this side won its previous game by "
-            "15 or more -> back it on the moneyline."),
+            "15 or more AND its moneyline is +250 or shorter -> back it on the "
+            "moneyline."),
         "why": (
             "Dog off a 15+ point win -> its ML. 80-100 +21.1% (n=180) at the "
             "CONVERTED price; price-free 80 wins against 63.6 expected "
             "(z=+2.63). Gradient by the size of the prior win rather than a "
             "threshold: after 20+ largest, 10-14 smaller, 1-9 inverts, after a "
-            "loss firmly negative. Carded 2026-09-02."),
+            "loss firmly negative. Carded 2026-09-02. From 2026-12-10 it is "
+            "not played longer than +250: those went 8-29 in 2025-26 and 1-6 "
+            "in 2026-27."),
         "backtest": {"w": 80, "l": 100, "units": 38.0, "roi": 0.211, "z": 2.63,
                      "priced": "converted"},
         "mechanism": (
@@ -193,7 +213,7 @@ SYSTEMS = [
             "smaller, after a 1-9 win it inverts, after a loss it is firmly "
             "negative. A market that moves too little on a blowout makes "
             "exactly that shape."),
-        "test": _blowout_dog,
+        "test": _blowout_dog_ml,
     },
     {
         "id": "elite_dog_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
@@ -696,6 +716,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-10 (user): Lost last meeting ATS CARD -> SHADOW (an early-season effect
 #: last year: 40-25 in November, 362-369 after). Blowout revenge ATS stays CARD, 1u.
 #: 2026-12-10 (user): Blowout dog ATS CARD -> SHADOW (18-15 this season). Blowout dog ML stays CARD.
+#: 2026-12-10 (user): Blowout dog ML capped at +250. Longer-priced plays already in
+#: the ledger stay there.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
