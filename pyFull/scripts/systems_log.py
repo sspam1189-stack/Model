@@ -255,7 +255,7 @@ def _settle(e, away_score, home_score):
 
 
 # ---------------------------------------------------------------------------
-def tally(entries, system=None, status=None, backfilled=False):
+def tally(entries, system=None, status=None, backfilled=False, real_time=False):
     """W-L-P, units and ROI over a slice of the ledger.
 
     Seeded 2025-26 plays are EXCLUDED by default. They are in the ledger so the
@@ -270,6 +270,10 @@ def tally(entries, system=None, status=None, backfilled=False):
         if e.get("no_play"):
             continue
         if bool(e.get("backfilled")) != bool(backfilled):
+            continue
+        # real_time: only plays logged on the day, not history written in
+        # after a system was added (`hist`).
+        if real_time and e.get("hist"):
             continue
         if system and e["system"] != system:
             continue

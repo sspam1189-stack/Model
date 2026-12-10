@@ -682,6 +682,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-07 (user): Fade spread move CARD -> SHADOW (break-even since Nov 15).
 #: 2026-12-07 (user): Follow total move (over and under) CARD -> SHADOW (21-23 since Nov 15).
 #: 2026-12-08 (user): Home dog under CARD -> SHADOW (16-17 since it was carded Nov 12).
+#: 2026-12-10 (user): Lost last meeting ATS's games before Dec 5 back-filled as shadow
+#: history, like Blowout revenge; the dashboard shows season and live records.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).

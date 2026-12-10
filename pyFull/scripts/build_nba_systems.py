@@ -199,6 +199,8 @@ def build(date=None, store=None, pending=None, write_dashboard=True):
     for s in R.SYSTEMS:
         records[s["id"]] = {
             "live": LOG.tally(blob["entries"], system=s["id"]),
+            # plays logged on the day only -- no history written in afterwards
+            "real_time": LOG.tally(blob["entries"], system=s["id"], real_time=True),
             "shadow": LOG.tally(blob["entries"], system=s["id"], status=LOG.SHADOW),
             "card": LOG.tally(blob["entries"], system=s["id"], status=LOG.CARD),
             # replayed 2025-26, held out of live -- the claim, not the evidence

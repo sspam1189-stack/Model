@@ -213,9 +213,16 @@ function nbasSysRow(d, id, cols, tier, extra) {
       ? `<span style="white-space:nowrap${phone ? '' : ';margin-left:10px'}">last ${n}d ${t.w}-${t.l}${t.p ? '-' + t.p : ''} `
         + `<span class="${nbasUClass(t.u)}">${nbasUnits(t.u)}</span></span>` : '';
   };
+  // "live" = plays logged on the day, shown when the season record also
+  // holds history written in after the system was added (user, 2026-12-10).
+  const rt = ((d.records || {})[id] || {}).real_time;
+  const liveTxt = (rt && (rt.n + rt.p) !== (lv.n + lv.p) && (rt.n || rt.p))
+    ? `<span style="white-space:nowrap${phone ? '' : ';margin-left:10px'}">live ${rt.w}-${rt.l}${rt.p ? '-' + rt.p : ''} `
+      + `<span class="${nbasUClass(rt.units)}">${nbasUnits(rt.units)}</span></span>` : '';
   const season = (lv.n || lv.p)
     ? `<span style="white-space:nowrap">season ${lv.w}-${lv.l}${lv.p ? '-' + lv.p : ''} `
-      + `<span class="${nbasUClass(lv.units)}">${nbasUnits(lv.units)}</span></span>` : '';
+      + `<span class="${nbasUClass(lv.units)}">${nbasUnits(lv.units)}</span></span>`
+      + liveTxt : '';
   const chip = `<span style="display:inline-block;padding:1px 6px;border-radius:3px;font-weight:600;font-size:12px;`
     + `white-space:nowrap;background:${c}22;color:${c};cursor:pointer" onclick="nbasSetSystem('${id}')">`
     + `${esc(nbasName(d, id))}</span>`;
@@ -679,11 +686,15 @@ function nbasRecordTable(d) {
     const c = NBAS_TIER_COLOR[s.tier] || NBAS_DIM;
     const liveRec = (live.n || live.p)
       ? `${live.w}-${live.l}${live.p ? '-' + live.p : ''}` : '—';
+    // second column: plays logged on the day only (no history written in later)
+    const rt = rec.real_time || live;
+    const rtRec = (rt.n || rt.p) ? `${rt.w}-${rt.l}${rt.p ? '-' + rt.p : ''}` : '—';
+    const rtUnits = (rt.n || rt.p) ? ` <span class="${nbasUClass(rt.units)}">${nbasUnits(rt.units)}</span>` : '';
     const bUnits = Number.isFinite(b.units) ? nbasUnits(b.units) : '—';
     const conv = b.priced === 'converted'
       ? `<span style="color:${NBAS_AMBER}" title="units from the frozen conversion, not observed prices">*</span>` : '';
     const mech = nbasShowMechanism === s.id
-      ? `<tr><td colspan="9" style="padding:6px 10px 10px;font-size:11px;color:${NBAS_DIM};`
+      ? `<tr><td colspan="11" style="padding:6px 10px 10px;font-size:11px;color:${NBAS_DIM};`
         + `line-height:1.5;background:#0d1117">${esc(s.mechanism)}</td></tr>` : '';
     const stat = s.status === 'card'
       ? `<span style="color:${NBAS_GREEN};font-weight:600;font-size:11px">CARD</span>`
@@ -698,8 +709,9 @@ function nbasRecordTable(d) {
               <span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:${c};margin-right:6px"></span>${esc(s.name || s.id)}</span>
             ${stat}</div>
           <div style="display:flex;flex-wrap:wrap;gap:1px 12px;margin-top:3px;font-size:12px">
-            <span style="white-space:nowrap">Live ${liveRec}
+            <span style="white-space:nowrap">Season ${liveRec}
               <span class="${nbasUClass(live.units)}">${live.n || live.p ? nbasUnits(live.units) : ''}</span></span>
+            <span style="white-space:nowrap">Live ${rtRec}${rtUnits}</span>
             ${live.pending ? `<span style="color:${NBAS_DIM};white-space:nowrap">${live.pending} pending</span>` : ''}
             <span style="color:${NBAS_DIM};white-space:nowrap">2025-26 ${b.w}-${b.l} · ${bUnits}${conv} · ${nbasPct(b.roi)}</span>
             <span onclick="nbasToggleMech('${s.id}')" style="cursor:pointer;color:${NBAS_DIM};white-space:nowrap">
@@ -715,6 +727,7 @@ function nbasRecordTable(d) {
         <td style="color:${NBAS_DIM};font-size:11px">${esc(s.market)}</td>
         <td class="center">${liveRec}</td>
         <td class="center"><span class="${nbasUClass(live.units)}">${live.n || live.p ? nbasUnits(live.units) : '—'}</span></td>
+        <td class="center" style="white-space:nowrap">${rtRec}${rtUnits}</td>
         <td class="center">${live.pending ? `<span style="color:${NBAS_DIM}">${live.pending} pend</span>` : '—'}</td>
         <td class="center" style="color:${NBAS_DIM}">${b.w}-${b.l} · ${bUnits}${conv}</td>
         <td class="center" style="color:${NBAS_DIM}">${nbasPct(b.roi)}</td>
@@ -735,7 +748,7 @@ function nbasRecordTable(d) {
     const tot = (w + l)
       ? `<span style="font-weight:400;font-size:11px;color:${NBAS_DIM}"> · carded live ${w}-${l} `
         + `<span class="${nbasUClass(u)}">${nbasUnits(u)}</span></span>` : '';
-    return nbasGroupRow(label, 10, tot) + list.map(rowFor).join('');
+    return nbasGroupRow(label, 11, tot) + list.map(rowFor).join('');
   }).join('');
 
   const tierSel = ['all', 'candidate', 'watch']
@@ -752,7 +765,8 @@ function nbasRecordTable(d) {
       <div style="overflow-x:auto"><table class="data" style="-webkit-text-size-adjust:100%;text-size-adjust:100%">
         <thead${nbasPhone() ? ' style="display:none"' : ''}><tr>
           <th>System</th><th>Status</th><th>Tier</th><th>Market</th>
-          <th class="center">Live W-L</th><th class="center">Live units</th>
+          <th class="center">Season W-L</th><th class="center">Season units</th>
+          <th class="center">Live</th>
           <th class="center">Pending</th>
           <th class="center">2025-26 (in-sample)</th><th class="center">ROI</th>
           <th class="center"></th>
@@ -760,9 +774,9 @@ function nbasRecordTable(d) {
         <tbody>${rows}</tbody>
       </table></div>
       <div class="card-subtitle">
-        Live and 2025-26 are kept in separate columns and never summed — the
-        backtest is the claim being tested, not evidence for it. Click a system
-        to filter the whole tab.
+        Season is every game this season the rule fires on; Live is only the
+        plays logged on the day. 2025-26 is kept separate and never summed.
+        Click a system to filter the whole tab.
         <span style="color:${NBAS_AMBER}">*</span> units from the frozen
         spread-to-moneyline conversion rather than observed prices.
       </div>
