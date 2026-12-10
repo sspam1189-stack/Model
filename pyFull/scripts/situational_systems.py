@@ -198,14 +198,15 @@ SYSTEMS = [
             "15 or more AND its moneyline is +250 or shorter -> back it on the "
             "moneyline."),
         "why": (
-            "Dog off a 15+ point win -> its ML. 80-100 +21.1% (n=180) at the "
-            "CONVERTED price; price-free 80 wins against 63.6 expected "
-            "(z=+2.63). Gradient by the size of the prior win rather than a "
+            "Dog off a 15+ point win -> its ML. 72-71 +28.8% in 2025-26 at the "
+            "CONVERTED price with the +250 cap (80-100 +21.1% without it; "
+            "price-free 80 wins against 63.6 expected, z=+2.63). Gradient by the size of the prior win rather than a "
             "threshold: after 20+ largest, 10-14 smaller, 1-9 inverts, after a "
             "loss firmly negative. Carded 2026-09-02. From 2026-12-10 it is "
             "not played longer than +250: those went 8-29 in 2025-26 and 1-6 "
             "in 2026-27."),
-        "backtest": {"w": 80, "l": 100, "units": 38.0, "roi": 0.211, "z": 2.63,
+        # with the +250 cap applied to 2025-26 (80-100 +38.0u before it)
+        "backtest": {"w": 72, "l": 71, "units": 41.2, "roi": 0.288,
                      "priced": "converted"},
         "mechanism": (
             "A gradient by size of the previous win rather than a threshold: "
@@ -716,8 +717,9 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-10 (user): Lost last meeting ATS CARD -> SHADOW (an early-season effect
 #: last year: 40-25 in November, 362-369 after). Blowout revenge ATS stays CARD, 1u.
 #: 2026-12-10 (user): Blowout dog ATS CARD -> SHADOW (18-15 this season). Blowout dog ML stays CARD.
-#: 2026-12-10 (user): Blowout dog ML capped at +250. Longer-priced plays already in
-#: the ledger stay there.
+#: 2026-12-10 (user): Blowout dog ML capped at +250. The 44 longer-priced plays (7 this
+#: season, 37 in the 2025-26 seed) were moved out of the ledger to
+#: data/archive/blowout_dog_ml_over_250.json.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
