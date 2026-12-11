@@ -29467,7 +29467,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.022609324381309897
+        "edgeShrink": 0.020870310620220763
       },
       "weightsNext": {
         "wOFF": 1,
@@ -29489,7 +29489,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.022609324381309897
+        "edgeShrink": 0.020870310620220763
       },
       "games": [
         {
@@ -29572,85 +29572,6 @@
           }
         },
         {
-          "away": "Indiana Pacers",
-          "home": "Washington Wizards",
-          "line": 5.5,
-          "total": 232.5,
-          "startTimeUTC": "2026-12-11T00:10:00.000+00:00",
-          "_book": "FanDuel",
-          "away_ml": -215,
-          "home_ml": 180,
-          "over_ml": -114,
-          "under_ml": -106,
-          "spread_price_away": -112,
-          "spread_price_home": -108,
-          "aS": 117.9,
-          "hS": 109.9,
-          "pT": 227.8,
-          "margin": -2.5,
-          "sDiff": 2.5,
-          "tDiff": -5.7,
-          "sPick": "PASS",
-          "sConf": "low",
-          "oPick": "PASS",
-          "oConf": "low",
-          "injuryNote": "Away: Quenton Jackson (out/bench)",
-          "pHomeCover": 0.4378,
-          "pAwayCover": 0.5621,
-          "pOver": 0.3668,
-          "pUnder": 0.6331,
-          "pCover": null,
-          "pOU": null,
-          "minGP": 23.0,
-          "pCal": 0.501,
-          "marginVar": 255.1,
-          "marginStd": 16.0,
-          "_features": {
-            "dTS": -0.013637499999999969,
-            "dTO": 0.040325,
-            "dORR": 0.01916249999999997,
-            "dDEF": -3.4412499999999966,
-            "avgPace": 99.89331250000001
-          },
-          "_marginFeatures": {
-            "dTS": -0.0136,
-            "dTO": -0.0403,
-            "dORR": 0.0191,
-            "dDEF": -3.4375,
-            "hca": 1.0,
-            "_baseline": -3.8782,
-            "_pace": 0.9989
-          },
-          "kalmanAdj": {
-            "home": -2.746,
-            "away": 1.544,
-            "scale": 1.0
-          },
-          "h2hAdj": 0,
-          "h2hGames": 0,
-          "h2hRecord": null,
-          "h2hNote": null,
-          "lineupAdj": {
-            "homeMargin": -1.17,
-            "strength": 0.5,
-            "home": "lineup -0.4 pts (out: Justin Champagnie, Tristan Vukcevic, Jamir Watkins)",
-            "away": "lineup +2.0 pts (out: Quenton Jackson, Ben Sheppard, Johnny Furphy)"
-          },
-          "_adjDeltas": {
-            "away": {
-              "OFF": 0.01,
-              "DEF": 0.3,
-              "TS": -0.0015,
-              "TO": -0.0508,
-              "ORR": 0.001
-            }
-          },
-          "trends": {
-            "away": "ATS +/- 1.5 \u00b7 Over 43.5% \u00b7 Under 56.5% \u00b7 O/U +/- -2.2",
-            "home": "ATS +/- -0.6 \u00b7 Over 43.5% \u00b7 Under 56.5% \u00b7 O/U +/- -0.5"
-          }
-        },
-        {
           "away": "Chicago Bulls",
           "home": "Orlando Magic",
           "line": -8.5,
@@ -29728,6 +29649,87 @@
             "away": "ATS +/- 0.8 \u00b7 Over 36.4% \u00b7 Under 63.6% \u00b7 O/U +/- -0.3",
             "home": "ATS +/- -1.5 \u00b7 Over 47.6% \u00b7 Under 52.4% \u00b7 O/U +/- -3.2"
           }
+        },
+        {
+          "away": "Indiana Pacers",
+          "home": "Washington Wizards",
+          "line": 5.5,
+          "total": 232.5,
+          "startTimeUTC": "2026-12-11T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -215,
+          "home_ml": 180,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -112,
+          "spread_price_home": -108,
+          "aS": 117.9,
+          "hS": 109.9,
+          "pT": 227.8,
+          "margin": -2.5,
+          "sDiff": 2.5,
+          "tDiff": -5.7,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Quenton Jackson (out/bench)",
+          "pHomeCover": 0.4378,
+          "pAwayCover": 0.5621,
+          "pOver": 0.3668,
+          "pUnder": 0.6331,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 23.0,
+          "pCal": 0.501,
+          "marginVar": 255.1,
+          "marginStd": 16.0,
+          "_features": {
+            "dTS": -0.013637499999999969,
+            "dTO": 0.040325,
+            "dORR": 0.01916249999999997,
+            "dDEF": -3.4412499999999966,
+            "avgPace": 99.89331250000001
+          },
+          "_marginFeatures": {
+            "dTS": -0.0136,
+            "dTO": -0.0403,
+            "dORR": 0.0191,
+            "dDEF": -3.4375,
+            "hca": 1.0,
+            "_baseline": -3.8782,
+            "_pace": 0.9989
+          },
+          "kalmanAdj": {
+            "home": -2.746,
+            "away": 1.544,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": -1.17,
+            "strength": 0.5,
+            "home": "lineup -0.4 pts (out: Justin Champagnie, Tristan Vukcevic, Jamir Watkins)",
+            "away": "lineup +2.0 pts (out: Quenton Jackson, Ben Sheppard, Johnny Furphy)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": 0.01,
+              "DEF": 0.3,
+              "TS": -0.0015,
+              "TO": -0.0508,
+              "ORR": 0.001
+            }
+          },
+          "trends": {
+            "away": "ATS +/- 1.5 \u00b7 Over 43.5% \u00b7 Under 56.5% \u00b7 O/U +/- -2.2",
+            "home": "ATS +/- -0.6 \u00b7 Over 43.5% \u00b7 Under 56.5% \u00b7 O/U +/- -0.5"
+          },
+          "awayScore": 105.0,
+          "homeScore": 106.0
         },
         {
           "away": "Detroit Pistons",
@@ -29813,7 +29815,9 @@
           "trends": {
             "away": "ATS +/- 1.9 \u00b7 Over 45.5% \u00b7 Under 54.6% \u00b7 O/U +/- -1.8",
             "home": "ATS +/- -0.4 \u00b7 Over 45.8% \u00b7 Under 54.2% \u00b7 O/U +/- -4.1"
-          }
+          },
+          "awayScore": 110.0,
+          "homeScore": 93.0
         },
         {
           "away": "New Orleans Pelicans",
@@ -30229,8 +30233,8 @@
           "total": 233.5,
           "startTimeUTC": "2026-12-11T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -130,
-          "home_ml": 110,
+          "away_ml": -126,
+          "home_ml": 108,
           "over_ml": -112,
           "under_ml": -108,
           "spread_price_away": -112,
@@ -30246,15 +30250,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.5819,
-          "pAwayCover": 0.418,
-          "pOver": 0.2275,
-          "pUnder": 0.7724,
-          "pCover": 0.5819,
+          "pHomeCover": 0.5818,
+          "pAwayCover": 0.4181,
+          "pOver": 0.2277,
+          "pUnder": 0.7722,
+          "pCover": 0.5818,
           "pOU": null,
           "minGP": 21.0,
           "pCal": 0.502,
-          "marginVar": 254.7,
+          "marginVar": 255.0,
           "marginStd": 16.0,
           "_features": {
             "dTS": -0.014288750000000072,
@@ -30309,12 +30313,12 @@
           "total": 216.5,
           "startTimeUTC": "2026-12-11T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -450,
-          "home_ml": 350,
+          "away_ml": -480,
+          "home_ml": 370,
           "over_ml": -114,
           "under_ml": -106,
-          "spread_price_away": -104,
-          "spread_price_home": -118,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
           "aS": 117.6,
           "hS": 104.7,
           "pT": 222.3,
@@ -30334,7 +30338,7 @@
           "pOU": null,
           "minGP": 22.0,
           "pCal": 0.501,
-          "marginVar": 257.3,
+          "marginVar": 257.6,
           "marginStd": 16.0,
           "_features": {
             "dTS": -0.0412499999999999,
@@ -30392,35 +30396,35 @@
           "away": "Utah Jazz",
           "home": "Los Angeles Lakers",
           "line": -6.5,
-          "total": 223.5,
+          "total": 224.5,
           "startTimeUTC": "2026-12-11T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 194,
-          "home_ml": -235,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -112,
-          "spread_price_home": -108,
+          "away_ml": 190,
+          "home_ml": -230,
+          "over_ml": -108,
+          "under_ml": -112,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
           "aS": 113.5,
           "hS": 116.0,
           "pT": 229.5,
           "margin": -4.0,
           "sDiff": 4.0,
-          "tDiff": -1.7,
+          "tDiff": -2.7,
           "sPick": "Utah Jazz +6.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Svi Mykhailiuk (out/bench), Josh Green (out/bench) | Home: Luka Doncic (out/star)",
-          "pHomeCover": 0.4008,
-          "pAwayCover": 0.5991,
-          "pOver": 0.4594,
-          "pUnder": 0.5405,
-          "pCover": 0.5991,
+          "pHomeCover": 0.4009,
+          "pAwayCover": 0.599,
+          "pOver": 0.4358,
+          "pUnder": 0.5641,
+          "pCover": 0.599,
           "pOU": null,
           "minGP": 23.0,
           "pCal": 0.502,
-          "marginVar": 253.8,
+          "marginVar": 254.1,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.017525000000000124,
@@ -30451,7 +30455,7 @@
             "homeMargin": -0.98,
             "strength": 0.5,
             "home": "lineup +0.8 pts",
-            "away": "lineup +2.8 pts (out: Lauri Markkanen, Jaren Jackson Jr., Svi Mykhailiuk, Josh Green)"
+            "away": "lineup +2.8 pts (out: Jaren Jackson Jr., Svi Mykhailiuk, Josh Green)"
           },
           "_adjDeltas": {
             "away": {
@@ -30475,8 +30479,8 @@
           "total": 220.5,
           "startTimeUTC": "2026-12-11T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -405,
-          "home_ml": 315,
+          "away_ml": -420,
+          "home_ml": 330,
           "over_ml": -115,
           "under_ml": -105,
           "spread_price_away": -106,
@@ -30492,15 +30496,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.3888,
-          "pAwayCover": 0.6111,
-          "pOver": 0.5712,
-          "pUnder": 0.4287,
-          "pCover": 0.6111,
+          "pHomeCover": 0.3889,
+          "pAwayCover": 0.611,
+          "pOver": 0.5711,
+          "pUnder": 0.4288,
+          "pCover": 0.611,
           "pOU": null,
           "minGP": 22.0,
-          "pCal": 0.503,
-          "marginVar": 254.1,
+          "pCal": 0.502,
+          "marginVar": 254.4,
           "marginStd": 15.9,
           "_features": {
             "dTS": -0.039449999999999985,
@@ -30535,7 +30539,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         37-54-0   (40.7%)   [graded 91]\n  Elite:       37-54-0   (40.7%)   [graded 91]\n\nFAV/DOG (Spread)\n  Favorites:   17-31-0   (35.4%)   [graded 48]\n  Underdogs:   20-23-0   (46.5%)   [graded 43]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/10/2026, 06:47:37 PM"
+      "ranAt": "12/10/2026, 08:32:37 PM"
     }
   ],
   "weights": {
@@ -30568,5 +30572,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 236.8
+  "residualVar": 237.1
 }
