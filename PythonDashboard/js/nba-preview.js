@@ -346,9 +346,17 @@ function nbapTakeLog(tr) {
   const graded = tr.rows;
   if (!graded.length) return '';
   const col = { W: '#3fb950', L: '#f85149', P: NBAP_DIM };
+  // each day's own record, units and ROI, shown on its date line
+  const days = {};
+  graded.forEach(r => {
+    const t = days[r.date] || (days[r.date] = nbapNewRec());
+    if (r.res === 'W') { t.w++; t.u += r.u || 0; } else if (r.res === 'L') { t.l++; t.u += r.u || 0; } else if (r.res === 'P') t.p++;
+  });
+  const dayTag = d => { const t = days[d];
+    return (t && (t.w + t.l + t.p)) ? ` <span style="font-weight:400;margin-left:6px">${nbapRecCell(t)} ${nbapRoi(t)}</span>` : ''; };
   let last = '';
   const body = graded.map(r => {
-    const head = r.date !== last ? `<div style="margin-top:6px;font-weight:700;color:${NBAP_DIM}">${nbapIso(r.date)}</div>` : '';
+    const head = r.date !== last ? `<div style="margin-top:6px;font-weight:700;color:${NBAP_DIM}">${nbapIso(r.date)}${dayTag(r.date)}</div>` : '';
     last = r.date;
     return head + `<div style="display:flex;gap:8px;padding:2px 0;align-items:baseline">
       <span style="flex:0 0 14px;font-weight:700;color:${col[r.res] || NBAP_DIM}">${r.res || '·'}</span>
