@@ -371,9 +371,9 @@ function nbasOpposedBadge() {
 //     - Blowout revenge is a PLAY on its own when unopposed (2026-12-07).
 //     - Juiced side only counts as a second system, next to a non-dog system
 //       on the same team; alone it is a PASS (2026-12-07).
-//     - KalmanOff-only and Fade Full Season-only are a PLAY on their own
-//       when unopposed, and Juiced side alone on the other team does not
-//       block them (2026-12-11). Against a real system the count decides.
+//     - KalmanOff-only is a PLAY on its own when unopposed (2026-12-11).
+//       Juiced side alone on the other team does not block it or a Fade
+//       Full Season-only play. Against a real system the count decides.
 //     - LEAN: one non-dog system, unopposed.  PASS: everything else.
 //   Overs / unders
 //     - PLAY when two or more systems agree (2026-11-30: one unopposed system
@@ -385,7 +385,8 @@ const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
 // neither a dog system nor itself on the same team, and is never a lean alone.
 // On the other side it still counts as opposition -- except against a
 // priority system, which it does not block (user, 2026-12-11).
-const NBAS_PRIORITY = { ko_only_ats: 1, fade_fs_only_ats: 1 };
+const NBAS_PRIORITY = { ko_only_ats: 1 };
+const NBAS_NO_JUICED_BLOCK = { ko_only_ats: 1, fade_fs_only_ats: 1 };
 const NBAS_SUPPORT = { juiced_side_ats: 1 };
 function nbasVerdicts(plays) {
   const games = {};
@@ -400,12 +401,14 @@ function nbasVerdicts(plays) {
     const sides = Object.values(g);
     sides.forEach(x => {
       const n = x.fam.size;
-      // KalmanOff-only and Fade Full Season-only take priority (user,
-      // 2026-12-11): a play on their own when nothing is against them, and
-      // Juiced side alone on the other team does not block them.
+      // KalmanOff-only takes priority (user, 2026-12-11): a play on its own
+      // when nothing is against it. Juiced side alone on the other team does
+      // not block it, nor a Fade Full Season-only play (which still needs a
+      // second system to be a play).
       const pri = x.plays.find(p => NBAS_PRIORITY[p.system]);
+      const noJuicedBlock = x.plays.some(p => NBAS_NO_JUICED_BLOCK[p.system]);
       const m = Math.max(0, ...sides.filter(y => y !== x
-        && !(pri && [...y.fam].every(f => NBAS_SUPPORT[f]))).map(y => y.fam.size));
+        && !(noJuicedBlock && [...y.fam].every(f => NBAS_SUPPORT[f]))).map(y => y.fam.size));
       const total = x.plays[0].market === 'total';
       const nonDog = [...x.fam].filter(f => !NBAS_DOG[f] && !NBAS_SUPPORT[f]).length;
       const onlySupport = [...x.fam].every(f => NBAS_SUPPORT[f]);
@@ -428,7 +431,7 @@ function nbasVerdicts(plays) {
       // it (user, 2026-12-07): 63-40 in 2025-26 and 20-5 in 2026-27. Plain
       // Lost last meeting still needs a second system.
       else if (x.plays.some(p => p.system === 'blowout_revenge_ats')) { kind = 'play'; why = 'Blowout revenge, unopposed'; }
-      else if (pri) { kind = 'play'; why = (pri.system === 'ko_only_ats' ? 'KalmanOff-only' : 'Fade Full Season-only') + ', unopposed'; }
+      else if (pri) { kind = 'play'; why = 'KalmanOff-only, unopposed'; }
       else if (nonDog === 0) { kind = 'pass'; why = onlySupport ? 'Juiced side only counts as a second system' : 'dog system needs a second system on the same team'; }
       else { kind = 'lean'; why = 'one system'; }
       const spread = x.plays.filter(p => p.market === 'spread');
