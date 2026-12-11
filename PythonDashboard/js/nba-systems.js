@@ -371,6 +371,8 @@ function nbasOpposedBadge() {
 //     - Blowout revenge is a PLAY on its own when unopposed (2026-12-07).
 //     - Juiced side only counts as a second system, next to a non-dog system
 //       on the same team; alone it is a PASS (2026-12-07).
+//     - Juiced side alone on the other team does not block a Fade Full
+//       Season-only play (2026-12-11).
 //     - LEAN: one non-dog system, unopposed.  PASS: everything else.
 //   Overs / unders
 //     - PLAY when two or more systems agree (2026-11-30: one unopposed system
@@ -380,7 +382,8 @@ const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
 // Juiced side only ever counts as a SECOND system (user, 2026-12-07): alone it
 // is 59-67, with another system on the side 69-33. It needs a system that is
 // neither a dog system nor itself on the same team, and is never a lean alone.
-// On the other side it still counts as opposition.
+// On the other side it still counts as opposition -- except against a Fade
+// Full Season-only play, which it does not block (user, 2026-12-11).
 const NBAS_SUPPORT = { juiced_side_ats: 1 };
 function nbasVerdicts(plays) {
   const games = {};
@@ -395,7 +398,11 @@ function nbasVerdicts(plays) {
     const sides = Object.values(g);
     sides.forEach(x => {
       const n = x.fam.size;
-      const m = Math.max(0, ...sides.filter(y => y !== x).map(y => y.fam.size));
+      // Juiced side alone on the other team does not block a Fade Full
+      // Season-only play (user, 2026-12-11).
+      const fadeFs = x.plays.some(p => p.system === 'fade_fs_only_ats');
+      const m = Math.max(0, ...sides.filter(y => y !== x
+        && !(fadeFs && [...y.fam].every(f => NBAS_SUPPORT[f]))).map(y => y.fam.size));
       const total = x.plays[0].market === 'total';
       const nonDog = [...x.fam].filter(f => !NBAS_DOG[f] && !NBAS_SUPPORT[f]).length;
       const onlySupport = [...x.fam].every(f => NBAS_SUPPORT[f]);
