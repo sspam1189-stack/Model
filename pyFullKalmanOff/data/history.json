@@ -31506,7 +31506,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.12301333893599568
+        "edgeShrink": 0.12237689270921862
       },
       "weightsNext": {
         "wOFF": 1,
@@ -31528,7 +31528,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.12301333893599568
+        "edgeShrink": 0.12237689270921862
       },
       "games": [
         {
@@ -31616,7 +31616,10 @@
           "trends": {
             "away": "ATS +/- 1.6 \u00b7 Over 36.0% \u00b7 Under 64.0% \u00b7 O/U +/- -5.9",
             "home": "ATS +/- 0.7 \u00b7 Over 65.2% \u00b7 Under 34.8% \u00b7 O/U +/- 3.3"
-          }
+          },
+          "awayScore": 115.0,
+          "homeScore": 105.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Toronto Raptors",
@@ -31795,13 +31798,13 @@
           "away": "Houston Rockets",
           "home": "Chicago Bulls",
           "line": 10.5,
-          "total": 226.5,
+          "total": 227.5,
           "startTimeUTC": "2026-12-13T23:10:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": -450,
           "home_ml": 350,
-          "over_ml": -115,
-          "under_ml": -105,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -110,
           "spread_price_home": -110,
           "aS": 122.2,
@@ -31809,21 +31812,21 @@
           "pT": 235.9,
           "margin": 2.0,
           "sDiff": 2.0,
-          "tDiff": 1.4,
+          "tDiff": 0.4,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Norman Powell (out/starter), Caleb Wilson (out/star)",
-          "pHomeCover": 0.5526,
-          "pAwayCover": 0.4473,
-          "pOver": 0.5352,
-          "pUnder": 0.4647,
+          "pHomeCover": 0.5527,
+          "pAwayCover": 0.4472,
+          "pOver": 0.51,
+          "pUnder": 0.4899,
           "pCover": null,
           "pOU": null,
           "minGP": 23.0,
           "pCal": 0.506,
-          "marginVar": 228.0,
+          "marginVar": 227.5,
           "marginStd": 15.1,
           "_features": {
             "dTS": -0.02394750000000001,
@@ -31873,37 +31876,37 @@
         {
           "away": "LA Clippers",
           "home": "San Antonio Spurs",
-          "line": -7.5,
+          "line": -6.5,
           "total": 220.5,
           "startTimeUTC": "2026-12-14T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 215,
-          "home_ml": -260,
+          "away_ml": 200,
+          "home_ml": -245,
           "over_ml": -110,
           "under_ml": -110,
-          "spread_price_away": -112,
-          "spread_price_home": -108,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
           "aS": 105.5,
           "hS": 118.9,
           "pT": 224.4,
-          "margin": 5.9,
-          "sDiff": 5.9,
+          "margin": 6.9,
+          "sDiff": 6.9,
           "tDiff": 0.1,
-          "sPick": "San Antonio Spurs -7.5",
+          "sPick": "San Antonio Spurs -6.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: De'Aaron Fox (out/star), Keldon Johnson (out/bench)",
-          "pHomeCover": 0.6515,
-          "pAwayCover": 0.3484,
+          "pHomeCover": 0.6757,
+          "pAwayCover": 0.3242,
           "pOver": 0.5025,
           "pUnder": 0.4974,
-          "pCover": 0.6515,
+          "pCover": 0.6757,
           "pOU": null,
           "minGP": 23.0,
-          "pCal": 0.519,
-          "marginVar": 229.5,
-          "marginStd": 15.2,
+          "pCal": 0.522,
+          "marginVar": 229.0,
+          "marginStd": 15.1,
           "_features": {
             "dTS": 0.01497499999999996,
             "dTO": -0.65555,
@@ -31970,13 +31973,13 @@
           "injuryNote": "Home: Keegan Murray (out/star)",
           "pHomeCover": 0.5289,
           "pAwayCover": 0.471,
-          "pOver": 0.3622,
-          "pUnder": 0.6377,
+          "pOver": 0.362,
+          "pUnder": 0.6379,
           "pCover": null,
           "pOU": null,
           "minGP": 23.0,
           "pCal": 0.504,
-          "marginVar": 229.4,
+          "marginVar": 228.9,
           "marginStd": 15.1,
           "_features": {
             "dTS": -0.0062750000000000306,
@@ -32031,8 +32034,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         57-42-0   (57.6%)   [graded 99]\n  Elite:       57-42-0   (57.6%)   [graded 99]\n\nFAV/DOG (Spread)\n  Favorites:   14-11-0   (56.0%)   [graded 25]\n  Underdogs:   43-31-0   (58.1%)   [graded 74]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/13/2026, 03:31:25 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         57-43-0   (57.0%)   [graded 100]\n  Elite:       57-43-0   (57.0%)   [graded 100]\n\nFAV/DOG (Spread)\n  Favorites:   14-11-0   (56.0%)   [graded 25]\n  Underdogs:   43-32-0   (57.3%)   [graded 75]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/13/2026, 04:46:39 PM"
     }
   ],
   "weights": {
@@ -32065,5 +32068,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 227.4
+  "residualVar": 226.9
 }
