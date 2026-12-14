@@ -31438,7 +31438,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.041380990181483175
+        "edgeShrink": 0.04366702504484958
       },
       "weightsNext": {
         "wOFF": 1,
@@ -31460,7 +31460,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.041380990181483175
+        "edgeShrink": 0.04366702504484958
       },
       "games": [
         {
@@ -31545,8 +31545,8 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 1.6 \u00b7 Over 36.0% \u00b7 Under 64.0% \u00b7 O/U +/- -5.9",
-            "home": "ATS +/- 0.7 \u00b7 Over 65.2% \u00b7 Under 34.8% \u00b7 O/U +/- 3.3"
+            "away": "ATS +/- 1.6 \u00b7 Over 38.5% \u00b7 Under 61.5% \u00b7 O/U +/- -5.5",
+            "home": "ATS +/- 0.6 \u00b7 Over 66.7% \u00b7 Under 33.3% \u00b7 O/U +/- 3.4"
           },
           "awayScore": 115.0,
           "homeScore": 105.0
@@ -31633,9 +31633,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 0.9 \u00b7 Over 56.5% \u00b7 Under 43.5% \u00b7 O/U +/- 2.3",
-            "home": "ATS +/- -3.1 \u00b7 Over 58.3% \u00b7 Under 41.7% \u00b7 O/U +/- -1.6"
-          }
+            "away": "ATS +/- 0.8 \u00b7 Over 58.3% \u00b7 Under 41.7% \u00b7 O/U +/- 2.4",
+            "home": "ATS +/- -2.9 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- -1.4"
+          },
+          "awayScore": 110.0,
+          "homeScore": 116.0
         },
         {
           "away": "Detroit Pistons",
@@ -31721,7 +31723,9 @@
           "trends": {
             "away": "ATS +/- 2.8 \u00b7 Over 43.5% \u00b7 Under 56.5% \u00b7 O/U +/- -2.2",
             "home": "ATS +/- 1.1 \u00b7 Over 41.7% \u00b7 Under 58.3% \u00b7 O/U +/- -3.0"
-          }
+          },
+          "awayScore": 108.0,
+          "homeScore": 122.0
         },
         {
           "away": "Houston Rockets",
@@ -31881,13 +31885,13 @@
           "away": "New Orleans Pelicans",
           "home": "Sacramento Kings",
           "line": 4.5,
-          "total": 229.5,
+          "total": 230.5,
           "startTimeUTC": "2026-12-14T02:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -188,
+          "away_ml": -190,
           "home_ml": 158,
-          "over_ml": -114,
-          "under_ml": -106,
+          "over_ml": -110,
+          "under_ml": -110,
           "spread_price_away": -115,
           "spread_price_home": -105,
           "aS": 110.2,
@@ -31895,21 +31899,21 @@
           "pT": 219.7,
           "margin": 3.8,
           "sDiff": 3.8,
-          "tDiff": -5.6,
+          "tDiff": -6.6,
           "sPick": "Sacramento Kings +4.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Keegan Murray (out/star)",
-          "pHomeCover": 0.5932,
-          "pAwayCover": 0.4067,
-          "pOver": 0.3701,
-          "pUnder": 0.6298,
-          "pCover": 0.5932,
+          "pHomeCover": 0.5933,
+          "pAwayCover": 0.4066,
+          "pOver": 0.3478,
+          "pUnder": 0.6521,
+          "pCover": 0.5933,
           "pOU": null,
           "minGP": 23.0,
           "pCal": 0.504,
-          "marginVar": 259.7,
+          "marginVar": 258.8,
           "marginStd": 16.1,
           "_features": {
             "dTS": -0.0062750000000000306,
@@ -31966,7 +31970,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         37-62-0   (37.4%)   [graded 99]\n  Elite:       37-62-0   (37.4%)   [graded 99]\n\nFAV/DOG (Spread)\n  Favorites:   12-30-0   (28.6%)   [graded 42]\n  Underdogs:   25-32-0   (43.9%)   [graded 57]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/13/2026, 04:46:11 PM"
+      "ranAt": "12/13/2026, 06:46:15 PM"
     }
   ],
   "weights": {
@@ -31999,5 +32003,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 240.0
+  "residualVar": 239.1
 }

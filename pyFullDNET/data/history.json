@@ -29797,8 +29797,8 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 1.6 \u00b7 Over 36.0% \u00b7 Under 64.0% \u00b7 O/U +/- -5.9",
-            "home": "ATS +/- 0.7 \u00b7 Over 65.2% \u00b7 Under 34.8% \u00b7 O/U +/- 3.3"
+            "away": "ATS +/- 1.6 \u00b7 Over 38.5% \u00b7 Under 61.5% \u00b7 O/U +/- -5.5",
+            "home": "ATS +/- 0.6 \u00b7 Over 66.7% \u00b7 Under 33.3% \u00b7 O/U +/- 3.4"
           },
           "awayScore": 115.0,
           "homeScore": 105.0
@@ -29879,9 +29879,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 0.9 \u00b7 Over 56.5% \u00b7 Under 43.5% \u00b7 O/U +/- 2.3",
-            "home": "ATS +/- -3.1 \u00b7 Over 58.3% \u00b7 Under 41.7% \u00b7 O/U +/- -1.6"
-          }
+            "away": "ATS +/- 0.8 \u00b7 Over 58.3% \u00b7 Under 41.7% \u00b7 O/U +/- 2.4",
+            "home": "ATS +/- -2.9 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- -1.4"
+          },
+          "awayScore": 110.0,
+          "homeScore": 116.0
         },
         {
           "away": "Detroit Pistons",
@@ -29961,7 +29963,9 @@
           "trends": {
             "away": "ATS +/- 2.8 \u00b7 Over 43.5% \u00b7 Under 56.5% \u00b7 O/U +/- -2.2",
             "home": "ATS +/- 1.1 \u00b7 Over 41.7% \u00b7 Under 58.3% \u00b7 O/U +/- -3.0"
-          }
+          },
+          "awayScore": 108.0,
+          "homeScore": 122.0
         },
         {
           "away": "Houston Rockets",
@@ -30115,35 +30119,35 @@
           "away": "New Orleans Pelicans",
           "home": "Sacramento Kings",
           "line": 4.5,
-          "total": 229.5,
+          "total": 230.5,
           "startTimeUTC": "2026-12-14T02:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -188,
+          "away_ml": -190,
           "home_ml": 158,
-          "over_ml": -114,
-          "under_ml": -106,
+          "over_ml": -110,
+          "under_ml": -110,
           "spread_price_away": -115,
           "spread_price_home": -105,
           "aS": 115.1,
-          "hS": 115.2,
-          "pT": 230.3,
-          "margin": 4.6,
-          "sDiff": 4.6,
-          "tDiff": -5.6,
+          "hS": 115.1,
+          "pT": 230.2,
+          "margin": 4.5,
+          "sDiff": 4.5,
+          "tDiff": -6.6,
           "sPick": "Sacramento Kings +4.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Keegan Murray (out/star)",
-          "pHomeCover": 0.6043,
-          "pAwayCover": 0.3956,
-          "pOver": 0.3794,
-          "pUnder": 0.6205,
-          "pCover": 0.6043,
+          "pHomeCover": 0.6022,
+          "pAwayCover": 0.3977,
+          "pOver": 0.3585,
+          "pUnder": 0.6414,
+          "pCover": 0.6022,
           "pOU": null,
           "minGP": 23.0,
           "pCal": 0.5,
-          "marginVar": 302.4,
+          "marginVar": 301.5,
           "marginStd": 17.4,
           "_features": {
             "dTS": -0.0062750000000000306,
@@ -30194,7 +30198,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         50-68-0   (42.4%)   [graded 118]\n  Elite:       50-68-0   (42.4%)   [graded 118]\n\nFAV/DOG (Spread)\n  Favorites:   23-36-0   (39.0%)   [graded 59]\n  Underdogs:   27-32-0   (45.8%)   [graded 59]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/13/2026, 04:47:01 PM"
+      "ranAt": "12/13/2026, 06:47:08 PM"
     }
   ],
   "weights": {
@@ -30227,5 +30231,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 283.9
+  "residualVar": 283.0
 }
