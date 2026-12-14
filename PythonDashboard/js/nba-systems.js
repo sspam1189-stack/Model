@@ -377,8 +377,8 @@ function nbasOpposedBadge() {
 //     - LEAN: one non-dog system, unopposed.  PASS: everything else.
 //   Overs / unders
 //     - PLAY when two or more systems agree (2026-11-30: one unopposed system
-//       is a LEAN, as on sides -- except Pick'em under, a PLAY on its own); when opposed, only the side that clearly
-//       outnumbers the other is a play.
+//       is a LEAN, as on sides; Pick'em under too, from 2026-12-14); when
+//       opposed, only the side that clearly outnumbers the other is a play.
 const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
 // Juiced side only ever counts as a SECOND system (user, 2026-12-07): alone it
 // is 59-67, with another system on the side 69-33. It needs a system that is
@@ -423,7 +423,8 @@ function nbasVerdicts(plays) {
         // The one exception is Pick'em under, a play on its own when
         // nothing is against it (user, 2026-12-05).
         if (n >= 2) { kind = 'play'; why = `${n} systems agree`; }
-        else if (x.fam.has('pickem_under')) { kind = 'play'; why = "Pick'em under, unopposed"; }
+        // Pick'em under was a play on its own from 2026-12-05 to 2026-12-13;
+        // it needs a second system again (user, 2026-12-14).
         else { kind = 'lean'; why = 'one system'; }
       }
       else if (n >= 2 && nonDog >= 1) { kind = 'play'; why = `${n} systems agree`; }
