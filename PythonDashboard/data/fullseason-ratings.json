@@ -31282,7 +31282,7 @@
         "wDEF": 1.0,
         "constant": 0,
         "paceAdj": 1,
-        "hca": 1.45,
+        "hca": 1.46,
         "sprHigh": 4,
         "ouHigh": 5,
         "sprEliteBump": 3,
@@ -31304,7 +31304,7 @@
         "wDEF": 1.0,
         "constant": 0,
         "paceAdj": 1,
-        "hca": 1.45,
+        "hca": 1.46,
         "sprHigh": 4,
         "ouHigh": 5,
         "sprEliteBump": 3,
@@ -31403,79 +31403,7 @@
             "flagSide": "away",
             "flagAt": "2026-12-14T08:48:00-06:00",
             "lineLast": -8.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
-          }
-        },
-        {
-          "away": "Philadelphia 76ers",
-          "home": "Orlando Magic",
-          "line": 2.5,
-          "total": 211.5,
-          "startTimeUTC": "2026-12-15T00:10:00.000+00:00",
-          "_book": "FanDuel",
-          "away_ml": -126,
-          "home_ml": 108,
-          "over_ml": -108,
-          "under_ml": -112,
-          "spread_price_away": -102,
-          "spread_price_home": -120,
-          "aS": 109.7,
-          "hS": 108.4,
-          "pT": 218.1,
-          "margin": 1.2,
-          "sDiff": 1.2,
-          "tDiff": 5.5,
-          "sPick": "PASS",
-          "sConf": "low",
-          "oPick": "PASS",
-          "oConf": "low",
-          "injuryNote": "Away: Jaylen Brown (out/star), Dean Wade (out/bench) | Home: Franz Wagner (out/star)",
-          "pHomeCover": 0.5335,
-          "pAwayCover": 0.4664,
-          "pOver": 0.6437,
-          "pUnder": 0.3562,
-          "pCover": null,
-          "pOU": null,
-          "minGP": 23,
-          "pCal": 0.5,
-          "marginVar": 202.6,
-          "marginStd": 14.2,
-          "_features": {
-            "dTS": 0.012565000000000048,
-            "dTO": 0.04469500000000001,
-            "dORR": 0.04916999999999999,
-            "dDEF": 0.5300000000000011,
-            "avgPace": 98.66
-          },
-          "_marginFeatures": {
-            "dTS": 0.0124,
-            "dTO": -0.0441,
-            "dORR": 0.0485,
-            "dDEF": 0.5229,
-            "hca": 1.0,
-            "_baseline": -3.3248,
-            "_pace": 0.9866
-          },
-          "kalmanAdj": {
-            "home": 2.16,
-            "away": -2.032,
-            "scale": 0.0
-          },
-          "h2hAdj": 0,
-          "h2hGames": 0,
-          "h2hRecord": null,
-          "h2hNote": null,
-          "trends": {
-            "away": "ATS +/- -1.9 \u00b7 Over 46.2% \u00b7 Under 53.8% \u00b7 O/U +/- -4.0",
-            "home": "ATS +/- -1.2 \u00b7 Over 47.8% \u00b7 Under 52.2% \u00b7 O/U +/- -3.3"
-          },
-          "lv": {
-            "line0": 1.5,
-            "edge0": 0.2,
-            "side0": "home",
-            "at0": "2026-12-14T08:48:00-06:00",
-            "lineLast": 2.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -31554,8 +31482,84 @@
             "side0": "away",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": 1.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
-          }
+            "atLast": "2026-12-14T20:33:02-06:00"
+          },
+          "awayScore": 99.0,
+          "homeScore": 110.0
+        },
+        {
+          "away": "Philadelphia 76ers",
+          "home": "Orlando Magic",
+          "line": 2.5,
+          "total": 211.5,
+          "startTimeUTC": "2026-12-15T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -126,
+          "home_ml": 108,
+          "over_ml": -108,
+          "under_ml": -112,
+          "spread_price_away": -102,
+          "spread_price_home": -120,
+          "aS": 109.7,
+          "hS": 108.4,
+          "pT": 218.1,
+          "margin": 1.2,
+          "sDiff": 1.2,
+          "tDiff": 5.5,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Jaylen Brown (out/star), Dean Wade (out/bench) | Home: Franz Wagner (out/star)",
+          "pHomeCover": 0.5335,
+          "pAwayCover": 0.4664,
+          "pOver": 0.6437,
+          "pUnder": 0.3562,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 23,
+          "pCal": 0.5,
+          "marginVar": 202.6,
+          "marginStd": 14.2,
+          "_features": {
+            "dTS": 0.012565000000000048,
+            "dTO": 0.04469500000000001,
+            "dORR": 0.04916999999999999,
+            "dDEF": 0.5300000000000011,
+            "avgPace": 98.66
+          },
+          "_marginFeatures": {
+            "dTS": 0.0124,
+            "dTO": -0.0441,
+            "dORR": 0.0485,
+            "dDEF": 0.5229,
+            "hca": 1.0,
+            "_baseline": -3.3248,
+            "_pace": 0.9866
+          },
+          "kalmanAdj": {
+            "home": 2.16,
+            "away": -2.032,
+            "scale": 0.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "trends": {
+            "away": "ATS +/- -1.9 \u00b7 Over 46.2% \u00b7 Under 53.8% \u00b7 O/U +/- -4.0",
+            "home": "ATS +/- -1.2 \u00b7 Over 47.8% \u00b7 Under 52.2% \u00b7 O/U +/- -3.3"
+          },
+          "lv": {
+            "line0": 1.5,
+            "edge0": 0.2,
+            "side0": "home",
+            "at0": "2026-12-14T08:48:00-06:00",
+            "lineLast": 2.5,
+            "atLast": "2026-12-14T20:33:02-06:00"
+          },
+          "awayScore": 101.0,
+          "homeScore": 133.0
         },
         {
           "away": "Washington Wizards",
@@ -31633,7 +31637,7 @@
             "side0": "away",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": -8.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -31712,7 +31716,7 @@
             "side0": "away",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": 8.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -31784,7 +31788,7 @@
             "side0": "home",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": 1.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -31856,7 +31860,7 @@
             "side0": "home",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": -7.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -31935,7 +31939,7 @@
             "side0": "away",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": -1.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -32007,7 +32011,7 @@
             "side0": "away",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": 5.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -32079,7 +32083,7 @@
             "side0": "away",
             "at0": "2026-12-14T08:48:00-06:00",
             "lineLast": -1.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         },
         {
@@ -32106,16 +32110,16 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Luka Doncic (out/star)",
-          "pHomeCover": 0.6604,
-          "pAwayCover": 0.3395,
-          "pOver": 0.6484,
-          "pUnder": 0.3515,
-          "pCover": 0.6604,
+          "pHomeCover": 0.6595,
+          "pAwayCover": 0.3404,
+          "pOver": 0.6475,
+          "pUnder": 0.3524,
+          "pCover": 0.6595,
           "pOU": null,
           "minGP": 24,
           "pCal": 0.5,
-          "marginVar": 203.4,
-          "marginStd": 14.3,
+          "marginVar": 205.9,
+          "marginStd": 14.4,
           "_features": {
             "dTS": 0.035760000000000014,
             "dTO": 0.014350000000000002,
@@ -32163,12 +32167,12 @@
             "flagSide": "home",
             "flagAt": "2026-12-14T08:48:00-06:00",
             "lineLast": -7.5,
-            "atLast": "2026-12-14T18:48:25-06:00"
+            "atLast": "2026-12-14T20:33:02-06:00"
           }
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         28-28-0   (50.0%)   [graded 56]\n  Elite:       28-28-0   (50.0%)   [graded 56]\n\nFAV/DOG (Spread)\n  Favorites:   10-12-0   (45.5%)   [graded 22]\n  Underdogs:   18-16-0   (52.9%)   [graded 34]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/14/2026, 06:48:25 PM"
+      "ranAt": "12/14/2026, 08:33:02 PM"
     }
   ],
   "weights": {
@@ -32200,5 +32204,5 @@
     "hca": 0.2,
     "constant": 4.0
   },
-  "residualVar": 202.4
+  "residualVar": 204.9
 }

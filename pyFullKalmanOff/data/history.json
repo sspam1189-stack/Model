@@ -32085,7 +32085,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.12538652509248985
+        "edgeShrink": 0.1341104485315431
       },
       "weightsNext": {
         "wOFF": 1,
@@ -32107,7 +32107,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.12538652509248985
+        "edgeShrink": 0.1341104485315431
       },
       "games": [
         {
@@ -32199,6 +32199,86 @@
           "b2bNote": "Brooklyn Nets: B2B: OFF -1.5, DEF +0.8 | Detroit Pistons: B2B: OFF -1.5, DEF +0.8"
         },
         {
+          "away": "Toronto Raptors",
+          "home": "Charlotte Hornets",
+          "line": 1.5,
+          "total": 210.5,
+          "startTimeUTC": "2026-12-15T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -116,
+          "home_ml": -102,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
+          "aS": 112.0,
+          "hS": 108.4,
+          "pT": 220.4,
+          "margin": -2.1,
+          "sDiff": 2.1,
+          "tDiff": 7.7,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Collin Murray-Boyles (out/bench), RJ Barrett (out/star)",
+          "pHomeCover": 0.4445,
+          "pAwayCover": 0.5554,
+          "pOver": 0.6871,
+          "pUnder": 0.3128,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 23.0,
+          "pCal": 0.507,
+          "marginVar": 226.6,
+          "marginStd": 15.1,
+          "_features": {
+            "dTS": -0.027651249999999905,
+            "dTO": 0.2343825,
+            "dORR": 0.028826249999999942,
+            "dDEF": -0.5820000000000078,
+            "avgPace": 95.95551875000001
+          },
+          "_marginFeatures": {
+            "dTS": -0.0265,
+            "dTO": -0.2249,
+            "dORR": 0.0277,
+            "dDEF": -0.5585,
+            "hca": 1.0,
+            "_baseline": -4.9123,
+            "_pace": 0.9596
+          },
+          "kalmanAdj": {
+            "home": 0.545,
+            "away": -2.138,
+            "scale": 0.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": 1.06,
+            "strength": 0.5,
+            "home": "lineup +1.5 pts (out: Kon Knueppel)",
+            "away": "lineup -0.6 pts (out: RJ Barrett, Collin Murray-Boyles, Trayce Jackson-Davis)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -1.09,
+              "DEF": 0.8185,
+              "TS": 0.0017,
+              "TO": -0.2663,
+              "ORR": -0.002
+            }
+          },
+          "trends": {
+            "away": "ATS +/- 0.8 \u00b7 Over 58.3% \u00b7 Under 41.7% \u00b7 O/U +/- 2.4",
+            "home": "ATS +/- -4.9 \u00b7 Over 47.8% \u00b7 Under 52.2% \u00b7 O/U +/- -3.0"
+          },
+          "b2bNote": "Toronto Raptors: B2B: OFF -1.5, DEF +0.8"
+        },
+        {
           "away": "Philadelphia 76ers",
           "home": "Orlando Magic",
           "line": 2.5,
@@ -32283,87 +32363,10 @@
           "trends": {
             "away": "ATS +/- -1.9 \u00b7 Over 46.2% \u00b7 Under 53.8% \u00b7 O/U +/- -4.0",
             "home": "ATS +/- -1.2 \u00b7 Over 47.8% \u00b7 Under 52.2% \u00b7 O/U +/- -3.3"
-          }
-        },
-        {
-          "away": "Toronto Raptors",
-          "home": "Charlotte Hornets",
-          "line": 1.5,
-          "total": 210.5,
-          "startTimeUTC": "2026-12-15T00:10:00.000+00:00",
-          "_book": "FanDuel",
-          "away_ml": -116,
-          "home_ml": -102,
-          "over_ml": -114,
-          "under_ml": -106,
-          "spread_price_away": -105,
-          "spread_price_home": -115,
-          "aS": 112.0,
-          "hS": 108.4,
-          "pT": 220.4,
-          "margin": -2.1,
-          "sDiff": 2.1,
-          "tDiff": 7.7,
-          "sPick": "PASS",
-          "sConf": "low",
-          "oPick": "PASS",
-          "oConf": "low",
-          "injuryNote": "Away: Collin Murray-Boyles (out/bench), RJ Barrett (out/star)",
-          "pHomeCover": 0.4445,
-          "pAwayCover": 0.5554,
-          "pOver": 0.6871,
-          "pUnder": 0.3128,
-          "pCover": null,
-          "pOU": null,
-          "minGP": 23.0,
-          "pCal": 0.507,
-          "marginVar": 226.6,
-          "marginStd": 15.1,
-          "_features": {
-            "dTS": -0.027651249999999905,
-            "dTO": 0.2343825,
-            "dORR": 0.028826249999999942,
-            "dDEF": -0.5820000000000078,
-            "avgPace": 95.95551875000001
           },
-          "_marginFeatures": {
-            "dTS": -0.0265,
-            "dTO": -0.2249,
-            "dORR": 0.0277,
-            "dDEF": -0.5585,
-            "hca": 1.0,
-            "_baseline": -4.9123,
-            "_pace": 0.9596
-          },
-          "kalmanAdj": {
-            "home": 0.545,
-            "away": -2.138,
-            "scale": 0.0
-          },
-          "h2hAdj": 0,
-          "h2hGames": 0,
-          "h2hRecord": null,
-          "h2hNote": null,
-          "lineupAdj": {
-            "homeMargin": 1.06,
-            "strength": 0.5,
-            "home": "lineup +1.5 pts (out: Kon Knueppel)",
-            "away": "lineup -0.6 pts (out: RJ Barrett, Collin Murray-Boyles, Trayce Jackson-Davis)"
-          },
-          "_adjDeltas": {
-            "away": {
-              "OFF": -1.09,
-              "DEF": 0.8185,
-              "TS": 0.0017,
-              "TO": -0.2663,
-              "ORR": -0.002
-            }
-          },
-          "trends": {
-            "away": "ATS +/- 0.8 \u00b7 Over 58.3% \u00b7 Under 41.7% \u00b7 O/U +/- 2.4",
-            "home": "ATS +/- -4.9 \u00b7 Over 47.8% \u00b7 Under 52.2% \u00b7 O/U +/- -3.0"
-          },
-          "b2bNote": "Toronto Raptors: B2B: OFF -1.5, DEF +0.8"
+          "awayScore": 101.0,
+          "homeScore": 133.0,
+          "sResult": "WIN"
         },
         {
           "away": "Washington Wizards",
@@ -32958,27 +32961,27 @@
           "under_ml": -106,
           "spread_price_away": -114,
           "spread_price_home": -106,
-          "aS": 109.8,
+          "aS": 109.9,
           "hS": 120.0,
-          "pT": 229.8,
-          "margin": 2.7,
-          "sDiff": 2.7,
+          "pT": 229.9,
+          "margin": 2.6,
+          "sDiff": 2.6,
           "tDiff": 0.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Luka Doncic (out/star)",
-          "pHomeCover": 0.5711,
-          "pAwayCover": 0.4288,
-          "pOver": 0.5126,
-          "pUnder": 0.4873,
+          "pHomeCover": 0.5682,
+          "pAwayCover": 0.4317,
+          "pOver": 0.5125,
+          "pUnder": 0.4874,
           "pCover": null,
           "pOU": null,
           "minGP": 24.0,
           "pCal": 0.509,
-          "marginVar": 226.5,
-          "marginStd": 15.0,
+          "marginVar": 228.5,
+          "marginStd": 15.1,
           "_features": {
             "dTS": 0.036995,
             "dTO": 0.024650000000000005,
@@ -33026,8 +33029,8 @@
           "b2bNote": "New Orleans Pelicans: B2B: OFF -1.5, DEF +0.8"
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         57-45-0   (55.9%)   [graded 102]\n  Elite:       57-45-0   (55.9%)   [graded 102]\n\nFAV/DOG (Spread)\n  Favorites:   14-12-0   (53.8%)   [graded 26]\n  Underdogs:   43-33-0   (56.6%)   [graded 76]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/14/2026, 06:46:48 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         58-45-0   (56.3%)   [graded 103]\n  Elite:       58-45-0   (56.3%)   [graded 103]\n\nFAV/DOG (Spread)\n  Favorites:   14-12-0   (53.8%)   [graded 26]\n  Underdogs:   44-33-0   (57.1%)   [graded 77]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/14/2026, 08:31:49 PM"
     }
   ],
   "weights": {
@@ -33060,5 +33063,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 225.5
+  "residualVar": 227.5
 }
