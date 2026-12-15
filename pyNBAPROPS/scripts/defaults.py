@@ -248,7 +248,10 @@ SHADOW_NEW_ABSENCE = True
 # 2026-12-07 (user): rebounds are not skipped. Rebounds unders with a
 #   teammate newly out went 12-6 +2.1u in the 2026-27 replay, as good as the
 #   rest (18 picks). Assists (19-14 -0.1u) and threes (14-11 -2.2u) stay skipped.
-SHADOW_NEW_ABSENCE_EXEMPT = {"rebounds"}
+# 2026-12-15 (user): threes are not skipped either. Skipped threes unders were
+#   16-11 -1.0u (about break-even at these prices) against 25-8 for the rest;
+#   the user chose to bet them. Assists stay skipped.
+SHADOW_NEW_ABSENCE_EXEMPT = {"rebounds", "threes"}
 ABSENCE_MINUTES_WEIGHT = 0.35
 
 DISABLED_MARKETS = {"steals", "blocks", "turnovers", "points", "pts_rebs_asts"}
