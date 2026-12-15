@@ -584,7 +584,10 @@ SYSTEMS = [
     {
         # Added 2026-12-06 (user decision), CARD from the start. Eight games,
         # all 2026-27, found after the fact. Nothing is back-filled.
-        "id": "fade_ko1_fs2_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
+        # 2026-12-15 (user): CARD -> SHADOW. 2-3 on the plays logged since it
+        # was added (1-10 for the faded side on the games it was found on). The SKIP flag on the matching KalmanOff play is separate
+        # and stays.
+        "id": "fade_ko1_fs2_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
         "label": "KalmanOff 1u and Full Season 2u on the other team -> back this side",
         "name": (
             "Fade KalmanOff 1u / Full Season 2u"),
@@ -720,6 +723,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: 2026-12-10 (user): Blowout dog ML capped at +250. The 44 longer-priced plays (7 this
 #: season, 37 in the 2025-26 seed) were moved out of the ledger to
 #: data/archive/blowout_dog_ml_over_250.json.
+#: 2026-12-15 (user): Fade KalmanOff 1u / Full Season 2u CARD -> SHADOW. The dashboard's SKIP
+#: flag on the KalmanOff play is unchanged.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
