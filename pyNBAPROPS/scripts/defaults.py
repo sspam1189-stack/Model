@@ -250,7 +250,8 @@ SHADOW_NEW_ABSENCE = True
 #   rest (18 picks). Assists (19-14 -0.1u) and threes (14-11 -2.2u) stay skipped.
 # 2026-12-15 (user): threes are not skipped either. Skipped threes unders were
 #   16-11 -1.0u (about break-even at these prices) against 25-8 for the rest;
-#   the user chose to bet them. Assists stay skipped.
+#   the user chose to bet them, counted from 2026-12-15 on -- the earlier
+#   skipped picks stay shadow. Assists stay skipped.
 SHADOW_NEW_ABSENCE_EXEMPT = {"rebounds", "threes"}
 ABSENCE_MINUTES_WEIGHT = 0.35
 
