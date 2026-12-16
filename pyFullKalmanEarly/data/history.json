@@ -33529,8 +33529,8 @@
           "total": 215.5,
           "startTimeUTC": "2026-12-17T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 172,
-          "home_ml": -205,
+          "away_ml": 176,
+          "home_ml": -210,
           "over_ml": -106,
           "under_ml": -114,
           "spread_price_away": -115,
@@ -33612,51 +33612,51 @@
         {
           "away": "Golden State Warriors",
           "home": "Indiana Pacers",
-          "line": -6.5,
+          "line": -5.5,
           "total": 226.5,
           "startTimeUTC": "2026-12-17T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 215,
-          "home_ml": -260,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -110,
-          "spread_price_home": -110,
-          "aS": 113.2,
-          "hS": 116.3,
-          "pT": 229.5,
-          "margin": -3.4,
-          "sDiff": 3.4,
-          "tDiff": -2.4,
-          "sPick": "Golden State Warriors +6.5",
-          "sConf": "elite",
+          "away_ml": 172,
+          "home_ml": -205,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
+          "aS": 111.1,
+          "hS": 117.7,
+          "pT": 228.8,
+          "margin": 1.1,
+          "sDiff": 1.1,
+          "tDiff": -2.7,
+          "sPick": "PASS",
+          "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Home: Quenton Jackson (out/bench)",
-          "pHomeCover": 0.4155,
-          "pAwayCover": 0.5844,
-          "pOver": 0.4429,
-          "pUnder": 0.557,
-          "pCover": 0.5844,
+          "injuryNote": "Away: Stephen Curry (out/starter) | Home: Quenton Jackson (out/bench)",
+          "pHomeCover": 0.5275,
+          "pAwayCover": 0.4724,
+          "pOver": 0.4358,
+          "pUnder": 0.5641,
+          "pCover": null,
           "pOU": null,
           "minGP": 25.0,
-          "pCal": 0.505,
-          "marginVar": 254.1,
+          "pCal": 0.502,
+          "marginVar": 254.2,
           "marginStd": 15.9,
           "_features": {
-            "dTS": -0.007687499999999958,
-            "dTO": -0.08481250000000001,
-            "dORR": -0.05506624999999993,
-            "dDEF": 2.4291250000000133,
+            "dTS": 0.009149999999999991,
+            "dTO": -0.4903,
+            "dORR": -0.05870000000000003,
+            "dDEF": 2.7700000000000102,
             "avgPace": 99.3686375
           },
           "_marginFeatures": {
-            "dTS": -0.0076,
-            "dTO": 0.0843,
-            "dORR": -0.0547,
-            "dDEF": 2.4138,
+            "dTS": 0.0091,
+            "dTO": 0.4872,
+            "dORR": -0.0583,
+            "dDEF": 2.7525,
             "hca": 1.0,
-            "_baseline": -0.6498,
+            "_baseline": 2.6925,
             "_pace": 0.9937
           },
           "kalmanAdj": {
@@ -33669,12 +33669,19 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.12,
+            "homeMargin": 2.3,
             "strength": 0.5,
             "home": "lineup +1.7 pts (out: Quenton Jackson, Ben Sheppard, Johnny Furphy)",
-            "away": "lineup +1.9 pts (out: Jimmy Butler III, Moses Moody)"
+            "away": "lineup -2.9 pts (out: Stephen Curry, Jimmy Butler III, Moses Moody)"
           },
           "_adjDeltas": {
+            "away": {
+              "OFF": -1.2375,
+              "DEF": 0.4545,
+              "TS": -0.0224,
+              "TO": 0.5406,
+              "ORR": 0.0048
+            },
             "home": {
               "OFF": 0.039,
               "DEF": 0.278,
@@ -33683,7 +33690,6 @@
               "ORR": 0.0012
             }
           },
-          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- 1.5 \u00b7 Over 48.0% \u00b7 Under 52.0% \u00b7 O/U +/- 1.0",
             "home": "ATS +/- 1.7 \u00b7 Over 44.0% \u00b7 Under 56.0% \u00b7 O/U +/- -2.3"
@@ -33785,7 +33791,7 @@
           "pOU": null,
           "minGP": 24.0,
           "pCal": 0.5,
-          "marginVar": 255.0,
+          "marginVar": 254.9,
           "marginStd": 16.0,
           "_features": {
             "dTS": 0.019412500000000055,
@@ -34388,7 +34394,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         54-62-0   (46.6%)   [graded 116]\n  Elite:       54-62-0   (46.6%)   [graded 116]\n\nFAV/DOG (Spread)\n  Favorites:   23-34-0   (40.4%)   [graded 57]\n  Underdogs:   31-28-0   (52.5%)   [graded 59]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/16/2026, 03:32:31 PM"
+      "ranAt": "12/16/2026, 03:41:19 PM"
     }
   ],
   "weights": {
