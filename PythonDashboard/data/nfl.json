@@ -88137,7 +88137,7 @@
       "weekKey": "2026_W15",
       "season": 2026,
       "week": 15,
-      "date": "20261215",
+      "date": "20261216",
       "dateDisplay": "2026 Week 15",
       "burnIn": false,
       "weightsUsed": {
@@ -88217,28 +88217,28 @@
         {
           "home": "LAC",
           "away": "SF",
-          "line": 11.5,
-          "total": 49.5,
+          "line": 10.5,
+          "total": 50.5,
           "hS": 18.6,
-          "aS": 29.1,
-          "pT": 47.7,
+          "aS": 29.2,
+          "pT": 47.8,
           "projSpread": 10.5,
-          "margin": 1.0,
-          "sDiff": 1.0,
-          "tDiff": -1.8,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": 0.0,
+          "sDiff": 0.0,
+          "tDiff": -2.7,
+          "sPick": "Los Angeles Chargers +10.5",
+          "sConf": "pick",
           "oPick": "PASS",
           "oConf": "low",
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.51,
-          "pUnder": 0.49,
-          "pCover": null,
+          "pOver": 0.509,
+          "pUnder": 0.491,
+          "pCover": 0.528,
           "pOU": null,
-          "pHomeCoverRaw": 0.529,
-          "pOverRaw": 0.455,
+          "pHomeCoverRaw": 0.5,
+          "pOverRaw": 0.433,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88249,13 +88249,15 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": null,
-          "situationalSpreadPick": null,
-          "systemsFired": [],
+          "situationalSpreadPick": "follow_spread_move",
+          "systemsFired": [
+            "follow_spread_move"
+          ],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": -12.88,
-          "_v2RawTotal": 47.45,
+          "_v2RawTotal": 47.86,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.05500000000000001,
@@ -88295,28 +88297,28 @@
         {
           "home": "PHI",
           "away": "SEA",
-          "line": 10.5,
+          "line": 11.5,
           "total": 39.5,
-          "hS": 18.4,
-          "aS": 26.0,
-          "pT": 44.5,
+          "hS": 18.5,
+          "aS": 26.1,
+          "pT": 44.6,
           "projSpread": 7.6,
-          "margin": 2.9,
-          "sDiff": 2.9,
-          "tDiff": 5.0,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": 3.9,
+          "sDiff": 3.9,
+          "tDiff": 5.1,
+          "sPick": "Seattle Seahawks -11.5",
+          "sConf": "pick",
           "oPick": "OVER",
           "oConf": "pick",
-          "confidenceTier": "low",
+          "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
           "pOver": 0.535,
           "pUnder": 0.465,
-          "pCover": null,
+          "pCover": 0.528,
           "pOU": 0.54,
-          "pHomeCoverRaw": 0.578,
-          "pOverRaw": 0.622,
+          "pHomeCoverRaw": 0.604,
+          "pOverRaw": 0.624,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88327,16 +88329,17 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": "day_mismatch_10_over",
-          "situationalSpreadPick": null,
+          "situationalSpreadPick": "follow_spread_move",
           "systemsFired": [
             "day_mismatch_over",
-            "day_mismatch_10_over"
+            "day_mismatch_10_over",
+            "follow_spread_move"
           ],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": -9.93,
-          "_v2RawTotal": 33.68,
+          "_v2RawTotal": 34.08,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.02049999999999999,
@@ -88377,14 +88380,14 @@
           "home": "PIT",
           "away": "BAL",
           "line": -2.5,
-          "total": 39.5,
-          "hS": 24.2,
+          "total": 38.5,
+          "hS": 23.6,
           "aS": 19.6,
-          "pT": 43.8,
-          "projSpread": -4.5,
-          "margin": 2.0,
-          "sDiff": 2.0,
-          "tDiff": 4.3,
+          "pT": 43.1,
+          "projSpread": -4.0,
+          "margin": 1.5,
+          "sDiff": 1.5,
+          "tDiff": 4.6,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -88396,8 +88399,8 @@
           "pUnder": 0.468,
           "pCover": null,
           "pOU": null,
-          "pHomeCoverRaw": 0.554,
-          "pOverRaw": 0.605,
+          "pHomeCoverRaw": 0.544,
+          "pOverRaw": 0.613,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88413,40 +88416,40 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": 2.31,
-          "_v2RawTotal": 35.66,
+          "_v2RawMargin": 1.73,
+          "_v2RawTotal": 33.66,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
-            "dPassOff": -0.0943,
-            "dRushOff": -0.0176,
-            "dPassDef": -0.0097,
-            "dRushDef": -0.0568,
-            "dPace": -3.450000000000003,
-            "dRZ": -0.091,
+            "dPassOff": -0.1432,
+            "dRushOff": -0.0647,
+            "dPassDef": 0.006499999999999999,
+            "dRushDef": -0.0528,
+            "dPace": -3.75,
+            "dRZ": -0.10650000000000001,
             "hca": 1.0,
             "injHome": 0.0,
             "injAway": 0.0,
-            "_baseline": -0.0892
+            "_baseline": -0.1271
           },
           "_features": [
-            -0.0943,
-            -0.0176,
-            -0.0097,
-            -0.0568,
-            -3.450000000000003,
-            -0.091,
+            -0.1432,
+            -0.0647,
+            0.006499999999999999,
+            -0.0528,
+            -3.75,
+            -0.10650000000000001,
             1.0,
-            1.2095,
+            2.4487,
             0.0,
-            -0.06059999999999999,
-            0.0,
-            0.0,
+            -0.06740000000000002,
             0.0,
             0.0,
-            0.0012637800000000002,
-            0.0005933700000000001,
-            0.3860550000000003,
-            0.06170000000000003
+            0.0,
+            0.0,
+            -0.0039293999999999996,
+            0.00139878,
+            0.7796249999999999,
+            0.05410000000000004
           ],
           "commenceTimeIso": "2026-12-20T18:01:00.000Z",
           "openLine": -2.5
@@ -88454,28 +88457,28 @@
         {
           "home": "HOU",
           "away": "JAX",
-          "line": 2.5,
-          "total": 47.5,
-          "hS": 22.0,
+          "line": -3.5,
+          "total": 42.5,
+          "hS": 21.4,
           "aS": 23.9,
-          "pT": 45.9,
-          "projSpread": 1.9,
-          "margin": 0.6,
-          "sDiff": 0.6,
-          "tDiff": -1.6,
-          "sPick": "PASS",
-          "sConf": "low",
+          "pT": 45.3,
+          "projSpread": 2.5,
+          "margin": -6.0,
+          "sDiff": 6.0,
+          "tDiff": 2.8,
+          "sPick": "Houston Texans -3.5",
+          "sConf": "pick",
           "oPick": "PASS",
           "oConf": "low",
-          "confidenceTier": "low",
+          "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.51,
-          "pUnder": 0.49,
-          "pCover": null,
+          "pOver": 0.528,
+          "pUnder": 0.472,
+          "pCover": 0.528,
           "pOU": null,
-          "pHomeCoverRaw": 0.518,
-          "pOverRaw": 0.46,
+          "pHomeCoverRaw": 0.344,
+          "pOverRaw": 0.569,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88486,45 +88489,47 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": null,
-          "situationalSpreadPick": null,
-          "systemsFired": [],
+          "situationalSpreadPick": "follow_spread_move",
+          "systemsFired": [
+            "follow_spread_move"
+          ],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": -4.16,
-          "_v2RawTotal": 39.91,
+          "_v2RawMargin": -4.76,
+          "_v2RawTotal": 37.84,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
-            "dPassOff": 0.19269999999999998,
-            "dRushOff": -0.0121,
-            "dPassDef": -0.0411,
-            "dRushDef": -0.004500000000000004,
-            "dPace": -1.0999999999999943,
-            "dRZ": -0.055999999999999994,
+            "dPassOff": 0.22210000000000002,
+            "dRushOff": 0.029799999999999993,
+            "dPassDef": -0.0466,
+            "dRushDef": 0.0184,
+            "dPace": -1.0499999999999972,
+            "dRZ": -0.01770000000000002,
             "hca": 1.0,
             "injHome": 0.0,
             "injAway": 0.0,
-            "_baseline": 0.06749999999999999
+            "_baseline": 0.11185
           },
           "_features": [
-            0.19269999999999998,
-            -0.0121,
-            -0.0411,
-            -0.004500000000000004,
-            -1.0999999999999943,
-            -0.055999999999999994,
+            0.22210000000000002,
+            0.029799999999999993,
+            -0.0466,
+            0.0184,
+            -1.0499999999999972,
+            -0.01770000000000002,
             1.0,
-            0.503,
+            0.4687,
             0.0,
-            0.013300000000000034,
-            0.0,
-            0.0,
+            0.01930000000000004,
             0.0,
             0.0,
-            -0.0091959,
-            0.0052851,
-            -0.19865999999999895,
-            0.1447
+            0.0,
+            0.0,
+            -0.01230348,
+            0.008595199999999999,
+            -0.2644949999999993,
+            0.13439999999999996
           ],
           "commenceTimeIso": "2026-12-20T18:01:00.000Z",
           "openLine": 2.5
@@ -88533,14 +88538,14 @@
           "home": "CAR",
           "away": "CIN",
           "line": 3.5,
-          "total": 56.5,
-          "hS": 24.6,
-          "aS": 24.2,
-          "pT": 48.8,
-          "projSpread": -0.5,
-          "margin": 4.0,
-          "sDiff": 4.0,
-          "tDiff": -7.7,
+          "total": 55.5,
+          "hS": 25.2,
+          "aS": 24.6,
+          "pT": 49.7,
+          "projSpread": -0.6,
+          "margin": 4.1,
+          "sDiff": 4.1,
+          "tDiff": -5.8,
           "sPick": "Carolina Panthers +3.5",
           "sConf": "pick",
           "oPick": "UNDER",
@@ -88548,12 +88553,12 @@
           "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.492,
-          "pUnder": 0.508,
+          "pOver": 0.497,
+          "pUnder": 0.503,
           "pCover": 0.518,
-          "pOU": 0.508,
-          "pHomeCoverRaw": 0.606,
-          "pOverRaw": 0.317,
+          "pOU": 0.503,
+          "pHomeCoverRaw": 0.609,
+          "pOverRaw": 0.359,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88569,8 +88574,8 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": -1.72,
-          "_v2RawTotal": 56.23,
+          "_v2RawMargin": -1.7,
+          "_v2RawTotal": 56.66,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.10049999999999999,
@@ -88611,14 +88616,14 @@
           "home": "TEN",
           "away": "IND",
           "line": -1.5,
-          "total": 48.5,
-          "hS": 23.9,
-          "aS": 22.8,
-          "pT": 46.7,
+          "total": 47.5,
+          "hS": 23.8,
+          "aS": 22.7,
+          "pT": 46.5,
           "projSpread": -1.1,
           "margin": -0.4,
           "sDiff": 0.4,
-          "tDiff": -1.8,
+          "tDiff": -1.0,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -88626,12 +88631,12 @@
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.51,
-          "pUnder": 0.49,
+          "pOver": 0.512,
+          "pUnder": 0.488,
           "pCover": null,
           "pOU": null,
           "pHomeCoverRaw": 0.488,
-          "pOverRaw": 0.455,
+          "pOverRaw": 0.475,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88647,8 +88652,8 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": -1.16,
-          "_v2RawTotal": 44.09,
+          "_v2RawMargin": -1.12,
+          "_v2RawTotal": 44.51,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.0668,
@@ -88689,14 +88694,14 @@
           "home": "BUF",
           "away": "CHI",
           "line": -2.5,
-          "total": 55.5,
-          "hS": 26.1,
-          "aS": 21.3,
-          "pT": 47.4,
+          "total": 56.5,
+          "hS": 25.6,
+          "aS": 20.8,
+          "pT": 46.4,
           "projSpread": -4.8,
           "margin": 2.3,
           "sDiff": 2.3,
-          "tDiff": -8.1,
+          "tDiff": -10.1,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "UNDER",
@@ -88704,12 +88709,12 @@
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.492,
-          "pUnder": 0.508,
+          "pOver": 0.487,
+          "pUnder": 0.513,
           "pCover": null,
-          "pOU": 0.508,
+          "pOU": 0.513,
           "pHomeCoverRaw": 0.562,
-          "pOverRaw": 0.309,
+          "pOverRaw": 0.268,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88725,8 +88730,8 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": 2.57,
-          "_v2RawTotal": 46.92,
+          "_v2RawMargin": 2.55,
+          "_v2RawTotal": 47.36,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.2356,
@@ -88769,12 +88774,12 @@
           "line": 6.5,
           "total": 44.5,
           "hS": 21.8,
-          "aS": 24.6,
-          "pT": 46.4,
+          "aS": 24.7,
+          "pT": 46.5,
           "projSpread": 2.9,
           "margin": 3.6,
           "sDiff": 3.6,
-          "tDiff": 1.9,
+          "tDiff": 2.0,
           "sPick": "Las Vegas Raiders +6.5",
           "sConf": "pick",
           "oPick": "PASS",
@@ -88787,7 +88792,7 @@
           "pCover": 0.518,
           "pOU": null,
           "pHomeCoverRaw": 0.596,
-          "pOverRaw": 0.547,
+          "pOverRaw": 0.55,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88804,7 +88809,7 @@
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": -5.22,
-          "_v2RawTotal": 42.16,
+          "_v2RawTotal": 42.58,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.058499999999999996,
@@ -88845,27 +88850,27 @@
           "home": "TB",
           "away": "NO",
           "line": -6.5,
-          "total": 43.5,
-          "hS": 28.4,
-          "aS": 18.7,
-          "pT": 47.1,
-          "projSpread": -9.7,
-          "margin": 3.2,
-          "sDiff": 3.2,
-          "tDiff": 3.6,
+          "total": 42.5,
+          "hS": 29.3,
+          "aS": 19.7,
+          "pT": 49.0,
+          "projSpread": -9.6,
+          "margin": 3.1,
+          "sDiff": 3.1,
+          "tDiff": 6.5,
           "sPick": "Tampa Bay Buccaneers -6.5",
           "sConf": "pick",
-          "oPick": "PASS",
-          "oConf": "low",
+          "oPick": "OVER",
+          "oConf": "pick",
           "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.531,
-          "pUnder": 0.469,
+          "pOver": 0.538,
+          "pUnder": 0.462,
           "pCover": 0.518,
-          "pOU": null,
-          "pHomeCoverRaw": 0.586,
-          "pOverRaw": 0.589,
+          "pOU": 0.538,
+          "pHomeCoverRaw": 0.583,
+          "pOverRaw": 0.656,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88881,8 +88886,8 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": 7.49,
-          "_v2RawTotal": 44.75,
+          "_v2RawMargin": 7.48,
+          "_v2RawTotal": 45.19,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.1293,
@@ -88924,13 +88929,13 @@
           "away": "ATL",
           "line": -5.5,
           "total": 41.5,
-          "hS": 27.6,
-          "aS": 20.6,
-          "pT": 48.1,
-          "projSpread": -7.0,
-          "margin": 1.5,
-          "sDiff": 1.5,
-          "tDiff": 6.6,
+          "hS": 27.2,
+          "aS": 20.2,
+          "pT": 47.4,
+          "projSpread": -7.1,
+          "margin": 1.6,
+          "sDiff": 1.6,
+          "tDiff": 5.9,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "OVER",
@@ -88938,12 +88943,12 @@
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.538,
-          "pUnder": 0.462,
+          "pOver": 0.536,
+          "pUnder": 0.464,
           "pCover": null,
-          "pOU": 0.538,
-          "pHomeCoverRaw": 0.544,
-          "pOverRaw": 0.659,
+          "pOU": 0.536,
+          "pHomeCoverRaw": 0.543,
+          "pOverRaw": 0.643,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88959,8 +88964,8 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": 4.84,
-          "_v2RawTotal": 38.72,
+          "_v2RawMargin": 4.87,
+          "_v2RawTotal": 39.13,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.2106,
@@ -89041,7 +89046,7 @@
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": 9.2,
-          "_v2RawTotal": 40.82,
+          "_v2RawTotal": 41.22,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.012199999999999989,
@@ -89082,27 +89087,27 @@
           "home": "NYG",
           "away": "CLE",
           "line": -2.5,
-          "total": 39.5,
-          "hS": 23.8,
-          "aS": 23.0,
-          "pT": 46.7,
-          "projSpread": -0.8,
-          "margin": -1.7,
-          "sDiff": 1.7,
-          "tDiff": 7.2,
+          "total": 41.5,
+          "hS": 23.2,
+          "aS": 22.2,
+          "pT": 45.4,
+          "projSpread": -0.9,
+          "margin": -1.6,
+          "sDiff": 1.6,
+          "tDiff": 3.9,
           "sPick": "PASS",
           "sConf": "low",
-          "oPick": "OVER",
-          "oConf": "pick",
+          "oPick": "PASS",
+          "oConf": "low",
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.541,
-          "pUnder": 0.459,
+          "pOver": 0.532,
+          "pUnder": 0.468,
           "pCover": null,
-          "pOU": 0.541,
-          "pHomeCoverRaw": 0.454,
-          "pOverRaw": 0.672,
+          "pOU": null,
+          "pHomeCoverRaw": 0.457,
+          "pOverRaw": 0.596,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89118,8 +89123,8 @@
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": -1.47,
-          "_v2RawTotal": 42.12,
+          "_v2RawMargin": -1.41,
+          "_v2RawTotal": 42.55,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.013500000000000002,
@@ -89159,28 +89164,28 @@
         {
           "home": "ARI",
           "away": "NYJ",
-          "line": 3.5,
-          "total": 44.5,
-          "hS": 22.6,
-          "aS": 23.9,
-          "pT": 46.5,
+          "line": 4.5,
+          "total": 43.5,
+          "hS": 22.7,
+          "aS": 24.0,
+          "pT": 46.6,
           "projSpread": 1.3,
-          "margin": 2.2,
-          "sDiff": 2.2,
-          "tDiff": 2.0,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": 3.2,
+          "sDiff": 3.2,
+          "tDiff": 3.1,
+          "sPick": "New York Jets -4.5",
+          "sConf": "pick",
           "oPick": "PASS",
           "oConf": "low",
-          "confidenceTier": "low",
+          "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.526,
-          "pUnder": 0.474,
-          "pCover": null,
+          "pOver": 0.528,
+          "pUnder": 0.472,
+          "pCover": 0.528,
           "pOU": null,
-          "pHomeCoverRaw": 0.559,
-          "pOverRaw": 0.55,
+          "pHomeCoverRaw": 0.586,
+          "pOverRaw": 0.577,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89191,13 +89196,15 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": null,
-          "situationalSpreadPick": null,
-          "systemsFired": [],
+          "situationalSpreadPick": "follow_spread_move",
+          "systemsFired": [
+            "follow_spread_move"
+          ],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": -3.61,
-          "_v2RawTotal": 42.48,
+          "_v2RawMargin": -3.6,
+          "_v2RawTotal": 42.9,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.1779,
@@ -89241,11 +89248,11 @@
           "total": 51.5,
           "hS": 29.0,
           "aS": 21.0,
-          "pT": 49.9,
+          "pT": 50.0,
           "projSpread": -8.0,
           "margin": 4.5,
           "sDiff": 4.5,
-          "tDiff": -1.6,
+          "tDiff": -1.5,
           "sPick": "Los Angeles Rams -3.5",
           "sConf": "pick",
           "oPick": "PASS",
@@ -89258,7 +89265,7 @@
           "pCover": 0.518,
           "pOU": null,
           "pHomeCoverRaw": 0.63,
-          "pOverRaw": 0.46,
+          "pOverRaw": 0.463,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89275,7 +89282,7 @@
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": 5.85,
-          "_v2RawTotal": 56.26,
+          "_v2RawTotal": 56.71,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.1724,
@@ -89315,28 +89322,28 @@
         {
           "home": "MIN",
           "away": "DET",
-          "line": -3.5,
+          "line": -4.5,
           "total": 45.5,
-          "hS": 23.2,
+          "hS": 23.3,
           "aS": 23.0,
-          "pT": 46.2,
+          "pT": 46.4,
           "projSpread": -0.3,
-          "margin": -3.2,
-          "sDiff": 3.2,
-          "tDiff": 0.7,
-          "sPick": "Detroit Lions +3.5",
+          "margin": -4.2,
+          "sDiff": 4.2,
+          "tDiff": 0.9,
+          "sPick": "Minnesota Vikings -4.5",
           "sConf": "pick",
           "oPick": "UNDER",
           "oConf": "pick",
           "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.522,
-          "pUnder": 0.478,
-          "pCover": 0.482,
+          "pOver": 0.524,
+          "pUnder": 0.476,
+          "pCover": 0.528,
           "pOU": 0.529,
-          "pHomeCoverRaw": 0.414,
-          "pOverRaw": 0.517,
+          "pHomeCoverRaw": 0.388,
+          "pOverRaw": 0.522,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89347,15 +89354,16 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": "snf_under",
-          "situationalSpreadPick": null,
+          "situationalSpreadPick": "follow_spread_move",
           "systemsFired": [
-            "snf_under"
+            "snf_under",
+            "follow_spread_move"
           ],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": -2.01,
-          "_v2RawTotal": 41.47,
+          "_v2RawTotal": 41.89,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": -0.0546,
@@ -89397,13 +89405,13 @@
           "away": "NE",
           "line": -10.5,
           "total": 38.5,
-          "hS": 28.0,
-          "aS": 16.9,
-          "pT": 44.9,
+          "hS": 27.9,
+          "aS": 16.8,
+          "pT": 44.7,
           "projSpread": -11.1,
           "margin": 0.6,
           "sDiff": 0.6,
-          "tDiff": 6.4,
+          "tDiff": 6.2,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "OVER",
@@ -89416,7 +89424,7 @@
           "pCover": null,
           "pOU": 0.538,
           "pHomeCoverRaw": 0.518,
-          "pOverRaw": 0.654,
+          "pOverRaw": 0.65,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89433,7 +89441,7 @@
           "systemsOverruled": [],
           "engine": "v2",
           "_v2RawMargin": 8.93,
-          "_v2RawTotal": 38.38,
+          "_v2RawTotal": 38.79,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
             "dPassOff": 0.10160000000000001,
@@ -89472,7 +89480,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\n  SPREAD:   197-182-7  (52.0%)  -3.2u\n  TOTAL:    191-140-3  (57.7%)  +37.0u",
-      "ranAt": "12/14/2026, 10:31:56 PM"
+      "ranAt": "12/16/2026, 09:02:02 AM"
     }
   ],
   "meta": {
@@ -90023,39 +90031,39 @@
         "GP": 13
       },
       "JAX": {
-        "off_pass_epa": 0.032,
-        "off_rush_epa": 0.0449,
-        "def_pass_epa": -0.087,
-        "def_rush_epa": -0.0669,
-        "success_rate_off": 0.4205,
-        "success_rate_def": 0.3776,
-        "cpoe": 0.125,
-        "adot": 8.96,
+        "off_pass_epa": 0.0375,
+        "off_rush_epa": 0.022,
+        "def_pass_epa": -0.1164,
+        "def_rush_epa": -0.1088,
+        "success_rate_off": 0.4289,
+        "success_rate_def": 0.3716,
+        "cpoe": 0.1593,
+        "adot": 9.06,
         "pressure_rate_allowed": null,
         "pressure_rate_generated": null,
-        "rz_td_pct_def": 0.2287,
-        "third_down_off": 0.3552,
-        "third_down_def": 0.3252,
-        "rz_td_pct_off": 0.169,
-        "pace": 60.1,
-        "turnover_adj_efficiency": 0.1101,
-        "games_played": 12,
-        "total_plays": 721,
-        "passOffEPA": 0.032,
-        "rushOffEPA": 0.0449,
-        "passDefEPA": -0.087,
-        "rushDefEPA": -0.0669,
-        "rzTDOff": 0.169,
-        "rzTDDef": 0.2287,
-        "passRate": 0.5741,
-        "rushRate": 0.4259,
-        "successRateOff": 0.4205,
-        "successRateDef": 0.3776,
-        "thirdDownOff": 0.3552,
-        "thirdDownDef": 0.3252,
+        "rz_td_pct_def": 0.1904,
+        "third_down_off": 0.3959,
+        "third_down_def": 0.3355,
+        "rz_td_pct_off": 0.1755,
+        "pace": 60.2,
+        "turnover_adj_efficiency": 0.1156,
+        "games_played": 13,
+        "total_plays": 783,
+        "passOffEPA": 0.0375,
+        "rushOffEPA": 0.022,
+        "passDefEPA": -0.1164,
+        "rushDefEPA": -0.1088,
+        "rzTDOff": 0.1755,
+        "rzTDDef": 0.1904,
+        "passRate": 0.5523,
+        "rushRate": 0.4477,
+        "successRateOff": 0.4289,
+        "successRateDef": 0.3716,
+        "thirdDownOff": 0.3959,
+        "thirdDownDef": 0.3355,
         "pressureRateOff": 0.0,
         "pressureRateDef": 0.0,
-        "GP": 12
+        "GP": 13
       },
       "KC": {
         "off_pass_epa": 0.1471,
@@ -90443,39 +90451,39 @@
         "GP": 13
       },
       "PIT": {
-        "off_pass_epa": 0.0119,
-        "off_rush_epa": -0.0347,
-        "def_pass_epa": -0.0492,
-        "def_rush_epa": -0.0758,
-        "success_rate_off": 0.3804,
-        "success_rate_def": 0.4019,
-        "cpoe": 0.2116,
-        "adot": 7.25,
+        "off_pass_epa": -0.037,
+        "off_rush_epa": -0.0818,
+        "def_pass_epa": -0.033,
+        "def_rush_epa": -0.0718,
+        "success_rate_off": 0.3736,
+        "success_rate_def": 0.414,
+        "cpoe": 1.4508,
+        "adot": 7.2,
         "pressure_rate_allowed": null,
         "pressure_rate_generated": null,
-        "rz_td_pct_def": 0.1685,
-        "third_down_off": 0.4283,
-        "third_down_def": 0.3522,
-        "rz_td_pct_off": 0.1277,
-        "pace": 60.2,
-        "turnover_adj_efficiency": 0.0242,
-        "games_played": 12,
-        "total_plays": 722,
-        "passOffEPA": 0.0119,
-        "rushOffEPA": -0.0347,
-        "passDefEPA": -0.0492,
-        "rushDefEPA": -0.0758,
-        "rzTDOff": 0.1277,
-        "rzTDDef": 0.1685,
-        "passRate": 0.5772,
-        "rushRate": 0.4228,
-        "successRateOff": 0.3804,
-        "successRateDef": 0.4019,
-        "thirdDownOff": 0.4283,
-        "thirdDownDef": 0.3522,
+        "rz_td_pct_def": 0.1793,
+        "third_down_off": 0.4207,
+        "third_down_def": 0.3969,
+        "rz_td_pct_off": 0.1122,
+        "pace": 59.6,
+        "turnover_adj_efficiency": -0.013,
+        "games_played": 13,
+        "total_plays": 775,
+        "passOffEPA": -0.037,
+        "rushOffEPA": -0.0818,
+        "passDefEPA": -0.033,
+        "rushDefEPA": -0.0718,
+        "rzTDOff": 0.1122,
+        "rzTDDef": 0.1793,
+        "passRate": 0.5817,
+        "rushRate": 0.4183,
+        "successRateOff": 0.3736,
+        "successRateDef": 0.414,
+        "thirdDownOff": 0.4207,
+        "thirdDownDef": 0.3969,
         "pressureRateOff": 0.0,
         "pressureRateDef": 0.0,
-        "GP": 12
+        "GP": 13
       },
       "SEA": {
         "off_pass_epa": 0.1585,
@@ -90850,11 +90858,11 @@
         "role": "passer",
         "player_name": "M.Rudolph",
         "team": "PIT",
-        "epa_per_play": 0.15600000321865082,
-        "epa_per_dropback": 0.15600000321865082,
-        "cpoe": 2.0174999237060547,
-        "snap_count": 49,
-        "total_dropbacks": 49,
+        "epa_per_play": -0.012799999676644802,
+        "epa_per_dropback": -0.012799999676644802,
+        "cpoe": 4.140900135040283,
+        "snap_count": 81,
+        "total_dropbacks": 81,
         "pressure_rate_contribution": null,
         "target_share": null
       },
@@ -91018,11 +91026,11 @@
         "role": "passer",
         "player_name": "T.Lawrence",
         "team": "JAX",
-        "epa_per_play": 0.1340000033378601,
-        "epa_per_dropback": 0.1340000033378601,
-        "cpoe": 2.239500045776367,
-        "snap_count": 395,
-        "total_dropbacks": 395,
+        "epa_per_play": 0.12970000505447388,
+        "epa_per_dropback": 0.12970000505447388,
+        "cpoe": 2.114500045776367,
+        "snap_count": 423,
+        "total_dropbacks": 423,
         "pressure_rate_contribution": null,
         "target_share": null
       },
@@ -91774,12 +91782,12 @@
         "role": "receiver",
         "player_name": "J.Meyers",
         "team": "JAX",
-        "epa_per_play": 0.09549999982118607,
+        "epa_per_play": 0.1347000002861023,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 76,
-        "total_targets": 76,
-        "target_share": 0.2054,
+        "snap_count": 88,
+        "total_targets": 88,
+        "target_share": 0.2222,
         "pressure_rate_contribution": null
       },
       "00-0034975": {
@@ -91846,12 +91854,12 @@
         "role": "receiver",
         "player_name": "D.Metcalf",
         "team": "PIT",
-        "epa_per_play": 0.052799999713897705,
+        "epa_per_play": 0.07930000126361847,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 86,
-        "total_targets": 86,
-        "target_share": 0.2245,
+        "snap_count": 92,
+        "total_targets": 92,
+        "target_share": 0.2249,
         "pressure_rate_contribution": null
       },
       "00-0035644": {
@@ -91954,12 +91962,12 @@
         "role": "receiver",
         "player_name": "R.Dowdle",
         "team": "PIT",
-        "epa_per_play": -0.1111999973654747,
+        "epa_per_play": -0.11550000309944153,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 26,
-        "total_targets": 26,
-        "target_share": 0.0679,
+        "snap_count": 29,
+        "total_targets": 29,
+        "target_share": 0.0709,
         "pressure_rate_contribution": null
       },
       "00-0036223": {
@@ -92146,12 +92154,12 @@
         "role": "receiver",
         "player_name": "P.Freiermuth",
         "team": "PIT",
-        "epa_per_play": 0.29159998893737793,
+        "epa_per_play": 0.29330000281333923,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 50,
-        "total_targets": 50,
-        "target_share": 0.1305,
+        "snap_count": 54,
+        "total_targets": 54,
+        "target_share": 0.132,
         "pressure_rate_contribution": null
       },
       "00-0036900": {
@@ -92254,12 +92262,12 @@
         "role": "receiver",
         "player_name": "J.Warren",
         "team": "PIT",
-        "epa_per_play": 0.04100000113248825,
+        "epa_per_play": -0.02329999953508377,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 51,
-        "total_targets": 51,
-        "target_share": 0.1332,
+        "snap_count": 56,
+        "total_targets": 56,
+        "target_share": 0.1369,
         "pressure_rate_contribution": null
       },
       "00-0037238": {
@@ -92662,12 +92670,12 @@
         "role": "receiver",
         "player_name": "D.Washington",
         "team": "PIT",
-        "epa_per_play": 0.14589999616146088,
+        "epa_per_play": 0.13019999861717224,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 36,
-        "total_targets": 36,
-        "target_share": 0.094,
+        "snap_count": 38,
+        "total_targets": 38,
+        "target_share": 0.0929,
         "pressure_rate_contribution": null
       },
       "00-0038559": {
@@ -92715,7 +92723,7 @@
         "cpoe": null,
         "snap_count": 81,
         "total_targets": 81,
-        "target_share": 0.2189,
+        "target_share": 0.2045,
         "pressure_rate_contribution": null
       },
       "00-0038608": {
@@ -92770,12 +92778,12 @@
         "role": "receiver",
         "player_name": "B.Strange",
         "team": "JAX",
-        "epa_per_play": 0.41589999198913574,
+        "epa_per_play": 0.3952000141143799,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 48,
-        "total_targets": 48,
-        "target_share": 0.1297,
+        "snap_count": 49,
+        "total_targets": 49,
+        "target_share": 0.1237,
         "pressure_rate_contribution": null
       },
       "00-0038976": {
@@ -93046,12 +93054,12 @@
         "role": "receiver",
         "player_name": "R.Wilson",
         "team": "PIT",
-        "epa_per_play": 0.29809999465942383,
+        "epa_per_play": 0.351500004529953,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 33,
-        "total_targets": 33,
-        "target_share": 0.0862,
+        "snap_count": 34,
+        "total_targets": 34,
+        "target_share": 0.0831,
         "pressure_rate_contribution": null
       },
       "00-0039793": {
@@ -93142,12 +93150,12 @@
         "role": "receiver",
         "player_name": "Bri.Thomas",
         "team": "JAX",
-        "epa_per_play": 0.11919999867677689,
+        "epa_per_play": 0.06589999794960022,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 34,
-        "total_targets": 34,
-        "target_share": 0.0919,
+        "snap_count": 38,
+        "total_targets": 38,
+        "target_share": 0.096,
         "pressure_rate_contribution": null
       },
       "00-0039894": {
@@ -93526,12 +93534,12 @@
         "role": "receiver",
         "player_name": "B.Tuten",
         "team": "JAX",
-        "epa_per_play": 0.5486999750137329,
+        "epa_per_play": 0.3723999857902527,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 23,
-        "total_targets": 23,
-        "target_share": 0.0622,
+        "snap_count": 24,
+        "total_targets": 24,
+        "target_share": 0.0606,
         "pressure_rate_contribution": null
       },
       "00-0040727": {
@@ -93778,12 +93786,12 @@
         "role": "receiver",
         "player_name": "J.Cameron",
         "team": "JAX",
-        "epa_per_play": 0.21459999680519104,
+        "epa_per_play": 0.23659999668598175,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 37,
-        "total_targets": 37,
-        "target_share": 0.1,
+        "snap_count": 43,
+        "total_targets": 43,
+        "target_share": 0.1086,
         "pressure_rate_contribution": null
       },
       "00-0041368": {
@@ -93826,11 +93834,11 @@
         "role": "receiver",
         "player_name": "G.Bernard",
         "team": "PIT",
-        "epa_per_play": -0.042899999767541885,
+        "epa_per_play": -0.12330000102519989,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 59,
-        "total_targets": 59,
+        "snap_count": 63,
+        "total_targets": 63,
         "target_share": 0.154,
         "pressure_rate_contribution": null
       },
@@ -93958,11 +93966,11 @@
         "role": "rusher",
         "player_name": "J.Dobbins",
         "team": "DEN",
-        "epa_per_play": -0.1307000070810318,
+        "epa_per_play": -0.1031000018119812,
         "epa_per_dropback": null,
         "cpoe": null,
-        "snap_count": 99,
-        "total_carries": 99,
+        "snap_count": 108,
+        "total_carries": 108,
         "target_share": null,
         "pressure_rate_contribution": null
       },
@@ -94437,10 +94445,42 @@
     },
     "odds": [
       {
+        "away": "Houston Texans",
+        "home": "Philadelphia Eagles",
+        "line": 6.5,
+        "total": 41.5,
+        "commenceTimeIso": "2026-12-25T01:15:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Green Bay Packers",
+        "home": "Chicago Bears",
+        "line": -5.5,
+        "total": 48.5,
+        "commenceTimeIso": "2026-12-25T18:01:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Buffalo Bills",
+        "home": "Denver Broncos",
+        "line": 2.5,
+        "total": 47.5,
+        "commenceTimeIso": "2026-12-25T21:31:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Los Angeles Rams",
+        "home": "Seattle Seahawks",
+        "line": -4.5,
+        "total": 40.5,
+        "commenceTimeIso": "2026-12-26T01:15:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
         "away": "San Francisco 49ers",
         "home": "Los Angeles Chargers",
-        "line": 11.5,
-        "total": 49.5,
+        "line": 10.5,
+        "total": 50.5,
         "commenceTimeIso": "2026-12-18T01:16:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "LAC",
@@ -94463,7 +94503,7 @@
       {
         "away": "Seattle Seahawks",
         "home": "Philadelphia Eagles",
-        "line": 10.5,
+        "line": 11.5,
         "total": 39.5,
         "commenceTimeIso": "2026-12-19T22:01:00.000Z",
         "_book": "FanDuel",
@@ -94473,7 +94513,7 @@
           "total_adj": 1.2,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "calm 2.8mph"
+          "weather_note": "calm 3.1mph"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94488,13 +94528,13 @@
         "away": "Baltimore Ravens",
         "home": "Pittsburgh Steelers",
         "line": -2.5,
-        "total": 39.5,
+        "total": 38.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "PIT",
         "_awayAbbr": "BAL",
         "_weatherAdj": {
-          "total_adj": 0.0,
+          "total_adj": -0.2,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94511,8 +94551,8 @@
       {
         "away": "Jacksonville Jaguars",
         "home": "Houston Texans",
-        "line": 2.5,
-        "total": 47.5,
+        "line": -3.5,
+        "total": 42.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "HOU",
@@ -94536,13 +94576,13 @@
         "away": "Cincinnati Bengals",
         "home": "Carolina Panthers",
         "line": 3.5,
-        "total": 56.5,
+        "total": 55.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "CAR",
         "_awayAbbr": "CIN",
         "_weatherAdj": {
-          "total_adj": -0.1,
+          "total_adj": 0.7,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94560,16 +94600,16 @@
         "away": "Indianapolis Colts",
         "home": "Tennessee Titans",
         "line": -1.5,
-        "total": 48.5,
+        "total": 47.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "TEN",
         "_awayAbbr": "IND",
         "_weatherAdj": {
-          "total_adj": 0.8,
+          "total_adj": 0.5,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "calm 5.0mph"
+          "weather_note": "clear"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94584,16 +94624,16 @@
         "away": "Chicago Bears",
         "home": "Buffalo Bills",
         "line": -2.5,
-        "total": 55.5,
+        "total": 56.5,
         "commenceTimeIso": "2026-12-20T01:21:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "BUF",
         "_awayAbbr": "CHI",
         "_weatherAdj": {
-          "total_adj": 0.8,
+          "total_adj": -0.3,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "calm 5.0mph"
+          "weather_note": "clear"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94632,16 +94672,16 @@
         "away": "New Orleans Saints",
         "home": "Tampa Bay Buccaneers",
         "line": -6.5,
-        "total": 43.5,
+        "total": 42.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "TB",
         "_awayAbbr": "NO",
         "_weatherAdj": {
-          "total_adj": -1.5,
+          "total_adj": 0.3,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "moderate wind 16.4mph"
+          "weather_note": "clear"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94662,10 +94702,10 @@
         "_homeAbbr": "WAS",
         "_awayAbbr": "ATL",
         "_weatherAdj": {
-          "total_adj": 1.0,
+          "total_adj": 0.2,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "calm 3.8mph"
+          "weather_note": "clear"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94686,7 +94726,7 @@
         "_homeAbbr": "GB",
         "_awayAbbr": "MIA",
         "_weatherAdj": {
-          "total_adj": -0.3,
+          "total_adj": -0.4,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94704,16 +94744,16 @@
         "away": "Cleveland Browns",
         "home": "New York Giants",
         "line": -2.5,
-        "total": 39.5,
+        "total": 41.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "NYG",
         "_awayAbbr": "CLE",
         "_weatherAdj": {
-          "total_adj": 1.3,
+          "total_adj": -0.1,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "calm 2.7mph"
+          "weather_note": "clear"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94727,8 +94767,8 @@
       {
         "away": "New York Jets",
         "home": "Arizona Cardinals",
-        "line": 3.5,
-        "total": 44.5,
+        "line": 4.5,
+        "total": 43.5,
         "commenceTimeIso": "2026-12-20T21:06:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "ARI",
@@ -94775,7 +94815,7 @@
       {
         "away": "Detroit Lions",
         "home": "Minnesota Vikings",
-        "line": -3.5,
+        "line": -4.5,
         "total": 45.5,
         "commenceTimeIso": "2026-12-21T01:21:00.000Z",
         "_book": "FanDuel",
@@ -94806,10 +94846,10 @@
         "_homeAbbr": "KC",
         "_awayAbbr": "NE",
         "_weatherAdj": {
-          "total_adj": -2.1,
+          "total_adj": -2.4,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "moderate wind 19.5mph"
+          "weather_note": "heavy wind 21.0mph"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94819,79 +94859,175 @@
           "travel_adj": 0.0,
           "rest_note": "standard rest"
         }
+      },
+      {
+        "away": "Cincinnati Bengals",
+        "home": "Indianapolis Colts",
+        "line": 8.5,
+        "total": 51.5,
+        "commenceTimeIso": "2026-12-26T21:30:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Washington Commanders",
+        "home": "Minnesota Vikings",
+        "line": -5.5,
+        "total": 42.5,
+        "commenceTimeIso": "2026-12-27T01:00:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Los Angeles Chargers",
+        "home": "Miami Dolphins",
+        "line": 3.5,
+        "total": 42.5,
+        "commenceTimeIso": "2026-12-27T18:00:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Tampa Bay Buccaneers",
+        "home": "Atlanta Falcons",
+        "line": 3.5,
+        "total": 42.5,
+        "commenceTimeIso": "2026-12-27T18:00:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Arizona Cardinals",
+        "home": "New Orleans Saints",
+        "line": -3.0,
+        "total": 44.5,
+        "commenceTimeIso": "2026-12-27T18:00:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Tennessee Titans",
+        "home": "Las Vegas Raiders",
+        "line": -2.5,
+        "total": 48.5,
+        "commenceTimeIso": "2026-12-27T21:05:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "San Francisco 49ers",
+        "home": "Kansas City Chiefs",
+        "line": 2.5,
+        "total": 48.5,
+        "commenceTimeIso": "2026-12-27T21:25:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "New England Patriots",
+        "home": "New York Jets",
+        "line": -2.5,
+        "total": 41.5,
+        "commenceTimeIso": "2026-12-27T18:00:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Jacksonville Jaguars",
+        "home": "Dallas Cowboys",
+        "line": 3.5,
+        "total": 55.5,
+        "commenceTimeIso": "2026-12-28T01:20:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Carolina Panthers",
+        "home": "Pittsburgh Steelers",
+        "line": -2.5,
+        "total": 42.5,
+        "commenceTimeIso": "2026-12-27T18:00:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "New York Giants",
+        "home": "Detroit Lions",
+        "line": -6.5,
+        "total": 49.5,
+        "commenceTimeIso": "2026-12-29T01:15:00.000Z",
+        "_book": "FanDuel"
+      },
+      {
+        "away": "Cleveland Browns",
+        "home": "Baltimore Ravens",
+        "line": -1.5,
+        "total": 42.5,
+        "commenceTimeIso": "2026-12-27T18:00:00.000Z",
+        "_book": "FanDuel"
       }
     ],
     "power_ratings": {
       "off": {
-        "ARI": -0.04526099172957871,
-        "ATL": -0.04111254287228114,
-        "BAL": -0.013497062243434709,
-        "BUF": 0.06495128560762815,
-        "CAR": 0.04186036415435344,
-        "CHI": 0.01544661806356976,
-        "CIN": 0.05606837036877095,
-        "CLE": -0.01977172161200656,
-        "DAL": 0.05376343527644818,
-        "DEN": -0.0037842400981660832,
-        "DET": 0.06355727393045953,
-        "GB": 0.009226257746619105,
-        "HOU": 0.016091261965552214,
-        "IND": -0.060363194728071126,
-        "JAX": 0.0387352629254323,
-        "KC": 0.05461235794644991,
-        "LA": 0.016244426027218182,
-        "LAC": -0.062164485403650376,
-        "LV": -0.012003605942537217,
-        "MIA": -0.057176424221863954,
-        "MIN": -0.046834196539040564,
-        "NE": 0.006759524683290462,
-        "NO": -0.029428590336164743,
-        "NYG": -0.010652892817869106,
-        "NYJ": -0.008388618951946808,
-        "PHI": -0.07101412494476576,
-        "PIT": -0.010657624468915846,
-        "SEA": 0.0014276319407669135,
-        "SF": 0.11226639419517119,
-        "TB": -0.025121756453887107,
-        "TEN": -0.02333565163146129,
-        "WAS": -0.010442738809786524
+        "ARI": -0.04503215447171782,
+        "ATL": -0.040919794583174435,
+        "BAL": -0.012947864519682056,
+        "BUF": 0.0651517568451151,
+        "CAR": 0.04193095704111461,
+        "CHI": 0.01607011487745011,
+        "CIN": 0.056789905111393424,
+        "CLE": -0.01905462991079408,
+        "DAL": 0.05392763598480401,
+        "DEN": -0.0029960619270656963,
+        "DET": 0.0637363641777319,
+        "GB": 0.009410806011288674,
+        "HOU": 0.01675668329862878,
+        "IND": -0.05963176882006461,
+        "JAX": 0.037683124186319195,
+        "KC": 0.05474955561445515,
+        "LA": 0.01646488472554061,
+        "LAC": -0.061984925309541,
+        "LV": -0.011844501867291543,
+        "MIA": -0.05702290398635812,
+        "MIN": -0.046677845704059154,
+        "NE": 0.007540360716090473,
+        "NO": -0.029214990934692927,
+        "NYG": -0.009993500690766483,
+        "NYJ": -0.008217037172743772,
+        "PHI": -0.0702383275196,
+        "PIT": -0.02109528444612315,
+        "SEA": 0.0016466918614360079,
+        "SF": 0.1124974477093488,
+        "TB": -0.024902474373260982,
+        "TEN": -0.02228200393888799,
+        "WAS": -0.01030021702491175
       },
       "def": {
-        "ARI": 0.04255775851207084,
-        "ATL": 0.009301873088093982,
-        "BAL": 0.012827897427772713,
-        "BUF": -0.01821178530753684,
-        "CAR": 0.024599659264948903,
-        "CHI": -0.026862858851045165,
-        "CIN": 0.00706626956406444,
-        "CLE": -0.01570610748180691,
-        "DAL": 0.07031104678513994,
-        "DEN": -0.025849009127546306,
-        "DET": 0.01947418719842645,
-        "GB": -0.011897071820218189,
-        "HOU": -0.0014882910875380578,
-        "IND": 0.0037671246575341085,
-        "JAX": -0.0463077148632253,
-        "KC": -0.04866966623853085,
-        "LA": -0.05729362346901246,
-        "LAC": 0.019353533472574493,
-        "LV": 0.05159251732909641,
-        "MIA": 0.027975199569093404,
-        "MIN": -0.05728537037420496,
-        "NE": 0.0018945517850599267,
-        "NO": 0.02757428247236322,
-        "NYG": 0.016895937888061992,
-        "NYJ": 0.02021340390639929,
-        "PHI": 0.0340807515038976,
-        "PIT": -0.02354632895177841,
-        "SEA": -0.06538971968106431,
-        "SF": -0.023346631729479643,
-        "TB": -0.036593636526115754,
-        "TEN": 0.06030969462130005,
-        "WAS": 0.008652127489508249
+        "ARI": 0.04275279292023149,
+        "ATL": 0.009956501108251206,
+        "BAL": 0.013025479298622536,
+        "BUF": -0.018024649770749978,
+        "CAR": 0.024755727001057812,
+        "CHI": -0.026586469646405052,
+        "CIN": 0.008218663092288985,
+        "CLE": -0.014552517522896895,
+        "DAL": 0.07040608321592781,
+        "DEN": -0.025057554549968174,
+        "DET": 0.019664287527074928,
+        "GB": -0.011667821362801114,
+        "HOU": -0.000868241111274617,
+        "IND": 0.004418818145172898,
+        "JAX": -0.056700999756620254,
+        "KC": -0.048501528769595945,
+        "LA": -0.05709904660057748,
+        "LAC": 0.019532798268767856,
+        "LV": 0.05178511088638637,
+        "MIA": 0.028130413376130675,
+        "MIN": -0.05708290919205682,
+        "NE": 0.0026634371912187117,
+        "NO": 0.02821670593974065,
+        "NYG": 0.017108347178302247,
+        "NYJ": 0.020357384684506877,
+        "PHI": 0.034772504665253855,
+        "PIT": -0.024610827690531665,
+        "SEA": -0.06521286962252994,
+        "SF": -0.02312498261453507,
+        "TB": -0.03593057238917819,
+        "TEN": 0.06053790515884018,
+        "WAS": 0.008718031901927407
       },
-      "intercept": 0.01026302938333524,
-      "nObs": 414,
+      "intercept": 0.00959981243211661,
+      "nObs": 416,
       "throughWeek": 14
     },
     "pbp_loaded": true,
@@ -94901,43 +95037,51 @@
     "report": {
       "Arizona Cardinals": [
         {
+          "player": "Cody Simon",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Bam Knight",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
           "player": "Eku Leota",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "LB",
-          "description": "out",
+          "description": "questionable",
           "tier": "medium"
         },
         {
           "player": "Max Melton",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "CB",
-          "description": "out",
+          "description": "questionable",
           "tier": "high"
-        },
-        {
-          "player": "Cody Simon",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "out",
-          "tier": "medium"
         },
         {
           "player": "Jon Gaines II",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "G",
-          "description": "out",
+          "description": "questionable",
           "tier": "low"
         },
         {
           "player": "Carson Beck",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "QB",
-          "description": "out",
+          "description": "questionable",
           "tier": "elite"
         },
         {
@@ -94947,48 +95091,40 @@
           "position": "RB",
           "description": "Head coach Mike LaFleur said Monday that Love is \"looking good\" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Bam Knight",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "out",
-          "tier": "medium"
         }
       ],
       "Atlanta Falcons": [
         {
+          "player": "Cameron Williams",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OL",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
           "player": "LaCale London",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "DE",
-          "description": "out",
+          "description": "questionable",
           "tier": "high"
         },
         {
           "player": "Beaux Collins",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "WR",
-          "description": "out",
+          "description": "questionable",
           "tier": "high"
         },
         {
           "player": "Billy Bowman Jr.",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "CB",
-          "description": "out",
+          "description": "questionable",
           "tier": "high"
-        },
-        {
-          "player": "Cameron Williams",
-          "playerId": "",
-          "status": "out",
-          "position": "OL",
-          "description": "Williams (illness) is inactive for Sunday's game against the Browns.",
-          "tier": "low"
         },
         {
           "player": "Michael Penix Jr.",
@@ -94997,24 +95133,40 @@
           "position": "QB",
           "description": "Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports.",
           "tier": "elite"
-        },
-        {
-          "player": "Brian Robinson Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",
-          "tier": "medium"
         }
       ],
       "Baltimore Ravens": [
         {
-          "player": "Trey Hendrickson",
+          "player": "Lamar Jackson",
           "playerId": "",
           "status": "out",
+          "position": "QB",
+          "description": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
+          "tier": "elite"
+        },
+        {
+          "player": "Olaivavega Ioane",
+          "playerId": "",
+          "status": "questionable",
+          "position": "G",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
+          "player": "Trey Hendrickson",
+          "playerId": "",
+          "status": "questionable",
           "position": "LB",
-          "description": "Hendrickson (elbow) is uncertain to practice Wednesday, Jamison Hensley of ESPN.com reports.",
+          "description": "questionable",
           "tier": "medium"
+        },
+        {
+          "player": "Rashod Bateman",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
+          "tier": "high"
         },
         {
           "player": "Nate Wiggins",
@@ -95022,14 +95174,6 @@
           "status": "questionable",
           "position": "CB",
           "description": "Wiggins sustained a concussion in the Ravens' 33-32 loss to the Buccaneers on Sunday, Jonas Shaffer of TheBaltimoreBanner.com reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Rashod Bateman",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Head coach Jesse Minter said that Bateman (illness) returned to the Ravens' facility Monday and is expected to play in Week 15 versus the Steelers, Jamison Hensley of ESPN.com reports.",
           "tier": "high"
         },
         {
@@ -95057,28 +95201,12 @@
           "tier": "high"
         },
         {
-          "player": "Olaivavega Ioane",
-          "playerId": "",
-          "status": "out",
-          "position": "G",
-          "description": "Ioane (hand) is inactive for Sunday's game against the Buccaneers.",
-          "tier": "low"
-        },
-        {
           "player": "Tyler Loop",
           "playerId": "",
           "status": "out",
           "position": "PK",
           "description": "The Ravens didn't activate Loop (groin) from injured reserve Saturday.",
           "tier": "low"
-        },
-        {
-          "player": "Lamar Jackson",
-          "playerId": "",
-          "status": "out",
-          "position": "QB",
-          "description": "The Ravens haven't yet fully closed the door on the possibility of Jackson returning from thumb surgery later this season, Tom Pelissero of Netflix reports.",
-          "tier": "elite"
         },
         {
           "player": "Bilhal Kone",
@@ -95091,27 +95219,35 @@
       ],
       "Buffalo Bills": [
         {
-          "player": "Greg Rousseau",
+          "player": "Keleki Latu",
           "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "out",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Latu (thumb) did not participate in Tuesday's walkthrough practice.",
           "tier": "medium"
         },
         {
-          "player": "Dee Alford",
+          "player": "Greg Rousseau",
           "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "Alford sustained a fractured right forearm and wrist during Sunday's 40-37 win over the Packers, according to NFL reporter Jordan Schultz. He'll undergo surgery Monday and is expected to miss the rest of the season.",
-          "tier": "high"
+          "status": "questionable",
+          "position": "LB",
+          "description": "Rousseau (knee) was a limited participant in Tuesday's walkthrough practice.",
+          "tier": "medium"
         },
         {
           "player": "Joshua Palmer",
           "playerId": "",
           "status": "out",
           "position": "WR",
-          "description": "Palmer's (hamstring) practice window won't be opened this week, Chris Brown of the Bills Radio Network reports.",
+          "description": "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Dee Alford",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "The Bills placed Alford (forearm) on injured reserve Tuesday.",
           "tier": "high"
         }
       ],
@@ -95121,7 +95257,23 @@
           "playerId": "",
           "status": "out",
           "position": "LB",
-          "description": "Panthers head coach Dave Canales said Monday that Lloyd (groin) is week-to-week and won't play in Week 15, Joe Person of The Athletic reports.",
+          "description": "Lloyd was diagnosed Monday with a Grade 2 adductor strain that is expected to keep the linebacker sidelined for about two weeks, Ian Rapoport of NFL Network reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Darren Waller",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Patrick Jones II",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
           "tier": "medium"
         },
         {
@@ -95131,22 +95283,6 @@
           "position": "CB",
           "description": "Panthers coach Dave Canales said Monday that Horn (quadriceps) will return to practice this week, Mike Kaye of ESPN.com reports.",
           "tier": "high"
-        },
-        {
-          "player": "Darren Waller",
-          "playerId": "",
-          "status": "out",
-          "position": "TE",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Patrick Jones II",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "out",
-          "tier": "medium"
         },
         {
           "player": "Ikem Ekwonu",
@@ -95159,51 +95295,11 @@
       ],
       "Chicago Bears": [
         {
-          "player": "Cam Lewis",
-          "playerId": "",
-          "status": "doubtful",
-          "position": "CB",
-          "description": "Lewis is considered week-to-week with a high-ankle sprain, Jeremy Fowler of ESPN.com reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Stephen Carlson",
+          "player": "Cole Kmet",
           "playerId": "",
           "status": "out",
           "position": "TE",
-          "description": "Carlson (knee) suffered a torn ACL in Sunday's win over the Dolphins and will miss the remainder of the season, Ian Rapoport of NFL Network reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Colston Loveland",
-          "playerId": "",
-          "status": "out",
-          "position": "TE",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Devin Bush",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "Bush was diagnosed Monday with a torn ACL and torn lateral meniscus in his right knee following an MRI, according to NFL reporter Jordan Schultz.",
-          "tier": "medium"
-        },
-        {
-          "player": "Austin Booker",
-          "playerId": "",
-          "status": "questionable",
-          "position": "DE",
-          "description": "Booker (oblique) is questionable to return to Sunday's game against the Dolphins.",
-          "tier": "high"
-        },
-        {
-          "player": "D'Andre Swift",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Swift (knee) is inactive for Sunday's game against the Dolphins.",
+          "description": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",
           "tier": "medium"
         },
         {
@@ -95211,15 +95307,63 @@
           "playerId": "",
           "status": "out",
           "position": "TE",
-          "description": "Large (abdomen) has been downgraded from questionable to out ahead of Sunday's game in Miami.",
+          "description": "Large (abdomen) was estimated to be a full participant at the Bears' walkthrough practice Tuesday.",
           "tier": "medium"
         },
         {
-          "player": "Josh Blackwell",
+          "player": "Clark Phillips III",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "Phillips (knee) did not participate in Tuesday's walkthrough practice.",
+          "tier": "high"
+        },
+        {
+          "player": "Austin Booker",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "Booker (oblique) was estimated as a DNP on Tuesday's injury report.",
+          "tier": "high"
+        },
+        {
+          "player": "Ozzy Trapilo",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Stephen Carlson",
           "playerId": "",
           "status": "out",
+          "position": "TE",
+          "description": "The Bears placed Carlson (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Devin Bush",
+          "playerId": "",
+          "status": "out",
+          "position": "LB",
+          "description": "The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Colston Loveland",
+          "playerId": "",
+          "status": "out",
+          "position": "TE",
+          "description": "Bears head coach Ben Johnson said Tuesday that Loveland (knee) won't practice this week, Courtney Cronin of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Cam Lewis",
+          "playerId": "",
+          "status": "doubtful",
           "position": "CB",
-          "description": "The Bears placed Blackwell (ankle) on injured reserve Friday.",
+          "description": "Lewis is considered week-to-week with a high-ankle sprain, Jeremy Fowler of ESPN.com reports.",
           "tier": "high"
         }
       ],
@@ -95227,9 +95371,9 @@
         {
           "player": "Quinshon Judkins",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "RB",
-          "description": "Browns head coach Todd Monken said Monday that Judkins (concussion) remains in concussion protocol, Scott Petrak of the Elyria Chronicle-Telegram reports.",
+          "description": "questionable",
           "tier": "medium"
         },
         {
@@ -95243,27 +95387,35 @@
       ],
       "Dallas Cowboys": [
         {
-          "player": "Otito Ogbonnia",
-          "playerId": "",
-          "status": "questionable",
-          "position": "DT",
-          "description": "Cowboys head coach Brian Schottenheimer said Monday that Ogbonnia (ankle) is \"fine\" after missing practice due to a travel issue, Joe Hoyt of The Dallas Morning News reports.",
-          "tier": "medium"
-        },
-        {
           "player": "KaVontae Turpin",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "WR",
-          "description": "Turpin (toe) worked off to the side at Monday's practice, Joe Hoyt of The Dallas Morning News reports.",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Jonathan Mingo",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
           "tier": "high"
         },
         {
           "player": "Jake Ferguson",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "TE",
-          "description": "Ferguson (knee/ankle) appeared to be taking part in light work during the Cowboys' bonus practice Monday coming out of a Week 14 bye, Todd Archer of ESPN.com reports.",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Otito Ogbonnia",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "Cowboys head coach Brian Schottenheimer said Monday that Ogbonnia (ankle) is \"fine\" after missing practice due to a travel issue, Joe Hoyt of The Dallas Morning News reports.",
           "tier": "medium"
         },
         {
@@ -95280,14 +95432,6 @@
           "status": "questionable",
           "position": "WR",
           "description": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Jonathan Mingo",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "out",
           "tier": "high"
         },
         {
@@ -95311,9 +95455,9 @@
         {
           "player": "Taylor Rapp",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "S",
-          "description": "out",
+          "description": "questionable",
           "tier": "medium"
         },
         {
@@ -95337,10 +95481,50 @@
         {
           "player": "Devin Cochran",
           "playerId": "",
-          "status": "questionable",
+          "status": "out",
           "position": "OT",
-          "description": "Cochran (undisclosed) may not be ready to suit up for Week 15 against the Vikings, Ben Raven of MLive.com reports.",
+          "description": "Head coach Dan Campbell said Tuesday that Cochran (undisclosed) will likely miss the rest of the season, Justin Rogers of DetroitFootball.net reports.",
           "tier": "medium"
+        },
+        {
+          "player": "Jahmyr Gibbs",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Lions head coach Dan Campbell said Tuesday that the \"early plan\" is for Gibbs (ankle) \"to be back this week,\"  Justin Rogers of DetroitFootball.net reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Ennis Rakestraw Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Tyler Lacy",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Seth McLaughlin",
+          "playerId": "",
+          "status": "questionable",
+          "position": "C",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "DeAndre Carter",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
+          "tier": "high"
         },
         {
           "player": "Blake Miller",
@@ -95357,46 +95541,6 @@
           "position": "RB",
           "description": "Lions head coach Dan Campbell said that Vaki was cleared of a major rib injury following Sunday's 31-24 win over the Titans but has entered concussion protocol, Nolan Bianchi of The Detroit News reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Tyler Lacy",
-          "playerId": "",
-          "status": "out",
-          "position": "DT",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Jahmyr Gibbs",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Nolan Bianchi of the Detroit News notes that Gibbs (ankle) didn't play Sunday against the Titans because his ankle \"did not feel as good\" after he practiced on Friday.",
-          "tier": "medium"
-        },
-        {
-          "player": "Seth McLaughlin",
-          "playerId": "",
-          "status": "out",
-          "position": "C",
-          "description": "McLaughlin (back) is inactive for Sunday's game against the Titans.",
-          "tier": "medium"
-        },
-        {
-          "player": "Ennis Rakestraw Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "Rakestraw (shoulder) is inactive for Sunday's game against the Titans.",
-          "tier": "high"
-        },
-        {
-          "player": "DeAndre Carter",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Carter (abdomen) is inactive for Sunday's game against the Titans.",
-          "tier": "high"
         },
         {
           "player": "Joe Bachie",
@@ -95416,6 +95560,30 @@
         }
       ],
       "Green Bay Packers": [
+        {
+          "player": "Brandon Cisse",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "Defensive coordinator Jonathan Gannon said Tuesday that Cisse is out with a high-ankle sprain for Week 15, Ryan Wood of USA Today reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Skyy Moore",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Aaron Banks",
+          "playerId": "",
+          "status": "questionable",
+          "position": "G",
+          "description": "questionable",
+          "tier": "low"
+        },
         {
           "player": "Karl Brooks",
           "playerId": "",
@@ -95441,30 +95609,6 @@
           "tier": "medium"
         },
         {
-          "player": "Brandon Cisse",
-          "playerId": "",
-          "status": "doubtful",
-          "position": "CB",
-          "description": "Cisse suffered a high-ankle sprain in Sunday night's loss to the Bills, Jeremy Fowler of ESPN.com reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Skyy Moore",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Aaron Banks",
-          "playerId": "",
-          "status": "out",
-          "position": "G",
-          "description": "Banks (elbow) is inactive for Sunday Night Football against the Bills.",
-          "tier": "low"
-        },
-        {
           "player": "Collin Oliver",
           "playerId": "",
           "status": "out",
@@ -95477,41 +95621,41 @@
         {
           "player": "Blake Fisher",
           "playerId": "",
-          "status": "questionable",
+          "status": "out",
           "position": "OT",
-          "description": "Fisher (hamstring) is still being evaluated following his injury in Sunday's overtime loss to the Commanders, Aaron Wilson of KPRC 2 Houston reports.",
+          "description": "The Texans placed Fisher (hamstring) on injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",
           "tier": "medium"
         },
         {
           "player": "Trent Brown",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "OT",
-          "description": "out",
+          "description": "questionable",
           "tier": "medium"
         },
         {
           "player": "Aireontae Ersery",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "OT",
-          "description": "out",
+          "description": "questionable",
           "tier": "medium"
         },
         {
           "player": "Jake Hansen",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "LB",
-          "description": "out",
+          "description": "questionable",
           "tier": "medium"
         },
         {
           "player": "Kayshon Boutte",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "WR",
-          "description": "out",
+          "description": "questionable",
           "tier": "high"
         },
         {
@@ -95529,17 +95673,33 @@
           "position": "TE",
           "description": "Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.",
           "tier": "medium"
-        },
-        {
-          "player": "David Montgomery",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.",
-          "tier": "medium"
         }
       ],
       "Indianapolis Colts": [
+        {
+          "player": "Arden Key",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Will Mallory",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Seth McGowan",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "questionable",
+          "tier": "medium"
+        },
         {
           "player": "Sauce Gardner",
           "playerId": "",
@@ -95547,30 +95707,6 @@
           "position": "CB",
           "description": "Gardner is expected to miss the remainder of the season after sustaining a neck injury in Sunday's 27-0 win over the Eagles, Ian Rapoport of NFL Network reports.",
           "tier": "high"
-        },
-        {
-          "player": "Arden Key",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Will Mallory",
-          "playerId": "",
-          "status": "out",
-          "position": "TE",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Seth McGowan",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "out",
-          "tier": "medium"
         },
         {
           "player": "Ashton Dulin",
@@ -95599,77 +95735,37 @@
       ],
       "Jacksonville Jaguars": [
         {
-          "player": "Chris Rodriguez Jr.",
+          "player": "Jalen McLeod",
           "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Rodriguez (coach's decision) is inactive for Monday's game against the Steelers.",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Head coach Liam Coen said Tuesday that McLeod is back in concussion protocol after Monday night's win over the Steelers, Ryan O'Halloran of The Florida Times-Union reports.",
           "tier": "medium"
-        },
-        {
-          "player": "CJ Williams",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "inactive",
-          "tier": "high"
-        },
-        {
-          "player": "Albert Regis",
-          "playerId": "",
-          "status": "out",
-          "position": "DT",
-          "description": "inactive",
-          "tier": "medium"
-        },
-        {
-          "player": "Bryan Thomas Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "inactive",
-          "tier": "high"
         },
         {
           "player": "Parker Washington",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "WR",
-          "description": "inactive",
+          "description": "questionable",
           "tier": "high"
         },
         {
-          "player": "Kaevon Merriweather",
+          "player": "Trevor Lawrence",
           "playerId": "",
-          "status": "out",
-          "position": "S",
-          "description": "inactive",
-          "tier": "medium"
-        },
-        {
-          "player": "Jalen Huskey",
-          "playerId": "",
-          "status": "out",
-          "position": "S",
-          "description": "inactive",
-          "tier": "medium"
-        },
-        {
-          "player": "Matt Dickerson",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "Head coach Liam Coen revealed Thursday that Dickerson was placed on injured reserve due to a neck injury, Ray O'Halloran of The Florida Times-Union reports.",
-          "tier": "high"
+          "status": "questionable",
+          "position": "QB",
+          "description": "The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports.",
+          "tier": "elite"
         }
       ],
       "Kansas City Chiefs": [
         {
           "player": "Omarr Norman-Lott",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "DT",
-          "description": "out",
+          "description": "questionable",
           "tier": "medium"
         },
         {
@@ -95687,17 +95783,25 @@
           "position": "CB",
           "description": "Sneed (knee) has been ruled out for Sunday's game against the Bengals.",
           "tier": "high"
-        },
-        {
-          "player": "Tyquan Thornton",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Chiefs coach Andy Reid said Monday that Thornton is \"doing good\" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports.",
-          "tier": "high"
         }
       ],
       "Las Vegas Raiders": [
+        {
+          "player": "JJ Pegues",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Darrell Luter Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
+        },
         {
           "player": "Spencer Burford",
           "playerId": "",
@@ -95705,22 +95809,6 @@
           "position": "G",
           "description": "Burford has entered the NFL's concussion protocol following Sunday's loss to the Chargers, Ryan McFadden of ESPN.com reports.",
           "tier": "low"
-        },
-        {
-          "player": "JJ Pegues",
-          "playerId": "",
-          "status": "out",
-          "position": "DT",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Darrell Luter Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "out",
-          "tier": "high"
         },
         {
           "player": "Jack Bech",
@@ -95733,6 +95821,62 @@
       ],
       "Los Angeles Chargers": [
         {
+          "player": "Rashawn Slater",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "Head coach Jim Harbaugh said Tuesday that Slater (ankle) is progressing well in his recovery and that there's \"a really good chance\" that he returns in 2026, Alanis Thames of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Derwin James Jr.",
+          "playerId": "",
+          "status": "out",
+          "position": "S",
+          "description": "James (hamstring) was a limited participant in Tuesday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Daiyan Henley",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Henley (knee) did not practice Tuesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Kimani Vidal",
+          "playerId": "",
+          "status": "doubtful",
+          "position": "RB",
+          "description": "Vidal (knee) did not participate at the Chargers' practice Tuesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "David Njoku",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Njoku (shoulder) was a limited participant in Tuesday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Tre' Harris",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Harris (back) was a limited participant in Tuesday's practice.",
+          "tier": "high"
+        },
+        {
+          "player": "Scott Matlock",
+          "playerId": "",
+          "status": "questionable",
+          "position": "FB",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
           "player": "Denzel Perryman",
           "playerId": "",
           "status": "out",
@@ -95741,63 +95885,31 @@
           "tier": "medium"
         },
         {
-          "player": "Derwin James Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "S",
-          "description": "James (hamstring) was designated to return from injured reserve Monday.",
-          "tier": "medium"
-        },
-        {
-          "player": "Kimani Vidal",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Vidal (knee) was listed as a non-participant for Monday's walkthrough.",
-          "tier": "medium"
-        },
-        {
-          "player": "David Njoku",
-          "playerId": "",
-          "status": "questionable",
-          "position": "TE",
-          "description": "The Chargers listed Njoku (shoulder) as a limited participant for Monday's walkthrough.",
-          "tier": "medium"
-        },
-        {
-          "player": "Tre' Harris",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "The Chargers listed Harris (back) as a limited participant in Monday's walkthrough.",
-          "tier": "high"
-        },
-        {
           "player": "Travis Burke",
           "playerId": "",
           "status": "questionable",
           "position": "OT",
           "description": "questionable",
           "tier": "medium"
-        },
-        {
-          "player": "Daiyan Henley",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Brenen Thompson",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "The Chargers placed Thompson (hamstring) on injured reserve Saturday.",
-          "tier": "high"
         }
       ],
       "Los Angeles Rams": [
+        {
+          "player": "Omar Speights",
+          "playerId": "",
+          "status": "doubtful",
+          "position": "LB",
+          "description": "doubtful",
+          "tier": "medium"
+        },
+        {
+          "player": "Josh Wallace",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
+        },
         {
           "player": "Warren McClendon Jr.",
           "playerId": "",
@@ -95811,7 +95923,7 @@
           "playerId": "",
           "status": "out",
           "position": "WR",
-          "description": "The NFL has lifted the suspension of Nacua, who remains on IR due to knee and toe injuries, Aaron Wilson of KPRC 2 Houston r reports.",
+          "description": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",
           "tier": "high"
         },
         {
@@ -95819,23 +95931,7 @@
           "playerId": "",
           "status": "out",
           "position": "WR",
-          "description": "When asked Monday whether the Rams plan to open Adams' (hamstring) practice window this week, head coach Sean McVay replied, \"Not that I'm aware of,\"  Nate Atkins of The Athletic reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Omar Speights",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Josh Wallace",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "Wallace (hamstring) is inactive for Sunday's game against the 49ers, Nate Atkins of The Athletic reports.",
+          "description": "Rams head coach Sean McVay was non-committal about Adams (hamstring) being designated for return from injured reserve in Week 15,  Nate Atkins of The Athletic reports. \"Not that I'm aware of,\" McVay said Monday, when asked if Adams' 21-day practice window would be opened this week.",
           "tier": "high"
         },
         {
@@ -95848,6 +95944,22 @@
         }
       ],
       "Miami Dolphins": [
+        {
+          "player": "Austin Jackson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Ollie Gordon II",
+          "playerId": "",
+          "status": "doubtful",
+          "position": "RB",
+          "description": "doubtful",
+          "tier": "medium"
+        },
         {
           "player": "Chukwuebuka Godrick",
           "playerId": "",
@@ -95889,62 +96001,46 @@
           "tier": "high"
         },
         {
-          "player": "Jared Wayne",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Ollie Gordon II",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
           "player": "Jaylin Simpson",
           "playerId": "",
           "status": "questionable",
           "position": "S",
           "description": "Simpson (illness) is questionable to return to Sunday's game against the Bears.",
           "tier": "medium"
-        },
-        {
-          "player": "Austin Jackson",
-          "playerId": "",
-          "status": "out",
-          "position": "OT",
-          "description": "Jackson (elbow) is inactive for Sunday's game against the Bears.",
-          "tier": "medium"
         }
       ],
       "Minnesota Vikings": [
         {
-          "player": "Myles Price",
+          "player": "Gavin Bartholomew",
           "playerId": "",
           "status": "out",
-          "position": "WR",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Isaiah Rodgers",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "out",
-          "tier": "high"
+          "position": "TE",
+          "description": "The Vikings placed Bartholomew (knee) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports.",
+          "tier": "medium"
         },
         {
           "player": "Andrew Van Ginkel",
           "playerId": "",
           "status": "out",
           "position": "LB",
-          "description": "out",
+          "description": "The Vikings placed Van Ginkel (shoulder) on injured reserve Tuesday, Rob Kleifield of the Vikings' official site reports.",
           "tier": "medium"
+        },
+        {
+          "player": "Myles Price",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Isaiah Rodgers",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
         },
         {
           "player": "Josh Oliver",
@@ -95953,17 +96049,41 @@
           "position": "TE",
           "description": "Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Gavin Bartholomew",
-          "playerId": "",
-          "status": "out",
-          "position": "TE",
-          "description": "Vikings head coach Kevin O'Connell said Friday that Bartholomew will miss \"extended time\" with a knee injury, Alec Lewis of The Athletic reports.",
-          "tier": "medium"
         }
       ],
       "New England Patriots": [
+        {
+          "player": "A.J. Brown",
+          "playerId": "",
+          "status": "out",
+          "position": "WR",
+          "description": "Brown is in the midst of a projected six-week recovery timeline for the hamstring injury he sustained Nov. 15, potentially putting him on pace to return from injured reserve for the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports.",
+          "tier": "high"
+        },
+        {
+          "player": "TreVeyon Henderson",
+          "playerId": "",
+          "status": "out",
+          "position": "RB",
+          "description": "Henderson (illness) is taking part in Tuesday's practice, indicating that the Patriots have designated him for return from injured reserve, Evan Lazar of the team's official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Harold Landry III",
+          "playerId": "",
+          "status": "out",
+          "position": "LB",
+          "description": "Patriots head coach Mike Vrabel said Tuesday that Landry won't be designated for return from the PUP list this week while he continues to recover from a knee injury, Doug Kyed of the Boston Herald reports. \"We're continuing to evaluate Harold,\" Vrabel said. \"I know he's working like crazy to come back.\"",
+          "tier": "medium"
+        },
+        {
+          "player": "Tommy DeVito",
+          "playerId": "",
+          "status": "questionable",
+          "position": "QB",
+          "description": "Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports.",
+          "tier": "elite"
+        },
         {
           "player": "Caleb Lomu",
           "playerId": "",
@@ -95979,22 +96099,6 @@
           "position": "QB",
           "description": "Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.",
           "tier": "elite"
-        },
-        {
-          "player": "Tommy DeVito",
-          "playerId": "",
-          "status": "questionable",
-          "position": "QB",
-          "description": "Patriots head coach Mike Vrabel expressed optimism Monday about DeVito's (ribs) chances of playing Week 15 at Kansas City, Doug Kyed of the Boston Herald reports. \"I would imagine he'll be out there,\" Vrabel said. \"I know Tommy will do everything he can to be out there to help us.\"",
-          "tier": "elite"
-        },
-        {
-          "player": "Marcus Jones",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "Jones (chest) said after Thursday's loss to Minnesota that he feels he could have returned to the contest if there had been more time, Andrew Callahan of the Boston Herald reports.",
-          "tier": "high"
         }
       ],
       "New Orleans Saints": [
@@ -96007,19 +96111,19 @@
           "tier": "high"
         },
         {
+          "player": "Martin Emerson Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
           "player": "Barion Brown",
           "playerId": "",
           "status": "out",
           "position": "WR",
           "description": "Saints head coach Kellen Moore said Monday that Brown (knee) won't play in Week 15, Ross Jackson of WWL-TV reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Martin Emerson Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "out",
           "tier": "high"
         },
         {
@@ -96053,7 +96157,7 @@
           "playerId": "",
           "status": "questionable",
           "position": "C",
-          "description": "Hudson (foot) was in a boot following the Giants' 38-10 loss to the Seahawks on Sunday, Jordan Raanan of ESPN.com reports.",
+          "description": "Hudson (foot) was seen in a walking boot following the Giants' 38-10 loss to the Seahawks on Sunday, Jordan Raanan of ESPN.com reports.",
           "tier": "medium"
         },
         {
@@ -96095,7 +96199,7 @@
           "playerId": "",
           "status": "out",
           "position": "OL",
-          "description": "out",
+          "description": "The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports.",
           "tier": "low"
         },
         {
@@ -96109,52 +96213,92 @@
       ],
       "Philadelphia Eagles": [
         {
-          "player": "Jalyx Hunt",
+          "player": "Dallas Goedert",
           "playerId": "",
           "status": "questionable",
-          "position": "LB",
-          "description": "Hunt suffered a broken hand in Sunday's loss to the Colts, Ian Rapoport of NFL Network reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Riq Woolen",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Kelee Ringo",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Jeremiah Trotter Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "out",
+          "position": "TE",
+          "description": "Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough.",
           "tier": "medium"
         },
         {
           "player": "Jonathan Jones",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "CB",
-          "description": "out",
+          "description": "Jones (ankle) was estimated as a limited practice participant on Tuesday's injury report.",
           "tier": "high"
         },
         {
-          "player": "Dallas Goedert",
+          "player": "Jalen Carter",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "Carter (neck) was estimated as a limited practice participant on Tuesday's injury report.",
+          "tier": "medium"
+        },
+        {
+          "player": "Jeremiah Trotter Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Trotter (concussion) was listed as a limited participant at the Eagles' walkthrough practice Tuesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Jihaad Campbell",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Campbell (knee) was a limited participant in Tuesday's walkthrough practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Riq Woolen",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "Woolen (quadriceps) was listed as a non-participant on Tuesday's estimated practice report.",
+          "tier": "high"
+        },
+        {
+          "player": "Darius Cooper",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Cooper (knee) was listed as a DNP on Tuesday's estimated practice report.",
+          "tier": "high"
+        },
+        {
+          "player": "Drew Kendall",
+          "playerId": "",
+          "status": "questionable",
+          "position": "C",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Jalyx Hunt",
           "playerId": "",
           "status": "out",
-          "position": "TE",
-          "description": "out",
+          "position": "LB",
+          "description": "The Eagles placed Hunt (hand) on injured reserve Tuesday.",
           "tier": "medium"
+        },
+        {
+          "player": "Jonathan Greenard",
+          "playerId": "",
+          "status": "out",
+          "position": "LB",
+          "description": "Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Kelee Ringo",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
         },
         {
           "player": "Michael Carter II",
@@ -96166,6 +96310,22 @@
         }
       ],
       "Pittsburgh Steelers": [
+        {
+          "player": "Jack Sawyer",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Brandin Echols",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
+        },
         {
           "player": "Sean Murphy-Bunting",
           "playerId": "",
@@ -96180,54 +96340,6 @@
           "status": "questionable",
           "position": "RB",
           "description": "Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Drew Allar",
-          "playerId": "",
-          "status": "out",
-          "position": "QB",
-          "description": "Allar (coach's decision) is inactive but will operate as the Steelers' emergency third quarterback against the Jaguars on Monday.",
-          "tier": "elite"
-        },
-        {
-          "player": "Gabriel Rubio",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "inactive",
-          "tier": "high"
-        },
-        {
-          "player": "Jack Sawyer",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "inactive",
-          "tier": "medium"
-        },
-        {
-          "player": "Kaden Wetjen",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "inactive",
-          "tier": "high"
-        },
-        {
-          "player": "Brandin Echols",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "inactive",
-          "tier": "high"
-        },
-        {
-          "player": "Eli Heidenreich",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "inactive",
           "tier": "medium"
         },
         {
@@ -96249,11 +96361,43 @@
       ],
       "San Francisco 49ers": [
         {
+          "player": "Mac Jones",
+          "playerId": "",
+          "status": "questionable",
+          "position": "QB",
+          "description": "Jones (ankle) was a limited participant at the 49ers' practice Tuesday, Cam Inman of The San Jose Mercury News reports.",
+          "tier": "elite"
+        },
+        {
           "player": "Deommodore Lenoir",
           "playerId": "",
           "status": "questionable",
           "position": "CB",
-          "description": "Lenoir (knee) was a limited participant in Wednesday's estimated practice, Cam Inman of The San Jose Mercury News reports.",
+          "description": "Head coach Kyle Shanahan confirmed Tuesday that Lenoir sustained an MCL sprain in Sunday's win over the Rams and has yet to rule him out for Week 15, Nick Wagoner of ESPN.com reports.",
+          "tier": "high"
+        },
+        {
+          "player": "De'Zhaun Stribling",
+          "playerId": "",
+          "status": "out",
+          "position": "WR",
+          "description": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Deebo Samuel Sr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "San Francisco head coach Kyle Shanahan said that Samuel (shoulder) will be listed as a limited participant in Tuesday's practice, Matt Barrows of The Athletic reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Mike Evans",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "San Francisco head coach Kyle Shanahan said that Evans (Achilles) will practice on a limited basis Tuesday, Matt Barrows of The Athletic reports.",
           "tier": "high"
         },
         {
@@ -96263,14 +96407,6 @@
           "position": "LB",
           "description": "Greenlaw (neck) was listed as a limited participant on Monday's estimated practice report, Cam Inman of The San Jose Mercury News reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Mac Jones",
-          "playerId": "",
-          "status": "questionable",
-          "position": "QB",
-          "description": "Jones (ankle) was listed as a limited participant on Monday's practice estimate, Cam Inman of The San Jose Mercury News reports.",
-          "tier": "elite"
         },
         {
           "player": "Dominick Puni",
@@ -96311,72 +96447,72 @@
           "position": "LB",
           "description": "questionable",
           "tier": "medium"
-        },
-        {
-          "player": "Deebo Samuel Sr.",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Samuel (shoulder) was listed as a limited participant on Monday's practice estimate, Matt Maiocco of NBC Sports Bay Area reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Mike Evans",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Evans (Achilles) was deemed a non-participant on Monday's practice estimate, Matt Maiocco of NBC Sports Bay Area reports.",
-          "tier": "high"
-        },
-        {
-          "player": "De'Zhaun Stribling",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports.",
-          "tier": "high"
         }
       ],
       "Seattle Seahawks": [
         {
-          "player": "Ty Okada",
-          "playerId": "",
-          "status": "doubtful",
-          "position": "S",
-          "description": "Seahawks head coach Mike Macdonald said Monday that there is a chance Okada (knee) can return this season, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",
-          "tier": "medium"
-        },
-        {
           "player": "Abraham Lucas",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "OT",
-          "description": "out",
+          "description": "Lucas (ankle) was estimated as limited on Monday's practice report, John Boyle of the Seahawks' official site reports.",
           "tier": "medium"
         },
         {
-          "player": "Nehemiah Pritchett",
+          "player": "Jarran Reed",
           "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "out",
-          "tier": "high"
+          "status": "questionable",
+          "position": "DT",
+          "description": "Reed (toe) was a limited participant in Tuesday's walkthrough practice, John Boyle of the Seahawks' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "DeMarcus Lawrence",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Lawrence (shoulder) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports.",
+          "tier": "medium"
         },
         {
           "player": "Irv Charles",
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "Charles (concussion) has been ruled out for the remainder of Sunday's game against the Giants, Corbin K. Smith of EmeraldCitySpectrum.com reports.",
+          "description": "Charles (concussion) was estimated as a limited practice participant on Tuesday's injury report, John Boyle of the Seahawks' official site reports.",
           "tier": "high"
         },
         {
-          "player": "Jarran Reed",
+          "player": "Quenton Nelson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "G",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
+          "player": "Rashid Shaheed",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Shaheed (ankle) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Ty Okada",
           "playerId": "",
           "status": "out",
-          "position": "DT",
-          "description": "Reed (toe) is inactive for Sunday's game against the Giants.",
+          "position": "S",
+          "description": "Head coach Mike Macdonald said Tuesday that Okada (knee) is out for Saturday's game versus the Eagles, but the Seahawks don't plan to place him on injured reserve in hopes he can return before the regular season ends, Brady Henderson of ESPN.com reports.",
           "tier": "medium"
+        },
+        {
+          "player": "Nehemiah Pritchett",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
         },
         {
           "player": "Anthony Bradford",
@@ -96397,36 +96533,44 @@
       ],
       "Tampa Bay Buccaneers": [
         {
+          "player": "Bucky Irving",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Irving \"is not expected to be in the Buccaneers facility Wednesday as he deals with an ankle injury\" sustained in Sunday's victory over the Ravens, Adam Schefter of ESPN reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Antoine Winfield Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "S",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Justin Skule",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Chris Godwin Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
           "player": "Alex Anzalone",
           "playerId": "",
           "status": "questionable",
           "position": "LB",
           "description": "Todd Bowles said Monday that Anzalone (undisclosed) is sore, but the team will know more about his injury as the week progresses, Brianna Dix of the Buccaneers' official site reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Antoine Winfield Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "S",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Justin Skule",
-          "playerId": "",
-          "status": "out",
-          "position": "OT",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
-          "player": "Chris Godwin Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Head coach Todd Bowles said that Godwin (shoulder) was \"close\" to playing in Sunday's 33-32 win over the Ravens, and the wideout is expected to be ready to return to action Week 15 versus the Saints, Scott Smith of the Buccaneers' official site reports.",
-          "tier": "high"
         },
         {
           "player": "Kenny Gainwell",
@@ -96439,6 +96583,30 @@
       ],
       "Tennessee Titans": [
         {
+          "player": "Truman Jones",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Dorian Mausi",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Dan Moore Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
           "player": "Tony Adams",
           "playerId": "",
           "status": "questionable",
@@ -96447,35 +96615,11 @@
           "tier": "medium"
         },
         {
-          "player": "Truman Jones",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "out",
-          "tier": "high"
-        },
-        {
-          "player": "Dan Moore Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "OT",
-          "description": "out",
-          "tier": "medium"
-        },
-        {
           "player": "JC Latham",
           "playerId": "",
           "status": "questionable",
           "position": "OT",
           "description": "Latham (shoulder) has been ruled out for the remainder of Sunday's game against the Lions.",
-          "tier": "medium"
-        },
-        {
-          "player": "Dorian Mausi",
-          "playerId": "",
-          "status": "out",
-          "position": "LB",
-          "description": "Mausi (illness) is inactive for Sunday's game against the Lions.",
           "tier": "medium"
         },
         {
@@ -96489,6 +96633,22 @@
       ],
       "Washington Commanders": [
         {
+          "player": "Antonio Williams",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Charles Omenihu",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
           "player": "Sam Cosmi",
           "playerId": "",
           "status": "questionable",
@@ -96497,27 +96657,11 @@
           "tier": "low"
         },
         {
-          "player": "Antonio Williams",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Head coach Dan Quinn said Monday that he's been encouraged by how Williams (knee) has recovered from his meniscus procedure, and the Commanders expect to have a better understanding of the wideout's Week 15 status Wednesday, Zach Selby of the team's official site reports.",
-          "tier": "high"
-        },
-        {
           "player": "Dyami Brown",
           "playerId": "",
           "status": "out",
           "position": "WR",
           "description": "Head coach Dan Quinn said that Brown (knee) has been ruled out for Sunday's game against the Falcons, but the Commanders haven't yet decided if he'll require a stint on injured reserve, Zach Selby of the team's official site reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Charles Omenihu",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "out",
           "tier": "high"
         },
         {
