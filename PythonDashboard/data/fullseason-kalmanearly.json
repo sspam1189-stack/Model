@@ -34510,47 +34510,47 @@
           "total": 224.5,
           "startTimeUTC": "2026-12-18T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 265,
-          "home_ml": -330,
-          "over_ml": -112,
-          "under_ml": -108,
+          "away_ml": 260,
+          "home_ml": -320,
+          "over_ml": -108,
+          "under_ml": -112,
           "spread_price_away": -118,
           "spread_price_home": -104,
-          "aS": 114.1,
-          "hS": 108.5,
-          "pT": 222.6,
-          "margin": -14.1,
-          "sDiff": 14.1,
+          "aS": 113.9,
+          "hS": 108.6,
+          "pT": 222.5,
+          "margin": -13.8,
+          "sDiff": 13.8,
           "tDiff": -3.0,
           "sPick": "Dallas Mavericks +8.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Kyrie Irving (out/star), P.J. Washington (out/bench) | Home: Jaylen Brown (out/star), Dean Wade (out/bench)",
-          "pHomeCover": 0.1884,
-          "pAwayCover": 0.8115,
+          "pHomeCover": 0.1935,
+          "pAwayCover": 0.8064,
           "pOver": 0.4288,
           "pUnder": 0.5711,
-          "pCover": 0.8115,
+          "pCover": 0.8064,
           "pOU": null,
           "minGP": 25.0,
           "pCal": 0.521,
           "marginVar": 254.7,
           "marginStd": 16.0,
           "_features": {
-            "dTS": -0.01947500000000002,
-            "dTO": -0.28312500000000007,
-            "dORR": -0.05460000000000004,
-            "dDEF": 0.15499999999998693,
+            "dTS": -0.018950000000000022,
+            "dTO": -0.13260000000000005,
+            "dORR": -0.05677500000000002,
+            "dDEF": 0.14000000000000057,
             "avgPace": 98.68850624999999
           },
           "_marginFeatures": {
-            "dTS": -0.0192,
-            "dTO": 0.2794,
-            "dORR": -0.0539,
-            "dDEF": 0.153,
+            "dTS": -0.0187,
+            "dTO": 0.1309,
+            "dORR": -0.056,
+            "dDEF": 0.1382,
             "hca": 1.0,
-            "_baseline": -1.8977,
+            "_baseline": -1.6251,
             "_pace": 0.9869
           },
           "kalmanAdj": {
@@ -34563,9 +34563,9 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 0.15,
+            "homeMargin": 0.44,
             "strength": 0.5,
-            "home": "lineup +0.2 pts (out: Jaylen Brown, Ariel Hukporti, Dean Wade)",
+            "home": "lineup +0.8 pts (out: Jaylen Brown, Jabari Walker, Ariel Hukporti, Dean Wade)",
             "away": "lineup -0.1 pts (out: Kyrie Irving, P.J. Washington, Dereck Lively II, Sergio de Larrea)"
           },
           "_adjDeltas": {
@@ -34577,11 +34577,11 @@
               "ORR": 0.0034
             },
             "home": {
-              "OFF": -0.6,
-              "DEF": 0.37,
-              "TS": 0.0009,
-              "TO": 0.318,
-              "ORR": -0.0022
+              "OFF": -0.61,
+              "DEF": 0.39,
+              "TS": 0.0016,
+              "TO": 0.5187,
+              "ORR": -0.005
             }
           },
           "stakeUnits": 2,
@@ -34764,7 +34764,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         56-65-0   (46.3%)   [graded 121]\n  Elite:       56-65-0   (46.3%)   [graded 121]\n\nFAV/DOG (Spread)\n  Favorites:   23-36-0   (39.0%)   [graded 59]\n  Underdogs:   33-29-0   (53.2%)   [graded 62]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/17/2026, 03:32:25 PM"
+      "ranAt": "12/17/2026, 04:47:08 PM"
     }
   ],
   "weights": {
