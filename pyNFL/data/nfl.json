@@ -88137,7 +88137,7 @@
       "weekKey": "2026_W15",
       "season": 2026,
       "week": 15,
-      "date": "20261216",
+      "date": "20261217",
       "dateDisplay": "2026 Week 15",
       "burnIn": false,
       "weightsUsed": {
@@ -88217,16 +88217,16 @@
         {
           "home": "LAC",
           "away": "SF",
-          "line": 10.5,
+          "line": 9.5,
           "total": 50.5,
           "hS": 18.6,
           "aS": 29.2,
           "pT": 47.8,
           "projSpread": 10.5,
-          "margin": 0.0,
-          "sDiff": 0.0,
+          "margin": -1.0,
+          "sDiff": 1.0,
           "tDiff": -2.7,
-          "sPick": "Los Angeles Chargers +10.5",
+          "sPick": "Los Angeles Chargers +9.5",
           "sConf": "pick",
           "oPick": "PASS",
           "oConf": "low",
@@ -88235,9 +88235,9 @@
           "pAwayCover": 0.482,
           "pOver": 0.509,
           "pUnder": 0.491,
-          "pCover": 0.528,
+          "pCover": 0.529,
           "pOU": null,
-          "pHomeCoverRaw": 0.5,
+          "pHomeCoverRaw": 0.471,
           "pOverRaw": 0.433,
           "probCalibrated": true,
           "marginVar": 165.7,
@@ -88249,8 +88249,9 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": null,
-          "situationalSpreadPick": "follow_spread_move",
+          "situationalSpreadPick": "home_dog_7_10",
           "systemsFired": [
+            "home_dog_7_10",
             "follow_spread_move"
           ],
           "systemsConflict": [],
@@ -88299,13 +88300,13 @@
           "away": "SEA",
           "line": 11.5,
           "total": 39.5,
-          "hS": 18.5,
-          "aS": 26.1,
-          "pT": 44.6,
+          "hS": 18.2,
+          "aS": 25.8,
+          "pT": 44.0,
           "projSpread": 7.6,
           "margin": 3.9,
           "sDiff": 3.9,
-          "tDiff": 5.1,
+          "tDiff": 4.5,
           "sPick": "Seattle Seahawks -11.5",
           "sConf": "pick",
           "oPick": "OVER",
@@ -88313,12 +88314,12 @@
           "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.535,
-          "pUnder": 0.465,
+          "pOver": 0.532,
+          "pUnder": 0.468,
           "pCover": 0.528,
           "pOU": 0.54,
           "pHomeCoverRaw": 0.604,
-          "pOverRaw": 0.624,
+          "pOverRaw": 0.61,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88380,14 +88381,14 @@
           "home": "PIT",
           "away": "BAL",
           "line": -2.5,
-          "total": 38.5,
+          "total": 39.5,
           "hS": 23.6,
           "aS": 19.6,
-          "pT": 43.1,
+          "pT": 43.3,
           "projSpread": -4.0,
           "margin": 1.5,
           "sDiff": 1.5,
-          "tDiff": 4.6,
+          "tDiff": 3.8,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -88400,7 +88401,7 @@
           "pCover": null,
           "pOU": null,
           "pHomeCoverRaw": 0.544,
-          "pOverRaw": 0.613,
+          "pOverRaw": 0.594,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88458,14 +88459,14 @@
           "home": "HOU",
           "away": "JAX",
           "line": -3.5,
-          "total": 42.5,
+          "total": 41.5,
           "hS": 21.4,
           "aS": 23.9,
           "pT": 45.3,
           "projSpread": 2.5,
           "margin": -6.0,
           "sDiff": 6.0,
-          "tDiff": 2.8,
+          "tDiff": 3.8,
           "sPick": "Houston Texans -3.5",
           "sConf": "pick",
           "oPick": "PASS",
@@ -88473,12 +88474,12 @@
           "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.528,
-          "pUnder": 0.472,
+          "pOver": 0.532,
+          "pUnder": 0.468,
           "pCover": 0.528,
           "pOU": null,
           "pHomeCoverRaw": 0.344,
-          "pOverRaw": 0.569,
+          "pOverRaw": 0.594,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88539,13 +88540,13 @@
           "away": "CIN",
           "line": 3.5,
           "total": 55.5,
-          "hS": 25.2,
-          "aS": 24.6,
-          "pT": 49.7,
+          "hS": 25.1,
+          "aS": 24.5,
+          "pT": 49.6,
           "projSpread": -0.6,
           "margin": 4.1,
           "sDiff": 4.1,
-          "tDiff": -5.8,
+          "tDiff": -5.9,
           "sPick": "Carolina Panthers +3.5",
           "sConf": "pick",
           "oPick": "UNDER",
@@ -88558,7 +88559,7 @@
           "pCover": 0.518,
           "pOU": 0.503,
           "pHomeCoverRaw": 0.609,
-          "pOverRaw": 0.359,
+          "pOverRaw": 0.357,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88615,28 +88616,28 @@
         {
           "home": "TEN",
           "away": "IND",
-          "line": -1.5,
+          "line": 1.5,
           "total": 47.5,
-          "hS": 23.8,
-          "aS": 22.7,
-          "pT": 46.5,
+          "hS": 23.6,
+          "aS": 22.4,
+          "pT": 46.0,
           "projSpread": -1.1,
-          "margin": -0.4,
-          "sDiff": 0.4,
-          "tDiff": -1.0,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": 2.6,
+          "sDiff": 2.6,
+          "tDiff": -1.5,
+          "sPick": "Indianapolis Colts -1.5",
+          "sConf": "pick",
           "oPick": "PASS",
           "oConf": "low",
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.512,
-          "pUnder": 0.488,
-          "pCover": null,
+          "pOver": 0.51,
+          "pUnder": 0.49,
+          "pCover": 0.528,
           "pOU": null,
-          "pHomeCoverRaw": 0.488,
-          "pOverRaw": 0.475,
+          "pHomeCoverRaw": 0.57,
+          "pOverRaw": 0.463,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88647,8 +88648,10 @@
           "backupQBHome": false,
           "backupQBAway": false,
           "situationalPick": null,
-          "situationalSpreadPick": null,
-          "systemsFired": [],
+          "situationalSpreadPick": "follow_spread_move",
+          "systemsFired": [
+            "follow_spread_move"
+          ],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
@@ -88693,15 +88696,15 @@
         {
           "home": "BUF",
           "away": "CHI",
-          "line": -2.5,
+          "line": -3.0,
           "total": 56.5,
-          "hS": 25.6,
-          "aS": 20.8,
-          "pT": 46.4,
+          "hS": 25.4,
+          "aS": 20.6,
+          "pT": 46.0,
           "projSpread": -4.8,
-          "margin": 2.3,
-          "sDiff": 2.3,
-          "tDiff": -10.1,
+          "margin": 1.8,
+          "sDiff": 1.8,
+          "tDiff": -10.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "UNDER",
@@ -88709,12 +88712,12 @@
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.487,
-          "pUnder": 0.513,
+          "pOver": 0.484,
+          "pUnder": 0.516,
           "pCover": null,
-          "pOU": 0.513,
-          "pHomeCoverRaw": 0.562,
-          "pOverRaw": 0.268,
+          "pOU": 0.516,
+          "pHomeCoverRaw": 0.549,
+          "pOverRaw": 0.261,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88851,13 +88854,13 @@
           "away": "NO",
           "line": -6.5,
           "total": 42.5,
-          "hS": 29.3,
-          "aS": 19.7,
-          "pT": 49.0,
+          "hS": 29.4,
+          "aS": 19.8,
+          "pT": 49.1,
           "projSpread": -9.6,
           "margin": 3.1,
           "sDiff": 3.1,
-          "tDiff": 6.5,
+          "tDiff": 6.6,
           "sPick": "Tampa Bay Buccaneers -6.5",
           "sConf": "pick",
           "oPick": "OVER",
@@ -88870,7 +88873,7 @@
           "pCover": 0.518,
           "pOU": 0.538,
           "pHomeCoverRaw": 0.583,
-          "pOverRaw": 0.656,
+          "pOverRaw": 0.659,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88929,26 +88932,26 @@
           "away": "ATL",
           "line": -5.5,
           "total": 41.5,
-          "hS": 27.2,
-          "aS": 20.2,
-          "pT": 47.4,
-          "projSpread": -7.1,
-          "margin": 1.6,
-          "sDiff": 1.6,
-          "tDiff": 5.9,
+          "hS": 24.6,
+          "aS": 20.5,
+          "pT": 45.1,
+          "projSpread": -4.1,
+          "margin": -1.4,
+          "sDiff": 1.4,
+          "tDiff": 3.6,
           "sPick": "PASS",
           "sConf": "low",
-          "oPick": "OVER",
-          "oConf": "pick",
+          "oPick": "PASS",
+          "oConf": "low",
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.536,
-          "pUnder": 0.464,
+          "pOver": 0.531,
+          "pUnder": 0.469,
           "pCover": null,
-          "pOU": 0.536,
-          "pHomeCoverRaw": 0.543,
-          "pOverRaw": 0.643,
+          "pOU": null,
+          "pHomeCoverRaw": 0.459,
+          "pOverRaw": 0.589,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -88957,14 +88960,14 @@
           "injuryDeltaHome": 0.0,
           "injuryDeltaAway": 0.0,
           "backupQBHome": false,
-          "backupQBAway": true,
+          "backupQBAway": false,
           "situationalPick": null,
           "situationalSpreadPick": null,
           "systemsFired": [],
           "systemsConflict": [],
           "systemsOverruled": [],
           "engine": "v2",
-          "_v2RawMargin": 4.87,
+          "_v2RawMargin": 1.87,
           "_v2RawTotal": 39.13,
           "_v2MarginSource": "ratings",
           "_marginFeatures": {
@@ -89007,13 +89010,13 @@
           "away": "MIA",
           "line": -13.5,
           "total": 42.5,
-          "hS": 29.3,
-          "aS": 18.0,
-          "pT": 47.3,
+          "hS": 29.6,
+          "aS": 18.2,
+          "pT": 47.8,
           "projSpread": -11.3,
           "margin": -2.2,
           "sDiff": 2.2,
-          "tDiff": 4.8,
+          "tDiff": 5.3,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "OVER",
@@ -89021,12 +89024,12 @@
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.532,
-          "pUnder": 0.468,
+          "pOver": 0.535,
+          "pUnder": 0.465,
           "pCover": null,
           "pOU": 0.54,
           "pHomeCoverRaw": 0.441,
-          "pOverRaw": 0.617,
+          "pOverRaw": 0.629,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89086,15 +89089,15 @@
         {
           "home": "NYG",
           "away": "CLE",
-          "line": -2.5,
+          "line": -3.0,
           "total": 41.5,
-          "hS": 23.2,
+          "hS": 23.1,
           "aS": 22.2,
-          "pT": 45.4,
+          "pT": 45.3,
           "projSpread": -0.9,
-          "margin": -1.6,
-          "sDiff": 1.6,
-          "tDiff": 3.9,
+          "margin": -2.1,
+          "sDiff": 2.1,
+          "tDiff": 3.8,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
@@ -89106,8 +89109,8 @@
           "pUnder": 0.468,
           "pCover": null,
           "pOU": null,
-          "pHomeCoverRaw": 0.457,
-          "pOverRaw": 0.596,
+          "pHomeCoverRaw": 0.443,
+          "pOverRaw": 0.594,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89164,28 +89167,28 @@
         {
           "home": "ARI",
           "away": "NYJ",
-          "line": 4.5,
-          "total": 43.5,
+          "line": 5.5,
+          "total": 42.5,
           "hS": 22.7,
           "aS": 24.0,
           "pT": 46.6,
           "projSpread": 1.3,
-          "margin": 3.2,
-          "sDiff": 3.2,
-          "tDiff": 3.1,
-          "sPick": "New York Jets -4.5",
+          "margin": 4.2,
+          "sDiff": 4.2,
+          "tDiff": 4.1,
+          "sPick": "New York Jets -5.5",
           "sConf": "pick",
           "oPick": "PASS",
           "oConf": "low",
           "confidenceTier": "pick",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.528,
-          "pUnder": 0.472,
+          "pOver": 0.532,
+          "pUnder": 0.468,
           "pCover": 0.528,
           "pOU": null,
-          "pHomeCoverRaw": 0.586,
-          "pOverRaw": 0.577,
+          "pHomeCoverRaw": 0.612,
+          "pOverRaw": 0.601,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89404,14 +89407,14 @@
           "home": "KC",
           "away": "NE",
           "line": -10.5,
-          "total": 38.5,
-          "hS": 27.9,
-          "aS": 16.8,
-          "pT": 44.7,
+          "total": 37.5,
+          "hS": 27.8,
+          "aS": 16.6,
+          "pT": 44.4,
           "projSpread": -11.1,
           "margin": 0.6,
           "sDiff": 0.6,
-          "tDiff": 6.2,
+          "tDiff": 6.9,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "OVER",
@@ -89419,12 +89422,12 @@
           "confidenceTier": "low",
           "pHomeCover": 0.518,
           "pAwayCover": 0.482,
-          "pOver": 0.538,
-          "pUnder": 0.462,
+          "pOver": 0.539,
+          "pUnder": 0.461,
           "pCover": null,
-          "pOU": 0.538,
+          "pOU": 0.539,
           "pHomeCoverRaw": 0.518,
-          "pOverRaw": 0.65,
+          "pOverRaw": 0.665,
           "probCalibrated": true,
           "marginVar": 165.7,
           "marginStd": 12.9,
@@ -89480,7 +89483,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\n  SPREAD:   197-182-7  (52.0%)  -3.2u\n  TOTAL:    191-140-3  (57.7%)  +37.0u",
-      "ranAt": "12/16/2026, 09:02:02 AM"
+      "ranAt": "12/17/2026, 05:01:45 PM"
     }
   ],
   "meta": {
@@ -94448,7 +94451,7 @@
         "away": "Houston Texans",
         "home": "Philadelphia Eagles",
         "line": 6.5,
-        "total": 41.5,
+        "total": 40.5,
         "commenceTimeIso": "2026-12-25T01:15:00.000Z",
         "_book": "FanDuel"
       },
@@ -94479,7 +94482,7 @@
       {
         "away": "San Francisco 49ers",
         "home": "Los Angeles Chargers",
-        "line": 10.5,
+        "line": 9.5,
         "total": 50.5,
         "commenceTimeIso": "2026-12-18T01:16:00.000Z",
         "_book": "FanDuel",
@@ -94510,10 +94513,10 @@
         "_homeAbbr": "PHI",
         "_awayAbbr": "SEA",
         "_weatherAdj": {
-          "total_adj": 1.2,
+          "total_adj": 0.6,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "calm 3.1mph"
+          "weather_note": "clear"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94528,13 +94531,13 @@
         "away": "Baltimore Ravens",
         "home": "Pittsburgh Steelers",
         "line": -2.5,
-        "total": 38.5,
+        "total": 39.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "PIT",
         "_awayAbbr": "BAL",
         "_weatherAdj": {
-          "total_adj": -0.2,
+          "total_adj": -0.0,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94552,7 +94555,7 @@
         "away": "Jacksonville Jaguars",
         "home": "Houston Texans",
         "line": -3.5,
-        "total": 42.5,
+        "total": 41.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "HOU",
@@ -94582,7 +94585,7 @@
         "_homeAbbr": "CAR",
         "_awayAbbr": "CIN",
         "_weatherAdj": {
-          "total_adj": 0.7,
+          "total_adj": 0.6,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94599,14 +94602,14 @@
       {
         "away": "Indianapolis Colts",
         "home": "Tennessee Titans",
-        "line": -1.5,
+        "line": 1.5,
         "total": 47.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "TEN",
         "_awayAbbr": "IND",
         "_weatherAdj": {
-          "total_adj": 0.5,
+          "total_adj": 0.0,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94623,14 +94626,14 @@
       {
         "away": "Chicago Bears",
         "home": "Buffalo Bills",
-        "line": -2.5,
+        "line": -3.0,
         "total": 56.5,
         "commenceTimeIso": "2026-12-20T01:21:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "BUF",
         "_awayAbbr": "CHI",
         "_weatherAdj": {
-          "total_adj": -0.3,
+          "total_adj": -0.7,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94678,7 +94681,7 @@
         "_homeAbbr": "TB",
         "_awayAbbr": "NO",
         "_weatherAdj": {
-          "total_adj": 0.3,
+          "total_adj": 0.4,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94702,7 +94705,7 @@
         "_homeAbbr": "WAS",
         "_awayAbbr": "ATL",
         "_weatherAdj": {
-          "total_adj": 0.2,
+          "total_adj": 0.4,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94726,7 +94729,7 @@
         "_homeAbbr": "GB",
         "_awayAbbr": "MIA",
         "_weatherAdj": {
-          "total_adj": -0.4,
+          "total_adj": 0.1,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94743,14 +94746,14 @@
       {
         "away": "Cleveland Browns",
         "home": "New York Giants",
-        "line": -2.5,
+        "line": -3.0,
         "total": 41.5,
         "commenceTimeIso": "2026-12-20T18:01:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "NYG",
         "_awayAbbr": "CLE",
         "_weatherAdj": {
-          "total_adj": -0.1,
+          "total_adj": -0.2,
           "spread_adj": 0.0,
           "is_dome": false,
           "weather_note": "clear"
@@ -94767,8 +94770,8 @@
       {
         "away": "New York Jets",
         "home": "Arizona Cardinals",
-        "line": 4.5,
-        "total": 43.5,
+        "line": 5.5,
+        "total": 42.5,
         "commenceTimeIso": "2026-12-20T21:06:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "ARI",
@@ -94840,16 +94843,16 @@
         "away": "New England Patriots",
         "home": "Kansas City Chiefs",
         "line": -10.5,
-        "total": 38.5,
+        "total": 37.5,
         "commenceTimeIso": "2026-12-22T01:16:00.000Z",
         "_book": "FanDuel",
         "_homeAbbr": "KC",
         "_awayAbbr": "NE",
         "_weatherAdj": {
-          "total_adj": -2.4,
+          "total_adj": -2.7,
           "spread_adj": 0.0,
           "is_dome": false,
-          "weather_note": "heavy wind 21.0mph"
+          "weather_note": "heavy wind 22.6mph"
         },
         "_restAdj": {
           "home_rest_adj": 0.0,
@@ -94904,7 +94907,7 @@
         "away": "Tennessee Titans",
         "home": "Las Vegas Raiders",
         "line": -2.5,
-        "total": 48.5,
+        "total": 49.5,
         "commenceTimeIso": "2026-12-27T21:05:00.000Z",
         "_book": "FanDuel"
       },
@@ -95037,11 +95040,11 @@
     "report": {
       "Arizona Cardinals": [
         {
-          "player": "Cody Simon",
+          "player": "Jeremiyah Love",
           "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "questionable",
+          "status": "out",
+          "position": "RB",
+          "description": "Love (ankle) is practicing Thursday for a second straight day, according to Bo Brack of GoPHNX.com.",
           "tier": "medium"
         },
         {
@@ -95049,6 +95052,22 @@
           "playerId": "",
           "status": "questionable",
           "position": "RB",
+          "description": "Knight (back) was limited at practice Wednesday, Darren Urban of the Cardinals' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Carson Beck",
+          "playerId": "",
+          "status": "questionable",
+          "position": "QB",
+          "description": "Head coach Mike LaFleur said Wednesday that Beck (back) is slated to serve as the backup to starting quarterback Kedon Slovis in Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports.",
+          "tier": "elite"
+        },
+        {
+          "player": "Cody Simon",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
           "description": "questionable",
           "tier": "medium"
         },
@@ -95075,32 +95094,104 @@
           "position": "G",
           "description": "questionable",
           "tier": "low"
-        },
-        {
-          "player": "Carson Beck",
-          "playerId": "",
-          "status": "questionable",
-          "position": "QB",
-          "description": "questionable",
-          "tier": "elite"
-        },
-        {
-          "player": "Jeremiyah Love",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Head coach Mike LaFleur said Monday that Love is \"looking good\" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",
-          "tier": "medium"
         }
       ],
       "Atlanta Falcons": [
         {
-          "player": "Cameron Williams",
+          "player": "C.J. Henderson",
           "playerId": "",
           "status": "questionable",
-          "position": "OL",
+          "position": "CB",
+          "description": "Henderson (knee) was limited in practice Thrusday.",
+          "tier": "high"
+        },
+        {
+          "player": "Kendal Daniels",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Daniels (Achilles) was a limited participant in Thursday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Zachariah Branch",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Branch (hamstring) was limited in Thursday's practice.",
+          "tier": "high"
+        },
+        {
+          "player": "Brian Robinson Jr.",
+          "playerId": "",
+          "status": "out",
+          "position": "RB",
+          "description": "Robinson (hamstring) remained limited in Thursday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Josh Woods",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
           "description": "questionable",
-          "tier": "low"
+          "tier": "medium"
+        },
+        {
+          "player": "Cameron Thomas",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "DeMarcco Hellams",
+          "playerId": "",
+          "status": "questionable",
+          "position": "S",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Zach Harrison",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Sydney Brown",
+          "playerId": "",
+          "status": "questionable",
+          "position": "S",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Kyle Pitts Sr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Atlanta listed Pitts (foot) as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Gervon Dexter Sr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Brandon Dorlus",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
         },
         {
           "player": "LaCale London",
@@ -95125,47 +95216,39 @@
           "position": "CB",
           "description": "questionable",
           "tier": "high"
-        },
-        {
-          "player": "Michael Penix Jr.",
-          "playerId": "",
-          "status": "out",
-          "position": "QB",
-          "description": "Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports.",
-          "tier": "elite"
         }
       ],
       "Baltimore Ravens": [
         {
-          "player": "Lamar Jackson",
-          "playerId": "",
-          "status": "out",
-          "position": "QB",
-          "description": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
-          "tier": "elite"
-        },
-        {
-          "player": "Olaivavega Ioane",
+          "player": "Nnamdi Madubuike",
           "playerId": "",
           "status": "questionable",
-          "position": "G",
-          "description": "questionable",
-          "tier": "low"
-        },
-        {
-          "player": "Trey Hendrickson",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "questionable",
+          "position": "DT",
+          "description": "Madubuike (hamstring) was downgraded to DNP at Thursday's practice, Jonas Shaffer of TheBaltimoreBanner.com reports.",
           "tier": "medium"
         },
         {
-          "player": "Rashod Bateman",
+          "player": "Mike Green",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Green (foot) did not practice Thursday, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Zay Flowers",
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "questionable",
+          "description": "The Ravens listed Flowers (foot) as a limited participant in Thursday's practice.",
+          "tier": "high"
+        },
+        {
+          "player": "Devontez Walker",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Walker (knee) did not practice Thursday, Jeff Zrebiec of The Athletic reports.",
           "tier": "high"
         },
         {
@@ -95173,8 +95256,32 @@
           "playerId": "",
           "status": "questionable",
           "position": "CB",
-          "description": "Wiggins sustained a concussion in the Ravens' 33-32 loss to the Buccaneers on Sunday, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+          "description": "Wiggins (concussion) did not participate in Wednesday's practice.",
           "tier": "high"
+        },
+        {
+          "player": "Trey Hendrickson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Hendrickson (elbow) did not participate in Wednesday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Tyler Loop",
+          "playerId": "",
+          "status": "out",
+          "position": "PK",
+          "description": "Loop (groin) is ramping up in practice, but a decision on his Week 15 status will not be made until later in the week, Brian Wacker of The Baltimore Sun reports.",
+          "tier": "low"
+        },
+        {
+          "player": "Lamar Jackson",
+          "playerId": "",
+          "status": "out",
+          "position": "QB",
+          "description": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
+          "tier": "elite"
         },
         {
           "player": "Keyon Martin",
@@ -95191,39 +95298,15 @@
           "position": "OT",
           "description": "Edoga sustained a knee injury during Sunday's game against the Buccaneers.",
           "tier": "medium"
-        },
-        {
-          "player": "Devontez Walker",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Walker (knee) is questionable to return to Sunday's game against the Buccaneers.",
-          "tier": "high"
-        },
-        {
-          "player": "Tyler Loop",
-          "playerId": "",
-          "status": "out",
-          "position": "PK",
-          "description": "The Ravens didn't activate Loop (groin) from injured reserve Saturday.",
-          "tier": "low"
-        },
-        {
-          "player": "Bilhal Kone",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "The Ravens designated Kone (quadriceps) to return from injured reserve Wednesday.",
-          "tier": "high"
         }
       ],
       "Buffalo Bills": [
         {
           "player": "Keleki Latu",
           "playerId": "",
-          "status": "questionable",
+          "status": "out",
           "position": "TE",
-          "description": "Latu (thumb) did not participate in Tuesday's walkthrough practice.",
+          "description": "Latu (thumb) has been ruled out for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",
           "tier": "medium"
         },
         {
@@ -95231,7 +95314,7 @@
           "playerId": "",
           "status": "questionable",
           "position": "LB",
-          "description": "Rousseau (knee) was a limited participant in Tuesday's walkthrough practice.",
+          "description": "Rousseau (knee) is questionable for Saturday's game against the Bears, Maddy Glab of the Bills' official site reports.",
           "tier": "medium"
         },
         {
@@ -95253,19 +95336,67 @@
       ],
       "Carolina Panthers": [
         {
+          "player": "Darren Waller",
+          "playerId": "",
+          "status": "doubtful",
+          "position": "TE",
+          "description": "Waller (knee) said Thursday that he's unlikely to play in Sunday's game against the Bengals, Joe Person of The Athletic reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Damien Lewis",
+          "playerId": "",
+          "status": "questionable",
+          "position": "G",
+          "description": "Lewis (ankle) remained a non-participant at Thursday's practice after sitting out Wednesday's practice, Mike Kaye of ESPN.com reports.",
+          "tier": "low"
+        },
+        {
+          "player": "Ikem Ekwonu",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "Ekwonu (knee) remained a limited participant at Thursday's practice, Mike Kaye of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Derrick Brown",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "Brown (calf) remained limited in Thursday's practice, Mike Kaye of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Xavier Legette",
+          "playerId": "",
+          "status": "out",
+          "position": "WR",
+          "description": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Jaycee Horn",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "The Panthers designated Horn (quadriceps) to return from injured reserve Wednesday, Darin Gantt of the Panthers' official site reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Feleipe Franks",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
           "player": "Devin Lloyd",
           "playerId": "",
           "status": "out",
           "position": "LB",
           "description": "Lloyd was diagnosed Monday with a Grade 2 adductor strain that is expected to keep the linebacker sidelined for about two weeks, Ian Rapoport of NFL Network reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Darren Waller",
-          "playerId": "",
-          "status": "questionable",
-          "position": "TE",
-          "description": "questionable",
           "tier": "medium"
         },
         {
@@ -95275,31 +95406,31 @@
           "position": "LB",
           "description": "questionable",
           "tier": "medium"
-        },
-        {
-          "player": "Jaycee Horn",
-          "playerId": "",
-          "status": "out",
-          "position": "CB",
-          "description": "Panthers coach Dave Canales said Monday that Horn (quadriceps) will return to practice this week, Mike Kaye of ESPN.com reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Ikem Ekwonu",
-          "playerId": "",
-          "status": "out",
-          "position": "OT",
-          "description": "The Panthers didn't activate Ekwonu (knee) from the reserve/PUP list Saturday, per the NFL's transaction log.",
-          "tier": "medium"
         }
       ],
       "Chicago Bears": [
         {
-          "player": "Cole Kmet",
+          "player": "Coby Bryant",
           "playerId": "",
           "status": "out",
-          "position": "TE",
-          "description": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",
+          "position": "S",
+          "description": "Bryant (knee) is listed as questionable for Saturday's game against the Bills.",
+          "tier": "medium"
+        },
+        {
+          "player": "Cam Lewis",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "Lewis (ankle) has been ruled out for Saturday's game against the Bills.",
+          "tier": "high"
+        },
+        {
+          "player": "Ozzy Trapilo",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "Trapilo (foot) has been ruled out for Saturday night's game against the Bills.",
           "tier": "medium"
         },
         {
@@ -95307,15 +95438,15 @@
           "playerId": "",
           "status": "out",
           "position": "TE",
-          "description": "Large (abdomen) was estimated to be a full participant at the Bears' walkthrough practice Tuesday.",
+          "description": "Large (abdomen) is listed as questionable for Saturday's game against the Bills.",
           "tier": "medium"
         },
         {
           "player": "Clark Phillips III",
           "playerId": "",
-          "status": "questionable",
+          "status": "out",
           "position": "CB",
-          "description": "Phillips (knee) did not participate in Tuesday's walkthrough practice.",
+          "description": "Phillips (knee) has been ruled out for Saturday night's game against the Bills.",
           "tier": "high"
         },
         {
@@ -95323,15 +95454,15 @@
           "playerId": "",
           "status": "questionable",
           "position": "DE",
-          "description": "Booker (oblique) was estimated as a DNP on Tuesday's injury report.",
+          "description": "Bears head coach Ben Johnson said Thursday that Booker (oblique) will be listed as questionable and is expected to be a game-time decision for Saturday's matchup with the Bills, Courtney Cronin of ESPN.com reports.",
           "tier": "high"
         },
         {
-          "player": "Ozzy Trapilo",
+          "player": "Cole Kmet",
           "playerId": "",
-          "status": "questionable",
-          "position": "OT",
-          "description": "questionable",
+          "status": "out",
+          "position": "TE",
+          "description": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",
           "tier": "medium"
         },
         {
@@ -95357,23 +95488,57 @@
           "position": "TE",
           "description": "Bears head coach Ben Johnson said Tuesday that Loveland (knee) won't practice this week, Courtney Cronin of ESPN.com reports.",
           "tier": "medium"
+        }
+      ],
+      "Cincinnati Bengals": [
+        {
+          "player": "Samaje Perine",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Perine (hip) was listed as a limited participant at practice Thursday, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+          "tier": "medium"
         },
         {
-          "player": "Cam Lewis",
+          "player": "Joe Burrow",
           "playerId": "",
-          "status": "doubtful",
-          "position": "CB",
-          "description": "Lewis is considered week-to-week with a high-ankle sprain, Jeremy Fowler of ESPN.com reports.",
-          "tier": "high"
+          "status": "questionable",
+          "position": "QB",
+          "description": "Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports.",
+          "tier": "elite"
+        },
+        {
+          "player": "Oren Burks",
+          "playerId": "",
+          "status": "out",
+          "position": "LB",
+          "description": "The Bengals designated Burks (groin) to return from injured reserve Wednesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "B.J. Hill",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
         }
       ],
       "Cleveland Browns": [
         {
-          "player": "Quinshon Judkins",
+          "player": "Mike Hall Jr.",
           "playerId": "",
           "status": "questionable",
-          "position": "RB",
+          "position": "DT",
           "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Harold Fannin Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Fannin (groin) was a limited participant in Thursday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports.",
           "tier": "medium"
         },
         {
@@ -95381,17 +95546,57 @@
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "Boston (concussion) has been ruled out for the remainder of Sunday's game against the Falcons, Kelsey Russo of The Athletic reports.",
+          "description": "Boston (concussion/quad) remained a non-participant in practice Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports.",
           "tier": "high"
+        },
+        {
+          "player": "Quinshon Judkins",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Judkins (concussion) isn't participating in Thursday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Tytus Howard",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Elgton Jenkins",
+          "playerId": "",
+          "status": "questionable",
+          "position": "C",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Maliek Collins",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
         }
       ],
       "Dallas Cowboys": [
+        {
+          "player": "Jake Ferguson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Ferguson (knee/ankle) was a limited practice participant Thursday, Tommy Yarrish of the Cowboys' official site reports.",
+          "tier": "medium"
+        },
         {
           "player": "KaVontae Turpin",
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "questionable",
+          "description": "Turpin (toe) did not participate at the Cowboys' practice Wednesday, Tommy Yarrish of the team's official site reports.",
           "tier": "high"
         },
         {
@@ -95400,38 +95605,6 @@
           "status": "questionable",
           "position": "WR",
           "description": "questionable",
-          "tier": "high"
-        },
-        {
-          "player": "Jake Ferguson",
-          "playerId": "",
-          "status": "questionable",
-          "position": "TE",
-          "description": "questionable",
-          "tier": "medium"
-        },
-        {
-          "player": "Otito Ogbonnia",
-          "playerId": "",
-          "status": "questionable",
-          "position": "DT",
-          "description": "Cowboys head coach Brian Schottenheimer said Monday that Ogbonnia (ankle) is \"fine\" after missing practice due to a travel issue, Joe Hoyt of The Dallas Morning News reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Javonte Williams",
-          "playerId": "",
-          "status": "questionable",
-          "position": "RB",
-          "description": "Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "CeeDee Lamb",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports.",
           "tier": "high"
         },
         {
@@ -95453,19 +95626,19 @@
       ],
       "Denver Broncos": [
         {
+          "player": "Jonathon Cooper",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Cooper (ankle) did not participate in Wednesday's practice.",
+          "tier": "medium"
+        },
+        {
           "player": "Taylor Rapp",
           "playerId": "",
           "status": "questionable",
           "position": "S",
           "description": "questionable",
-          "tier": "medium"
-        },
-        {
-          "player": "Jonathon Cooper",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports.",
           "tier": "medium"
         },
         {
@@ -95479,11 +95652,11 @@
       ],
       "Detroit Lions": [
         {
-          "player": "Devin Cochran",
+          "player": "Sione Vaki",
           "playerId": "",
-          "status": "out",
-          "position": "OT",
-          "description": "Head coach Dan Campbell said Tuesday that Cochran (undisclosed) will likely miss the rest of the season, Justin Rogers of DetroitFootball.net reports.",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Vaki (concussion) didn't participate in Thursday's practice.",
           "tier": "medium"
         },
         {
@@ -95491,8 +95664,48 @@
           "playerId": "",
           "status": "questionable",
           "position": "RB",
-          "description": "Lions head coach Dan Campbell said Tuesday that the \"early plan\" is for Gibbs (ankle) \"to be back this week,\"  Justin Rogers of DetroitFootball.net reports.",
+          "description": "Gibbs (ankle) practiced on a limited basis Thursday, Tim Twentyman of the Lions' official site reports.",
           "tier": "medium"
+        },
+        {
+          "player": "Isiah Pacheco",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Pacheco (ankle) was a limited participant at Thursday's practice, Justin Rogers of the Detroit Football Network reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Thomas Harper",
+          "playerId": "",
+          "status": "out",
+          "position": "S",
+          "description": "The Lions designated Harper (ankle) to return from injured reserve Wednesday, Benjamin Raven of mlive.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Giovanni Manu",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "The Lions designated Manu (knee) for return to practice from the reserve/non-football injury list Wednesday, Aaron Wilson of KPRC 2 Houston reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Devin Cochran",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "Cochran (knee) suffered a torn meniscus in Sunday's win over the Titans, Jeremy Reisman of SBnation reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "DeAndre Carter",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Carter (abdomen) was not listed on the Lions' official injury report Wednesday.",
+          "tier": "high"
         },
         {
           "player": "Ennis Rakestraw Jr.",
@@ -95519,27 +95732,11 @@
           "tier": "medium"
         },
         {
-          "player": "DeAndre Carter",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
           "player": "Blake Miller",
           "playerId": "",
           "status": "out",
           "position": "OT",
           "description": "Miller (knee) is expected to miss roughly six weeks of action, Eric Woodyard of ESPN.com reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Sione Vaki",
-          "playerId": "",
-          "status": "questionable",
-          "position": "RB",
-          "description": "Lions head coach Dan Campbell said that Vaki was cleared of a major rib injury following Sunday's 31-24 win over the Titans but has entered concussion protocol, Nolan Bianchi of The Detroit News reports.",
           "tier": "medium"
         },
         {
@@ -95560,6 +95757,46 @@
         }
       ],
       "Green Bay Packers": [
+        {
+          "player": "Josh Jacobs",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Jacobs (finger/quadricep) isn't practicing Thursday due to an illness, Weston Hodkiewicz of the Packers' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Tucker Kraft",
+          "playerId": "",
+          "status": "out",
+          "position": "TE",
+          "description": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Warren Brinson",
+          "playerId": "",
+          "status": "out",
+          "position": "DT",
+          "description": "The Packers designated Brinson (groin) for return to practice from injured reserve Wednesday, Rob Demovsky of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Lukas Van Ness",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "Van Ness (biceps/toe) was a listed as a non-participant at the Packers' walkthrough practice Wednesday.",
+          "tier": "high"
+        },
+        {
+          "player": "Micah Parsons",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "Parsons (knee) was listed as a limited participant at the Packers' walkthrough practice Wednesday.",
+          "tier": "high"
+        },
         {
           "player": "Brandon Cisse",
           "playerId": "",
@@ -95599,25 +95836,65 @@
           "position": "TE",
           "description": "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Tucker Kraft",
-          "playerId": "",
-          "status": "out",
-          "position": "TE",
-          "description": "Packers head coach Matt LaFleur said Monday that he expects Kraft to require season-ending surgery to address the MCL tear he sustained in Sunday's 40-37 loss to the Bills, Ryan Wood of USA Today reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Collin Oliver",
-          "playerId": "",
-          "status": "out",
-          "position": "DE",
-          "description": "Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",
-          "tier": "high"
         }
       ],
       "Houston Texans": [
+        {
+          "player": "Henry To'oTo'o",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "To'oTo'o (hand) was limited in practice Thursday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Christian Barmore",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "Barmore (knee) was a limited participant in practice Thursday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Xavier Hutchinson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Hutchinson (hip) remained limited at practice Thursday.",
+          "tier": "high"
+        },
+        {
+          "player": "Tank Dell",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Dell (shoulder) remained a limited participant at Thursday's practice.",
+          "tier": "high"
+        },
+        {
+          "player": "Marlin Klein",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Klein (concussion) did not participate in Wednesday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Naquan Jones",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Logan Hall",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "questionable",
+          "tier": "high"
+        },
         {
           "player": "Blake Fisher",
           "playerId": "",
@@ -95651,69 +95928,53 @@
           "tier": "medium"
         },
         {
-          "player": "Kayshon Boutte",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
           "player": "Ed Ingram",
           "playerId": "",
           "status": "questionable",
           "position": "G",
           "description": "Ingram suffered an ankle injury during Sunday's game at Washington.",
           "tier": "low"
-        },
-        {
-          "player": "Marlin Klein",
-          "playerId": "",
-          "status": "questionable",
-          "position": "TE",
-          "description": "Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.",
-          "tier": "medium"
         }
       ],
       "Indianapolis Colts": [
+        {
+          "player": "Sauce Gardner",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "The Colts placed Gardner (neck) on injured reserve Wednesday, Mike Chappell of Fox 59 News Indianapolis reports.",
+          "tier": "high"
+        },
         {
           "player": "Arden Key",
           "playerId": "",
           "status": "questionable",
           "position": "DE",
-          "description": "questionable",
+          "description": "Key (ankle) did not practice Wednesday.",
           "tier": "high"
+        },
+        {
+          "player": "Drew Ogletree",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Ogletree (knee) did not practice Wednesday.",
+          "tier": "medium"
         },
         {
           "player": "Will Mallory",
           "playerId": "",
           "status": "questionable",
           "position": "TE",
-          "description": "questionable",
+          "description": "Mallory (hamstring) did not practice Wednesday.",
           "tier": "medium"
         },
         {
-          "player": "Seth McGowan",
-          "playerId": "",
-          "status": "questionable",
-          "position": "RB",
-          "description": "questionable",
-          "tier": "medium"
-        },
-        {
-          "player": "Sauce Gardner",
+          "player": "Alec Pierce",
           "playerId": "",
           "status": "out",
-          "position": "CB",
-          "description": "Gardner is expected to miss the remainder of the season after sustaining a neck injury in Sunday's 27-0 win over the Eagles, Ian Rapoport of NFL Network reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Ashton Dulin",
-          "playerId": "",
-          "status": "questionable",
           "position": "WR",
-          "description": "Dulin was forced out of Sunday's 27-0 win over the Eagles in the fourth quarter due to a toe injury and didn't return.",
+          "description": "Colts head coach Shane Steichen said Wednesday that Pierce (heel) is not in line to practice this week, Kevin Bowen of 107.5 The Fan Indianapolis reports.",
           "tier": "high"
         },
         {
@@ -95723,17 +95984,41 @@
           "position": "DE",
           "description": "The Colts have downgraded Clemons (toe) to out ahead of Sunday's game in Philadelphia.",
           "tier": "high"
-        },
-        {
-          "player": "Alec Pierce",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports.",
-          "tier": "high"
         }
       ],
       "Jacksonville Jaguars": [
+        {
+          "player": "Bhayshul Tuten",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Tuten (ankle/foot) remained a limited participant  in Thursday's practice.",
+          "tier": "medium"
+        },
+        {
+          "player": "Antonio Johnson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "S",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Dennis Gardeck",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Trevor Lawrence",
+          "playerId": "",
+          "status": "questionable",
+          "position": "QB",
+          "description": "Lawrence (concussion) was listed as a non-participant in practice Wednesday.",
+          "tier": "elite"
+        },
         {
           "player": "Jalen McLeod",
           "playerId": "",
@@ -95741,25 +96026,25 @@
           "position": "LB",
           "description": "Head coach Liam Coen said Tuesday that McLeod is back in concussion protocol after Monday night's win over the Steelers, Ryan O'Halloran of The Florida Times-Union reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Parker Washington",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
-          "player": "Trevor Lawrence",
-          "playerId": "",
-          "status": "questionable",
-          "position": "QB",
-          "description": "The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports.",
-          "tier": "elite"
         }
       ],
       "Kansas City Chiefs": [
+        {
+          "player": "Jeffrey Bassa",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Bassa (ankle) was limited in practice Thursday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Melvin Smith Jr.",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports.",
+          "tier": "high"
+        },
         {
           "player": "Omarr Norman-Lott",
           "playerId": "",
@@ -95767,14 +96052,6 @@
           "position": "DT",
           "description": "questionable",
           "tier": "medium"
-        },
-        {
-          "player": "Patrick Mahomes",
-          "playerId": "",
-          "status": "questionable",
-          "position": "QB",
-          "description": "Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports.",
-          "tier": "elite"
         },
         {
           "player": "L'Jarius Sneed",
@@ -95787,12 +96064,44 @@
       ],
       "Las Vegas Raiders": [
         {
-          "player": "JJ Pegues",
+          "player": "Brock Bowers",
           "playerId": "",
           "status": "questionable",
-          "position": "DT",
+          "position": "TE",
+          "description": "Bowers (ankle) remained limited at practice Thursday, Ryan McFadden of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Jack Bech",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Bech (concussion/neck) was a limited participant in Thursday's practice.",
+          "tier": "high"
+        },
+        {
+          "player": "Trey Zuhn III",
+          "playerId": "",
+          "status": "questionable",
+          "position": "C",
           "description": "questionable",
           "tier": "medium"
+        },
+        {
+          "player": "Connor Heyward",
+          "playerId": "",
+          "status": "questionable",
+          "position": "FB",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
+          "player": "Jalen Nailor",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Nailor (knee) was a limited practice participant Wednesday, Paul Gutierrez of the Raiders' official site reports.",
+          "tier": "high"
         },
         {
           "player": "Darrell Luter Jr.",
@@ -95809,55 +96118,15 @@
           "position": "G",
           "description": "Burford has entered the NFL's concussion protocol following Sunday's loss to the Chargers, Ryan McFadden of ESPN.com reports.",
           "tier": "low"
-        },
-        {
-          "player": "Jack Bech",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports.",
-          "tier": "high"
         }
       ],
       "Los Angeles Chargers": [
         {
-          "player": "Rashawn Slater",
-          "playerId": "",
-          "status": "out",
-          "position": "OT",
-          "description": "Head coach Jim Harbaugh said Tuesday that Slater (ankle) is progressing well in his recovery and that there's \"a really good chance\" that he returns in 2026, Alanis Thames of ESPN.com reports.",
-          "tier": "medium"
-        },
-        {
           "player": "Derwin James Jr.",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "S",
-          "description": "James (hamstring) was a limited participant in Tuesday's practice.",
-          "tier": "medium"
-        },
-        {
-          "player": "Daiyan Henley",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "Henley (knee) did not practice Tuesday.",
-          "tier": "medium"
-        },
-        {
-          "player": "Kimani Vidal",
-          "playerId": "",
-          "status": "doubtful",
-          "position": "RB",
-          "description": "Vidal (knee) did not participate at the Chargers' practice Tuesday.",
-          "tier": "medium"
-        },
-        {
-          "player": "David Njoku",
-          "playerId": "",
-          "status": "questionable",
-          "position": "TE",
-          "description": "Njoku (shoulder) was a limited participant in Tuesday's practice.",
+          "description": "The Chargers activated James (hamstring) from injured reserve and continue to list him as questionable for Thursday's game against the 49ers.",
           "tier": "medium"
         },
         {
@@ -95865,16 +96134,32 @@
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "Harris (back) was a limited participant in Tuesday's practice.",
+          "description": "Harris (back), who is listed as questionable for Thursday's game against the 49ers, \"hopes and expects to play,\" Jeremy Fowler of ESPN.com reports.",
           "tier": "high"
         },
         {
-          "player": "Scott Matlock",
+          "player": "Daiyan Henley",
           "playerId": "",
-          "status": "questionable",
-          "position": "FB",
-          "description": "questionable",
-          "tier": "low"
+          "status": "out",
+          "position": "LB",
+          "description": "Henley (knee) has been ruled out ahead of Thursday's game against the 49ers.",
+          "tier": "medium"
+        },
+        {
+          "player": "Kimani Vidal",
+          "playerId": "",
+          "status": "out",
+          "position": "RB",
+          "description": "Vidal (knee)  is ruled out for Thursday's game against San Francisco.",
+          "tier": "medium"
+        },
+        {
+          "player": "Rashawn Slater",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "Head coach Jim Harbaugh said Tuesday that Slater (ankle) is progressing well in his recovery and that there's \"a really good chance\" that he returns in 2026, Alanis Thames of ESPN.com reports.",
+          "tier": "medium"
         },
         {
           "player": "Denzel Perryman",
@@ -95895,11 +96180,11 @@
       ],
       "Los Angeles Rams": [
         {
-          "player": "Omar Speights",
+          "player": "Warren McClendon Jr.",
           "playerId": "",
-          "status": "doubtful",
-          "position": "LB",
-          "description": "doubtful",
+          "status": "out",
+          "position": "OT",
+          "description": "The Rams placed McClendon (triceps) on injured reserve Wednesday.",
           "tier": "medium"
         },
         {
@@ -95907,16 +96192,56 @@
           "playerId": "",
           "status": "questionable",
           "position": "CB",
-          "description": "questionable",
+          "description": "Wallace (hamstring) was estimated as a nonparticipant on the Rams' official injury report Wednesday, Sarah Barshop of ESPN.com reports.",
           "tier": "high"
         },
         {
-          "player": "Warren McClendon Jr.",
+          "player": "Trent McDuffie",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "McDuffie (ankle) was estimated as a nonparticipant on the Rams' official injury report Wednesday, Sarah Barshop of ESPN.com reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Omar Speights",
+          "playerId": "",
+          "status": "doubtful",
+          "position": "LB",
+          "description": "Speights (knee) was estimated as a nonparticipant on the Rams' official injury report Wednesday, Sarah Barshop of ESPN.com reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Konata Mumpfield",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Mumpfield was limited at Wednesday's walkthrough due to a chest injury, Sarah Barshop of ESPN.com reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Kyren Williams",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Williams (toe) practiced a limited capacity Wednesday, Tommy Yarrish of the Cowboys' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Davante Adams",
           "playerId": "",
           "status": "out",
-          "position": "OT",
-          "description": "McClendon ruptured his triceps in Sunday's loss to the 49ers and will miss the rest of the 2026 season, Stu Jackson of the Rams' official site reports.",
-          "tier": "medium"
+          "position": "WR",
+          "description": "Head coach Sean McVay said Wednesday that Adams (hamstring) won't practice this week, but he \"wouldn't rule out next week,\" Gary Klein of the Los Angeles Times reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Myles Garrett",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DE",
+          "description": "Garrett (knee) will be listed as a non-participant on Wednesday's injury report Taylor Bisciotti of NFL Network reports.",
+          "tier": "high"
         },
         {
           "player": "Puka Nacua",
@@ -95925,39 +96250,39 @@
           "position": "WR",
           "description": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports.",
           "tier": "high"
-        },
-        {
-          "player": "Davante Adams",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Rams head coach Sean McVay was non-committal about Adams (hamstring) being designated for return from injured reserve in Week 15,  Nate Atkins of The Athletic reports. \"Not that I'm aware of,\" McVay said Monday, when asked if Adams' 21-day practice window would be opened this week.",
-          "tier": "high"
-        },
-        {
-          "player": "Ethan Evans",
-          "playerId": "",
-          "status": "out",
-          "position": "P",
-          "description": "The Rams placed Evans (kneecap) on injured reserve Tuesday.",
-          "tier": "low"
         }
       ],
       "Miami Dolphins": [
         {
-          "player": "Austin Jackson",
+          "player": "Malik Willis",
           "playerId": "",
-          "status": "questionable",
-          "position": "OT",
-          "description": "questionable",
-          "tier": "medium"
+          "status": "out",
+          "position": "QB",
+          "description": "Willis (groin) was listed as a limited participant at Thursday's practice, C. Isaiah Smalls of the Miami Herald reports.",
+          "tier": "elite"
         },
         {
           "player": "Ollie Gordon II",
           "playerId": "",
-          "status": "doubtful",
+          "status": "questionable",
           "position": "RB",
-          "description": "doubtful",
+          "description": "Gordon (ankle) was a limited participant in Thursday's practice, C. Isaiah Smalls II of the Miami Herald reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Dante Trader Jr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "S",
+          "description": "Trader (groin/quadriceps) did not participate at practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Greg Dulcich",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Dulcich (ankle) was a limited practice participant Wednesday, Rob Demovsky of ESPN.com reports.",
           "tier": "medium"
         },
         {
@@ -95983,33 +96308,25 @@
           "position": "TE",
           "description": "Dolphins coach Jeff Hafley said Monday that Kacmarek (ankle) is day-to-day after being forced from Sunday's loss to the Bears in the fourth quarter, Barry Jackson of the Miami Herald reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Malik Willis",
-          "playerId": "",
-          "status": "out",
-          "position": "QB",
-          "description": "Dolphins head coach Jeff Hafley said Monday that Willis (groin) will be evaluated over the next few days before a decision is made on his availability for a Week 15 game against the Packers, Marcel Louis-Jacques of ESPN.com reports.",
-          "tier": "elite"
-        },
-        {
-          "player": "Caleb Douglas",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Head coach Jeff Hafley said Monday that Douglas (quadriceps) is day-to-day after exiting Sunday's 29-23 loss to the Bears, David Furones of the South Florida Sun Sentinel reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Jaylin Simpson",
-          "playerId": "",
-          "status": "questionable",
-          "position": "S",
-          "description": "Simpson (illness) is questionable to return to Sunday's game against the Bears.",
-          "tier": "medium"
         }
       ],
       "Minnesota Vikings": [
+        {
+          "player": "T.J. Hockenson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "Hockenson (chest/illness) practiced on a limited basis Thursday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Myles Price",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Price (groin) was a limited participant at the Vikings' practice Wednesday.",
+          "tier": "high"
+        },
         {
           "player": "Gavin Bartholomew",
           "playerId": "",
@@ -96027,22 +96344,6 @@
           "tier": "medium"
         },
         {
-          "player": "Myles Price",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
-          "player": "Isaiah Rodgers",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
           "player": "Josh Oliver",
           "playerId": "",
           "status": "out",
@@ -96053,20 +96354,92 @@
       ],
       "New England Patriots": [
         {
-          "player": "A.J. Brown",
+          "player": "DeMario Douglas",
           "playerId": "",
-          "status": "out",
+          "status": "questionable",
           "position": "WR",
-          "description": "Brown is in the midst of a projected six-week recovery timeline for the hamstring injury he sustained Nov. 15, potentially putting him on pace to return from injured reserve for the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports.",
+          "description": "Douglas (ankle) was limited in Thursday's practice.",
           "tier": "high"
+        },
+        {
+          "player": "Rhamondre Stevenson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "The Patriots listed Stevenson as a limited participant in Thursday's practice due to a knee injury.",
+          "tier": "medium"
+        },
+        {
+          "player": "Matt Pryor",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Darius Muasau",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Morgan Moses",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Reggie Gilliam",
+          "playerId": "",
+          "status": "questionable",
+          "position": "FB",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
+          "player": "Will Campbell",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Cory Durden",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Tommy DeVito",
+          "playerId": "",
+          "status": "questionable",
+          "position": "QB",
+          "description": "The Patriots listed DeVito as a limited participant in Thursday's practice due to a chest injury.",
+          "tier": "elite"
         },
         {
           "player": "TreVeyon Henderson",
           "playerId": "",
           "status": "out",
           "position": "RB",
-          "description": "Henderson (illness) is taking part in Tuesday's practice, indicating that the Patriots have designated him for return from injured reserve, Evan Lazar of the team's official site reports.",
+          "description": "The Patriots listed Henderson (illness) as a limited participant in Thursday's practice.",
           "tier": "medium"
+        },
+        {
+          "player": "A.J. Brown",
+          "playerId": "",
+          "status": "out",
+          "position": "WR",
+          "description": "Brown could be recovered from his hamstring injury by the start of the playoffs if the Patriots clinch a spot, Ian Rapoport of NFL Network reports.",
+          "tier": "high"
         },
         {
           "player": "Harold Landry III",
@@ -96075,14 +96448,6 @@
           "position": "LB",
           "description": "Patriots head coach Mike Vrabel said Tuesday that Landry won't be designated for return from the PUP list this week while he continues to recover from a knee injury, Doug Kyed of the Boston Herald reports. \"We're continuing to evaluate Harold,\" Vrabel said. \"I know he's working like crazy to come back.\"",
           "tier": "medium"
-        },
-        {
-          "player": "Tommy DeVito",
-          "playerId": "",
-          "status": "questionable",
-          "position": "QB",
-          "description": "Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports.",
-          "tier": "elite"
         },
         {
           "player": "Caleb Lomu",
@@ -96111,7 +96476,47 @@
           "tier": "high"
         },
         {
-          "player": "Martin Emerson Jr.",
+          "player": "Alvin Kamara",
+          "playerId": "",
+          "status": "questionable",
+          "position": "RB",
+          "description": "Kamara didn't practice Thursday due to an illness.",
+          "tier": "medium"
+        },
+        {
+          "player": "Kaden Elliss",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Elliss (hamstring) was a limited participant at the Saints' practice Wednesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Pete Werner",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Werner (hamstring) did not participate at the Saints' practice Wednesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Barion Brown",
+          "playerId": "",
+          "status": "out",
+          "position": "WR",
+          "description": "Brown (knee) did not participate at the Saints' practice Wednesday.",
+          "tier": "high"
+        },
+        {
+          "player": "Charlie Smyth",
+          "playerId": "",
+          "status": "questionable",
+          "position": "PK",
+          "description": "Smyth (hip) was a limited participant in Wednesday's practice.",
+          "tier": "low"
+        },
+        {
+          "player": "Quincy Riley",
           "playerId": "",
           "status": "questionable",
           "position": "CB",
@@ -96119,45 +96524,45 @@
           "tier": "high"
         },
         {
-          "player": "Barion Brown",
+          "player": "Kelvin Banks Jr.",
           "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "Saints head coach Kellen Moore said Monday that Brown (knee) won't play in Week 15, Ross Jackson of WWL-TV reports.",
-          "tier": "high"
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Isaiah Stalbird",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
         },
         {
           "player": "Tyler Shough",
           "playerId": "",
           "status": "out",
           "position": "QB",
-          "description": "Saints head coach Kellen Moore said after Sunday's 52-35 loss to the Panthers that he doesn't expect Shough (shoulder) to be available for a Week 15 game versus the Buccaneers and reiterated that no decision has been made on the quarterback's availability for the remainder of the season, Katherine Terrell of ESPN.com reports.",
+          "description": "Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so \"in the next week or two,\" Jeff Nowak of The Big 870 New Orleans reports.",
           "tier": "elite"
         },
         {
-          "player": "Pete Werner",
+          "player": "Martin Emerson Jr.",
           "playerId": "",
           "status": "questionable",
-          "position": "LB",
-          "description": "Werner (hamstring) is questionable to return to Sunday's game against the Panthers.",
-          "tier": "medium"
-        },
-        {
-          "player": "CJ Donaldson",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "The Saints are placing Donaldson (knee) on injured reserve, Mike Triplett of NewOrleans.Football reports.",
-          "tier": "medium"
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
         }
       ],
       "New York Giants": [
         {
-          "player": "Bryan Hudson",
+          "player": "Jermaine Eluemunor",
           "playerId": "",
           "status": "questionable",
-          "position": "C",
-          "description": "Hudson (foot) was seen in a walking boot following the Giants' 38-10 loss to the Seahawks on Sunday, Jordan Raanan of ESPN.com reports.",
+          "position": "OT",
+          "description": "questionable",
           "tier": "medium"
         },
         {
@@ -96165,7 +96570,7 @@
           "playerId": "",
           "status": "questionable",
           "position": "S",
-          "description": "Holland said Sunday that he's working through an AC joint injury but expects to play through it, Dan Duggan of The Athletic reports.",
+          "description": "Holland (shoulder) remained limited in practice Thursday, Dan Salomone of the Giants' official site reports.",
           "tier": "medium"
         },
         {
@@ -96173,8 +96578,32 @@
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "Mooney is scheduled to undergo further testing Monday after sustaining a knee injury in Sunday's 38-10 loss to the Seahawks, Art Stapleton of The Bergen Record reports.",
+          "description": "Mooney (knee) remained sidelined for Thursday's practice, Dan Salomone of the Giants' official site reports.",
           "tier": "high"
+        },
+        {
+          "player": "Bryan Hudson",
+          "playerId": "",
+          "status": "out",
+          "position": "C",
+          "description": "Hudson (ankle) will undergo season-ending surgery in the coming days, Tom Pelissero of Netflix reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Xavier Gipson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Gipson (knee) was a limited participant in Wednesday's practice, Dan Salomone of the Giants' official site reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Francis Mauigoa",
+          "playerId": "",
+          "status": "questionable",
+          "position": "OT",
+          "description": "questionable",
+          "tier": "medium"
         },
         {
           "player": "Chauncey Golston",
@@ -96195,6 +96624,30 @@
       ],
       "New York Jets": [
         {
+          "player": "Tyler Baron",
+          "playerId": "",
+          "status": "out",
+          "position": "DE",
+          "description": "The Jets designated Baron (knee) to return from the reserve/PUP list Wednesday.",
+          "tier": "high"
+        },
+        {
+          "player": "Max Mitchell",
+          "playerId": "",
+          "status": "out",
+          "position": "OT",
+          "description": "The Jets designated Mitchell (concussion) to return from injured reserve Wednesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Harrison Phillips",
+          "playerId": "",
+          "status": "questionable",
+          "position": "DT",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
           "player": "Blake Freeland",
           "playerId": "",
           "status": "out",
@@ -96213,11 +96666,43 @@
       ],
       "Philadelphia Eagles": [
         {
-          "player": "Dallas Goedert",
+          "player": "Riq Woolen",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "Woolen (quadriceps) has been ruled out for Saturday's game against the Seahawks.",
+          "tier": "high"
+        },
+        {
+          "player": "Darius Cooper",
+          "playerId": "",
+          "status": "out",
+          "position": "WR",
+          "description": "Cooper (knee) has been ruled out for Saturday's game against the Seahawks.",
+          "tier": "high"
+        },
+        {
+          "player": "Kelee Ringo",
+          "playerId": "",
+          "status": "out",
+          "position": "CB",
+          "description": "out",
+          "tier": "high"
+        },
+        {
+          "player": "Mac McWilliams",
           "playerId": "",
           "status": "questionable",
+          "position": "CB",
+          "description": "questionable",
+          "tier": "high"
+        },
+        {
+          "player": "Dallas Goedert",
+          "playerId": "",
+          "status": "out",
           "position": "TE",
-          "description": "Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough.",
+          "description": "Goedert (shoulder) has been ruled out for Saturday's game against the Seahawks, Dave Zangaro of NBC Sports Philadelphia reports.",
           "tier": "medium"
         },
         {
@@ -96226,46 +96711,6 @@
           "status": "questionable",
           "position": "CB",
           "description": "Jones (ankle) was estimated as a limited practice participant on Tuesday's injury report.",
-          "tier": "high"
-        },
-        {
-          "player": "Jalen Carter",
-          "playerId": "",
-          "status": "questionable",
-          "position": "DT",
-          "description": "Carter (neck) was estimated as a limited practice participant on Tuesday's injury report.",
-          "tier": "medium"
-        },
-        {
-          "player": "Jeremiah Trotter Jr.",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "Trotter (concussion) was listed as a limited participant at the Eagles' walkthrough practice Tuesday.",
-          "tier": "medium"
-        },
-        {
-          "player": "Jihaad Campbell",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "Campbell (knee) was a limited participant in Tuesday's walkthrough practice.",
-          "tier": "medium"
-        },
-        {
-          "player": "Riq Woolen",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "Woolen (quadriceps) was listed as a non-participant on Tuesday's estimated practice report.",
-          "tier": "high"
-        },
-        {
-          "player": "Darius Cooper",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Cooper (knee) was listed as a DNP on Tuesday's estimated practice report.",
           "tier": "high"
         },
         {
@@ -96291,25 +96736,41 @@
           "position": "LB",
           "description": "Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday.",
           "tier": "medium"
-        },
-        {
-          "player": "Kelee Ringo",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
-          "player": "Michael Carter II",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "Carter (ribs) has been ruled out for the remainder of Sunday's game against the Colts, Dave Zangaro of NBC Sports Philadelphia reports.",
-          "tier": "high"
         }
       ],
       "Pittsburgh Steelers": [
+        {
+          "player": "Chris Boswell",
+          "playerId": "",
+          "status": "questionable",
+          "position": "PK",
+          "description": "Boswell (back) was listed as a limited participant in Thursday's practice.",
+          "tier": "low"
+        },
+        {
+          "player": "Zach Frazier",
+          "playerId": "",
+          "status": "questionable",
+          "position": "C",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Mason McCormick",
+          "playerId": "",
+          "status": "out",
+          "position": "G",
+          "description": "McCormick (ankle) has been ruled out for Sunday's game against the Ravens, Ray Fittipaldo of the Pittsburgh Post-Gazette reports.",
+          "tier": "low"
+        },
+        {
+          "player": "Travis Homer",
+          "playerId": "",
+          "status": "out",
+          "position": "RB",
+          "description": "Homer (ankle) was placed on injured reserve Wednesday.",
+          "tier": "medium"
+        },
         {
           "player": "Jack Sawyer",
           "playerId": "",
@@ -96317,14 +96778,6 @@
           "position": "LB",
           "description": "questionable",
           "tier": "medium"
-        },
-        {
-          "player": "Brandin Echols",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "questionable",
-          "tier": "high"
         },
         {
           "player": "Sean Murphy-Bunting",
@@ -96335,45 +96788,53 @@
           "tier": "high"
         },
         {
-          "player": "Travis Homer",
-          "playerId": "",
-          "status": "questionable",
-          "position": "RB",
-          "description": "Homer (ankle) has been ruled out for the remainder of Monday night's game against the Jaguars, Burt Lauten of the Steelers' official site reports.",
-          "tier": "medium"
-        },
-        {
           "player": "Donte Kent",
           "playerId": "",
           "status": "out",
           "position": "CB",
           "description": "Kent (knee) has been ruled out for Monday's contest at Jacksonville, Mike DeFabo of The Athletic reports.",
           "tier": "high"
-        },
-        {
-          "player": "Mason McCormick",
-          "playerId": "",
-          "status": "out",
-          "position": "G",
-          "description": "McCormick (ankle) is ahead of schedule with his rehab, Nick Farabaugh of PennLive.com reported Friday.",
-          "tier": "low"
         }
       ],
       "San Francisco 49ers": [
         {
-          "player": "Mac Jones",
+          "player": "Dominick Puni",
           "playerId": "",
           "status": "questionable",
-          "position": "QB",
-          "description": "Jones (ankle) was a limited participant at the 49ers' practice Tuesday, Cam Inman of The San Jose Mercury News reports.",
-          "tier": "elite"
+          "position": "G",
+          "description": "Puni (knee) is listed as questionable for Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+          "tier": "low"
+        },
+        {
+          "player": "Dre Greenlaw",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Greenlaw (neck) is listed as questionable for Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+          "tier": "medium"
         },
         {
           "player": "Deommodore Lenoir",
           "playerId": "",
-          "status": "questionable",
+          "status": "out",
           "position": "CB",
-          "description": "Head coach Kyle Shanahan confirmed Tuesday that Lenoir sustained an MCL sprain in Sunday's win over the Rams and has yet to rule him out for Week 15, Nick Wagoner of ESPN.com reports.",
+          "description": "Lenoir (knee) has been ruled out ahead of Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Deebo Samuel Sr.",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Samuel (shoulder) is listed as questionable for Thursday's game at the Chargers, Matt Maiocco of NBC Sports Bay Area reports.",
+          "tier": "high"
+        },
+        {
+          "player": "Mike Evans",
+          "playerId": "",
+          "status": "questionable",
+          "position": "WR",
+          "description": "Evans (Achilles) is listed as questionable for Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports.",
           "tier": "high"
         },
         {
@@ -96383,120 +96844,32 @@
           "position": "WR",
           "description": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports.",
           "tier": "high"
-        },
-        {
-          "player": "Deebo Samuel Sr.",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "San Francisco head coach Kyle Shanahan said that Samuel (shoulder) will be listed as a limited participant in Tuesday's practice, Matt Barrows of The Athletic reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Mike Evans",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "San Francisco head coach Kyle Shanahan said that Evans (Achilles) will practice on a limited basis Tuesday, Matt Barrows of The Athletic reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Dre Greenlaw",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "Greenlaw (neck) was listed as a limited participant on Monday's estimated practice report, Cam Inman of The San Jose Mercury News reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Dominick Puni",
-          "playerId": "",
-          "status": "questionable",
-          "position": "G",
-          "description": "questionable",
-          "tier": "low"
-        },
-        {
-          "player": "Upton Stout",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
-          "player": "Garret Wallow",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "questionable",
-          "tier": "medium"
-        },
-        {
-          "player": "Siran Neal",
-          "playerId": "",
-          "status": "questionable",
-          "position": "S",
-          "description": "questionable",
-          "tier": "medium"
-        },
-        {
-          "player": "Luke Gifford",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "questionable",
-          "tier": "medium"
         }
       ],
       "Seattle Seahawks": [
         {
-          "player": "Abraham Lucas",
+          "player": "Nehemiah Pritchett",
           "playerId": "",
-          "status": "questionable",
-          "position": "OT",
-          "description": "Lucas (ankle) was estimated as limited on Monday's practice report, John Boyle of the Seahawks' official site reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Jarran Reed",
-          "playerId": "",
-          "status": "questionable",
-          "position": "DT",
-          "description": "Reed (toe) was a limited participant in Tuesday's walkthrough practice, John Boyle of the Seahawks' official site reports.",
-          "tier": "medium"
+          "status": "out",
+          "position": "CB",
+          "description": "out",
+          "tier": "high"
         },
         {
           "player": "DeMarcus Lawrence",
           "playerId": "",
-          "status": "questionable",
+          "status": "out",
           "position": "LB",
-          "description": "Lawrence (shoulder) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports.",
+          "description": "out",
           "tier": "medium"
         },
         {
-          "player": "Irv Charles",
+          "player": "Zach Charbonnet",
           "playerId": "",
           "status": "questionable",
-          "position": "WR",
-          "description": "Charles (concussion) was estimated as a limited practice participant on Tuesday's injury report, John Boyle of the Seahawks' official site reports.",
-          "tier": "high"
-        },
-        {
-          "player": "Quenton Nelson",
-          "playerId": "",
-          "status": "questionable",
-          "position": "G",
-          "description": "questionable",
-          "tier": "low"
-        },
-        {
-          "player": "Rashid Shaheed",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "Shaheed (ankle) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports.",
-          "tier": "high"
+          "position": "RB",
+          "description": "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a \"not-major\" knee injury, but he's expected to play, Gregg Bell of The Tacoma News Tribune reports.",
+          "tier": "medium"
         },
         {
           "player": "Ty Okada",
@@ -96505,14 +96878,6 @@
           "position": "S",
           "description": "Head coach Mike Macdonald said Tuesday that Okada (knee) is out for Saturday's game versus the Eagles, but the Seahawks don't plan to place him on injured reserve in hopes he can return before the regular season ends, Brady Henderson of ESPN.com reports.",
           "tier": "medium"
-        },
-        {
-          "player": "Nehemiah Pritchett",
-          "playerId": "",
-          "status": "questionable",
-          "position": "CB",
-          "description": "questionable",
-          "tier": "high"
         },
         {
           "player": "Anthony Bradford",
@@ -96533,11 +96898,19 @@
       ],
       "Tampa Bay Buccaneers": [
         {
+          "player": "Tykee Smith",
+          "playerId": "",
+          "status": "questionable",
+          "position": "S",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
           "player": "Bucky Irving",
           "playerId": "",
           "status": "questionable",
           "position": "RB",
-          "description": "Irving \"is not expected to be in the Buccaneers facility Wednesday as he deals with an ankle injury\" sustained in Sunday's victory over the Ravens, Adam Schefter of ESPN reports.",
+          "description": "Irving (ankle/personal) officially didn't practice Thursday, Scott Smith of the Buccaneers' official site reports.",
           "tier": "medium"
         },
         {
@@ -96545,7 +96918,15 @@
           "playerId": "",
           "status": "questionable",
           "position": "S",
-          "description": "questionable",
+          "description": "Winfield (ankle) did not practice Wednesday.",
+          "tier": "medium"
+        },
+        {
+          "player": "Alex Anzalone",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "Anzalone (ankle) did not participate in Wednesday's practice.",
           "tier": "medium"
         },
         {
@@ -96555,33 +96936,33 @@
           "position": "OT",
           "description": "questionable",
           "tier": "medium"
-        },
-        {
-          "player": "Chris Godwin Jr.",
-          "playerId": "",
-          "status": "questionable",
-          "position": "WR",
-          "description": "questionable",
-          "tier": "high"
-        },
-        {
-          "player": "Alex Anzalone",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "Todd Bowles said Monday that Anzalone (undisclosed) is sore, but the team will know more about his injury as the week progresses, Brianna Dix of the Buccaneers' official site reports.",
-          "tier": "medium"
-        },
-        {
-          "player": "Kenny Gainwell",
-          "playerId": "",
-          "status": "out",
-          "position": "RB",
-          "description": "Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",
-          "tier": "medium"
         }
       ],
       "Tennessee Titans": [
+        {
+          "player": "Tommy Townsend",
+          "playerId": "",
+          "status": "out",
+          "position": "P",
+          "description": "Townsend (knee/Achilles) was designated to return from injured reserve Wednesday, Jim Wyatt of the Titans' official site reports.",
+          "tier": "low"
+        },
+        {
+          "player": "James Williams Sr.",
+          "playerId": "",
+          "status": "out",
+          "position": "LB",
+          "description": "Williams (groin) was designated to return from injured reserve Wednesday, Jim Wyatt of the Titans' official site reports.",
+          "tier": "medium"
+        },
+        {
+          "player": "Peter Skoronski",
+          "playerId": "",
+          "status": "out",
+          "position": "G",
+          "description": "Skoronski (hamstring) was designated to return from injured reserve Wednesday, Jim Wyatt of the Titans' official site reports.",
+          "tier": "low"
+        },
         {
           "player": "Truman Jones",
           "playerId": "",
@@ -96589,14 +96970,6 @@
           "position": "DE",
           "description": "questionable",
           "tier": "high"
-        },
-        {
-          "player": "Dorian Mausi",
-          "playerId": "",
-          "status": "questionable",
-          "position": "LB",
-          "description": "questionable",
-          "tier": "medium"
         },
         {
           "player": "Dan Moore Jr.",
@@ -96607,38 +96980,62 @@
           "tier": "medium"
         },
         {
-          "player": "Tony Adams",
-          "playerId": "",
-          "status": "questionable",
-          "position": "S",
-          "description": "Adams sustained a broken hand in Sunday's loss to the Lions, Terry McCormick of TitanInsider.com reports.",
-          "tier": "medium"
-        },
-        {
           "player": "JC Latham",
           "playerId": "",
           "status": "questionable",
           "position": "OT",
           "description": "Latham (shoulder) has been ruled out for the remainder of Sunday's game against the Lions.",
           "tier": "medium"
-        },
-        {
-          "player": "Jackson Slater",
-          "playerId": "",
-          "status": "out",
-          "position": "G",
-          "description": "The Titans didn't activate Slater (foot) from injured reserve Saturday, Jim Wyatt of the team's official site reports.",
-          "tier": "low"
         }
       ],
       "Washington Commanders": [
+        {
+          "player": "Amik Robertson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "CB",
+          "description": "Robertson (ankle) was a limited participant at Thursday's practice.",
+          "tier": "high"
+        },
         {
           "player": "Antonio Williams",
           "playerId": "",
           "status": "questionable",
           "position": "WR",
-          "description": "questionable",
+          "description": "Williams (knee) won't participate in Thursday's practice, Ben Standig of The Team 980 Washington D.C. reports.",
           "tier": "high"
+        },
+        {
+          "player": "Colson Yankoff",
+          "playerId": "",
+          "status": "questionable",
+          "position": "TE",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "Lucas Patrick",
+          "playerId": "",
+          "status": "questionable",
+          "position": "G",
+          "description": "questionable",
+          "tier": "low"
+        },
+        {
+          "player": "Jordan Magee",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
+        },
+        {
+          "player": "K'Lavon Chaisson",
+          "playerId": "",
+          "status": "questionable",
+          "position": "LB",
+          "description": "questionable",
+          "tier": "medium"
         },
         {
           "player": "Charles Omenihu",
@@ -96663,14 +97060,6 @@
           "position": "WR",
           "description": "Head coach Dan Quinn said that Brown (knee) has been ruled out for Sunday's game against the Falcons, but the Commanders haven't yet decided if he'll require a stint on injured reserve, Zach Selby of the team's official site reports.",
           "tier": "high"
-        },
-        {
-          "player": "Luke McCaffrey",
-          "playerId": "",
-          "status": "out",
-          "position": "WR",
-          "description": "The Commanders placed McCaffrey (neck) on injured reserve Saturday.",
-          "tier": "high"
         }
       ]
     },
@@ -96681,6 +97070,7 @@
       "Buffalo Bills": 0,
       "Carolina Panthers": 0,
       "Chicago Bears": 0,
+      "Cincinnati Bengals": 0,
       "Cleveland Browns": 0,
       "Dallas Cowboys": 0,
       "Denver Broncos": 0,
