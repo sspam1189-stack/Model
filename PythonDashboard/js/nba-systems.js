@@ -368,6 +368,8 @@ function nbasOpposedBadge() {
 //       other side (2+ systems and more than the other side has).
 //     - A Hot dog or Blowout dog play only counts with a non-dog system on the
 //       same team, and its moneyline is never taken when anything is against it.
+//     - Blowout dog ML is always a PLAY from 2026-12-18, with or without a
+//       second system and whatever is against it.
 //     - Blowout revenge is a PLAY on its own when unopposed (2026-12-07).
 //     - Juiced side only counts as a second system, next to a non-dog system
 //       on the same team; alone it is a PASS (2026-12-07).
@@ -388,6 +390,10 @@ const NBAS_DOG = { hot_dog: 1, blowout_dog: 1 };
 const NBAS_PRIORITY = { ko_only_ats: 1 };
 const NBAS_NO_JUICED_BLOCK = { ko_only_ats: 1, fade_fs_only_ats: 1 };
 const NBAS_SUPPORT = { juiced_side_ats: 1 };
+const NBAS_BLOWOUT_ML_ALWAYS_FROM = '20261218';
+function nbasMlAlways(p) {
+  return p.system === 'blowout_dog_ml' && String(p.date || '') >= NBAS_BLOWOUT_ML_ALWAYS_FROM;
+}
 function nbasVerdicts(plays) {
   const games = {};
   plays.forEach(p => {
@@ -437,8 +443,18 @@ function nbasVerdicts(plays) {
       else { kind = 'lean'; why = 'one system'; }
       const spread = x.plays.filter(p => p.market === 'spread');
       const lead = spread.find(p => !NBAS_DOG[NBAS_FAMILY[p.system]]) || spread[0] || x.plays[0];
+      // Blowout dog ML is always taken from 2026-12-18 (user): no second
+      // system needed, whatever else is on the game. On a side with no spread
+      // play it is that side's verdict; next to a spread play it is listed
+      // as its own bet.
+      const ml = x.plays.find(nbasMlAlways);
+      if (ml && lead === ml) { kind = 'play'; why = 'Blowout dog ML, always taken'; }
       out[x.key] = { kind, why, n, m, plays: x.plays, lead,
         names: [...new Set(x.plays.map(p => (nbasData && nbasName(nbasData, p.system)) || p.system))] };
+      if (ml && lead !== ml) {
+        out[x.key.replace('|S:', '|M:')] = { kind: 'play', why: 'Blowout dog ML, always taken', n: 1, m: 0, plays: [ml], lead: ml,
+          names: [(nbasData && nbasName(nbasData, ml.system)) || ml.system] };
+      }
     });
   });
   return out;
@@ -446,6 +462,7 @@ function nbasVerdicts(plays) {
 // What the side's verdict means for one particular play on it: a dog system's
 // moneyline is passed whenever anything is against it, even on a winning side.
 function nbasPlayVerdict(v, p) {
+  if (nbasMlAlways(p)) return { kind: 'play', why: 'Blowout dog ML, always taken' };
   if (v.kind === 'play' && p.market === 'h2h' && v.m > 0) return { kind: 'pass', why: 'moneyline, with a system against it' };
   return v;
 }
