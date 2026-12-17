@@ -554,7 +554,11 @@ function nbasTodayBlock(d, which) {
   if (!shadow) {
     const all = Object.values(verdicts).sort((a, b) =>
       String(a.lead.startTimeUTC || '').localeCompare(String(b.lead.startTimeUTC || '')) || b.n - a.n);
-    const line = v => `<div style="padding:2px 0"><b>${esc(v.lead.play)}</b> `
+    // an always-taken Blowout dog ML stands out: gold bar, tint and tag
+    const hl = v => nbasMlAlways(v.lead);
+    const hlTag = `<span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:3px;font-size:10px;font-weight:700;`
+      + `background:rgba(240,180,41,.25);color:#f0b429;white-space:nowrap">ALWAYS TAKE</span>`;
+    const line = v => `<div style="padding:2px 0${hl(v) ? ';padding-left:6px;border-left:3px solid #f0b429;background:rgba(240,180,41,.10);border-radius:2px' : ''}"><b${hl(v) ? ' style="color:#f0b429"' : ''}>${esc(v.lead.play)}</b>${hl(v) ? hlTag : ''} `
       + `<span style="color:${NBAS_DIM}">${esc(nbasPrice(v.lead.price))} · ${esc(nbasCtTime(v.lead.startTimeUTC))} · `
       + `<span style="color:#c9d1d9">${esc(v.lead.game || '')}</span> · ${esc(v.names.join(', '))}${v.kind !== 'play' || v.m ? ' · ' + esc(v.why) : ''}</span></div>`;
     const box = (kind, title, color, rgb) => {
