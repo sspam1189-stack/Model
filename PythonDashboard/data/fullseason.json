@@ -34433,51 +34433,51 @@
         {
           "away": "Dallas Mavericks",
           "home": "Philadelphia 76ers",
-          "line": -7.5,
-          "total": 224.5,
+          "line": -8.5,
+          "total": 225.5,
           "startTimeUTC": "2026-12-18T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 260,
-          "home_ml": -320,
+          "away_ml": 275,
+          "home_ml": -340,
           "over_ml": -115,
           "under_ml": -105,
-          "spread_price_away": -106,
-          "spread_price_home": -114,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
           "aS": 113.6,
           "hS": 108.1,
           "pT": 221.7,
-          "margin": -13.0,
-          "sDiff": 13.0,
-          "tDiff": -2.8,
-          "sPick": "Dallas Mavericks +7.5",
+          "margin": -14.0,
+          "sDiff": 14.0,
+          "tDiff": -3.8,
+          "sPick": "Dallas Mavericks +8.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: P.J. Washington (out/bench) | Home: Jaylen Brown (out/star), Dean Wade (out/bench)",
-          "pHomeCover": 0.2072,
-          "pAwayCover": 0.7927,
-          "pOver": 0.4334,
-          "pUnder": 0.5665,
-          "pCover": 0.7927,
+          "pHomeCover": 0.1897,
+          "pAwayCover": 0.8102,
+          "pOver": 0.41,
+          "pUnder": 0.5899,
+          "pCover": 0.8102,
           "pOU": null,
           "minGP": 25.0,
-          "pCal": 0.521,
+          "pCal": 0.522,
           "marginVar": 253.8,
           "marginStd": 15.9,
           "_features": {
-            "dTS": -0.01452500000000001,
-            "dTO": 0.23219999999999996,
+            "dTS": -0.014600000000000057,
+            "dTO": 0.233475,
             "dORR": -0.05197499999999999,
             "dDEF": 0.17749999999999488,
             "avgPace": 98.68850624999999
           },
           "_marginFeatures": {
-            "dTS": -0.0143,
-            "dTO": -0.2292,
+            "dTS": -0.0144,
+            "dTO": -0.2304,
             "dORR": -0.0513,
             "dDEF": 0.1752,
             "hca": 1.0,
-            "_baseline": -2.5586,
+            "_baseline": -2.566,
             "_pace": 0.9869
           },
           "kalmanAdj": {
@@ -34497,9 +34497,10 @@
           },
           "_adjDeltas": {
             "away": {
-              "OFF": -1.505,
+              "OFF": -1.495,
               "DEF": 0.7015,
-              "TO": -0.0181
+              "TS": 0.0002,
+              "TO": -0.0198
             },
             "home": {
               "OFF": -0.6,
@@ -34523,10 +34524,10 @@
           "total": 227.5,
           "startTimeUTC": "2026-12-18T00:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -134,
-          "home_ml": 114,
-          "over_ml": -106,
-          "under_ml": -114,
+          "away_ml": -132,
+          "home_ml": 112,
+          "over_ml": -108,
+          "under_ml": -112,
           "spread_price_away": -106,
           "spread_price_home": -114,
           "aS": 109.1,
@@ -34637,14 +34638,14 @@
           "marginStd": 16.0,
           "_features": {
             "dTS": 0.03869999999999996,
-            "dTO": -0.02680000000000001,
+            "dTO": -0.027300000000000012,
             "dORR": -0.05627500000000002,
             "dDEF": -7.844999999999999,
             "avgPace": 100.15007500000002
           },
           "_marginFeatures": {
             "dTS": 0.0388,
-            "dTO": 0.0268,
+            "dTO": 0.0273,
             "dORR": -0.0564,
             "dDEF": -7.8568,
             "hca": 1.0,
@@ -34678,7 +34679,7 @@
               "OFF": 0.35,
               "DEF": -0.17,
               "TS": 0.0002,
-              "TO": -0.201,
+              "TO": -0.2015,
               "ORR": 0.0008
             }
           },
@@ -34689,7 +34690,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         46-69-0   (40.0%)   [graded 115]\n  Elite:       46-69-0   (40.0%)   [graded 115]\n\nFAV/DOG (Spread)\n  Favorites:   13-35-0   (27.1%)   [graded 48]\n  Underdogs:   33-34-0   (49.3%)   [graded 67]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/17/2026, 08:46:21 AM"
+      "ranAt": "12/17/2026, 10:46:12 AM"
     }
   ],
   "weights": {
