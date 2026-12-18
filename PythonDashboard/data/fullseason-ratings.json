@@ -33567,6 +33567,85 @@
       },
       "games": [
         {
+          "away": "Portland Trail Blazers",
+          "home": "Indiana Pacers",
+          "line": 2.5,
+          "total": 227.5,
+          "startTimeUTC": "2026-12-18T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -132,
+          "home_ml": 112,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
+          "aS": 115.2,
+          "hS": 111.6,
+          "pT": 226.8,
+          "margin": -1.1,
+          "sDiff": 1.1,
+          "tDiff": -2.8,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Jrue Holiday (out/starter), Damian Lillard (out/starter)",
+          "pHomeCover": 0.4693,
+          "pAwayCover": 0.5306,
+          "pOver": 0.4259,
+          "pUnder": 0.574,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 26,
+          "pCal": 0.5,
+          "marginVar": 204.6,
+          "marginStd": 14.3,
+          "_features": {
+            "dTS": 0.024700000000000055,
+            "dTO": -0.022699999999999998,
+            "dORR": -0.06625000000000003,
+            "dDEF": -3.490000000000009,
+            "avgPace": 101.735
+          },
+          "_marginFeatures": {
+            "dTS": 0.0251,
+            "dTO": 0.0231,
+            "dORR": -0.0674,
+            "dDEF": -3.5507,
+            "hca": 1.0,
+            "_baseline": -1.6685,
+            "_pace": 1.0174
+          },
+          "kalmanAdj": {
+            "home": 4.385,
+            "away": -3.364,
+            "scale": 0.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "_adjDeltas": {
+            "home": {
+              "OFF": -1.5,
+              "DEF": 0.8
+            }
+          },
+          "trends": {
+            "away": "ATS +/- 0.3 \u00b7 Over 34.6% \u00b7 Under 65.4% \u00b7 O/U +/- -3.0",
+            "home": "ATS +/- 2.2 \u00b7 Over 46.2% \u00b7 Under 53.8% \u00b7 O/U +/- -1.9"
+          },
+          "b2bNote": "Indiana Pacers: B2B: OFF -1.5, DEF +0.8",
+          "lv": {
+            "line0": 2.5,
+            "edge0": 0.1,
+            "side0": "home",
+            "at0": "2026-12-17T08:47:44-06:00",
+            "lineLast": 2.5,
+            "atLast": "2026-12-17T20:32:24-06:00"
+          }
+        },
+        {
           "away": "Dallas Mavericks",
           "home": "Philadelphia 76ers",
           "line": -8.5,
@@ -33647,87 +33726,11 @@
             "flagSide": "away",
             "flagAt": "2026-12-17T08:47:44-06:00",
             "lineLast": -8.5,
-            "atLast": "2026-12-17T18:47:47-06:00"
-          }
-        },
-        {
-          "away": "Portland Trail Blazers",
-          "home": "Indiana Pacers",
-          "line": 2.5,
-          "total": 227.5,
-          "startTimeUTC": "2026-12-18T00:10:00.000+00:00",
-          "_book": "FanDuel",
-          "away_ml": -132,
-          "home_ml": 112,
-          "over_ml": -105,
-          "under_ml": -115,
-          "spread_price_away": -105,
-          "spread_price_home": -115,
-          "aS": 115.2,
-          "hS": 111.6,
-          "pT": 226.8,
-          "margin": -1.1,
-          "sDiff": 1.1,
-          "tDiff": -2.8,
-          "sPick": "PASS",
-          "sConf": "low",
-          "oPick": "PASS",
-          "oConf": "low",
-          "injuryNote": "Away: Jrue Holiday (out/starter), Damian Lillard (out/starter)",
-          "pHomeCover": 0.4693,
-          "pAwayCover": 0.5306,
-          "pOver": 0.4259,
-          "pUnder": 0.574,
-          "pCover": null,
-          "pOU": null,
-          "minGP": 26,
-          "pCal": 0.5,
-          "marginVar": 204.6,
-          "marginStd": 14.3,
-          "_features": {
-            "dTS": 0.024700000000000055,
-            "dTO": -0.022699999999999998,
-            "dORR": -0.06625000000000003,
-            "dDEF": -3.490000000000009,
-            "avgPace": 101.735
+            "atLast": "2026-12-17T20:32:24-06:00"
           },
-          "_marginFeatures": {
-            "dTS": 0.0251,
-            "dTO": 0.0231,
-            "dORR": -0.0674,
-            "dDEF": -3.5507,
-            "hca": 1.0,
-            "_baseline": -1.6685,
-            "_pace": 1.0174
-          },
-          "kalmanAdj": {
-            "home": 4.385,
-            "away": -3.364,
-            "scale": 0.0
-          },
-          "h2hAdj": 0,
-          "h2hGames": 0,
-          "h2hRecord": null,
-          "h2hNote": null,
-          "_adjDeltas": {
-            "home": {
-              "OFF": -1.5,
-              "DEF": 0.8
-            }
-          },
-          "trends": {
-            "away": "ATS +/- 0.3 \u00b7 Over 34.6% \u00b7 Under 65.4% \u00b7 O/U +/- -3.0",
-            "home": "ATS +/- 2.2 \u00b7 Over 46.2% \u00b7 Under 53.8% \u00b7 O/U +/- -1.9"
-          },
-          "b2bNote": "Indiana Pacers: B2B: OFF -1.5, DEF +0.8",
-          "lv": {
-            "line0": 2.5,
-            "edge0": 0.1,
-            "side0": "home",
-            "at0": "2026-12-17T08:47:44-06:00",
-            "lineLast": 2.5,
-            "atLast": "2026-12-17T18:47:47-06:00"
-          }
+          "awayScore": 108.0,
+          "homeScore": 111.0,
+          "sResult": "WIN"
         },
         {
           "away": "Atlanta Hawks",
@@ -33798,12 +33801,12 @@
             "side0": "away",
             "at0": "2026-12-17T08:47:44-06:00",
             "lineLast": -4.5,
-            "atLast": "2026-12-17T18:47:47-06:00"
+            "atLast": "2026-12-17T20:32:24-06:00"
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         32-32-0   (50.0%)   [graded 64]\n  Elite:       32-32-0   (50.0%)   [graded 64]\n\nFAV/DOG (Spread)\n  Favorites:   12-13-0   (48.0%)   [graded 25]\n  Underdogs:   20-19-0   (51.3%)   [graded 39]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/17/2026, 06:47:47 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         33-32-0   (50.8%)   [graded 65]\n  Elite:       33-32-0   (50.8%)   [graded 65]\n\nFAV/DOG (Spread)\n  Favorites:   12-13-0   (48.0%)   [graded 25]\n  Underdogs:   21-19-0   (52.5%)   [graded 40]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/17/2026, 08:32:24 PM"
     }
   ],
   "weights": {
@@ -33835,5 +33838,5 @@
     "hca": 0.2,
     "constant": 4.0
   },
-  "residualVar": 204.0
+  "residualVar": 203.5
 }
