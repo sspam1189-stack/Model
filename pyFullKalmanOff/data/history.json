@@ -34795,7 +34795,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.14416239050104937
+        "edgeShrink": 0.1483407460547256
       },
       "weightsNext": {
         "wOFF": 1,
@@ -34817,95 +34817,9 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.14416239050104937
+        "edgeShrink": 0.1483407460547256
       },
       "games": [
-        {
-          "away": "Oklahoma City Thunder",
-          "home": "Charlotte Hornets",
-          "line": 4.5,
-          "total": 211.5,
-          "startTimeUTC": "2026-12-19T00:10:00.000+00:00",
-          "_book": "FanDuel",
-          "away_ml": -168,
-          "home_ml": 142,
-          "over_ml": -112,
-          "under_ml": -108,
-          "spread_price_away": -104,
-          "spread_price_home": -118,
-          "aS": 110.6,
-          "hS": 108.5,
-          "pT": 219.1,
-          "margin": 2.4,
-          "sDiff": 2.4,
-          "tDiff": 5.0,
-          "sPick": "PASS",
-          "sConf": "low",
-          "oPick": "PASS",
-          "oConf": "low",
-          "injuryNote": "Away: Alex Caruso (out/bench) | Home: Coby White (out/starter)",
-          "pHomeCover": 0.5638,
-          "pAwayCover": 0.4361,
-          "pOver": 0.6252,
-          "pUnder": 0.3747,
-          "pCover": null,
-          "pOU": null,
-          "minGP": 25.0,
-          "pCal": 0.509,
-          "marginVar": 222.8,
-          "marginStd": 14.9,
-          "_features": {
-            "dTS": -0.011375000000000024,
-            "dTO": 0.50345,
-            "dORR": 0.057475,
-            "dDEF": -0.6650000000000063,
-            "avgPace": 96.12032500000001
-          },
-          "_marginFeatures": {
-            "dTS": -0.0109,
-            "dTO": -0.4839,
-            "dORR": 0.0552,
-            "dDEF": -0.6392,
-            "hca": 1.0,
-            "_baseline": -3.2655,
-            "_pace": 0.9612
-          },
-          "kalmanAdj": {
-            "home": 2.178,
-            "away": -0.006,
-            "scale": 0.0
-          },
-          "h2hAdj": 0,
-          "h2hGames": 0,
-          "h2hRecord": null,
-          "h2hNote": null,
-          "lineupAdj": {
-            "homeMargin": 1.12,
-            "strength": 0.5,
-            "home": "lineup +0.4 pts (out: Coby White, Kon Knueppel)",
-            "away": "lineup -1.9 pts (out: Chet Holmgren, Jalen Williams, Alex Caruso, Cason Wallace)"
-          },
-          "_adjDeltas": {
-            "away": {
-              "OFF": -0.28,
-              "DEF": 0.539,
-              "TS": 0.0048,
-              "TO": -0.5951,
-              "ORR": 0.0034
-            },
-            "home": {
-              "OFF": -0.565,
-              "DEF": -0.07,
-              "TS": 0.0007,
-              "TO": 0.0052,
-              "ORR": 0.0039
-            }
-          },
-          "trends": {
-            "away": "ATS +/- -2.9 \u00b7 Over 57.7% \u00b7 Under 42.3% \u00b7 O/U +/- -1.7",
-            "home": "ATS +/- -3.4 \u00b7 Over 44.0% \u00b7 Under 56.0% \u00b7 O/U +/- -3.5"
-          }
-        },
         {
           "away": "New York Knicks",
           "home": "Washington Wizards",
@@ -34990,7 +34904,9 @@
           "trends": {
             "away": "ATS +/- -2.1 \u00b7 Over 44.4% \u00b7 Under 55.6% \u00b7 O/U +/- -4.6",
             "home": "ATS +/- -1.1 \u00b7 Over 44.4% \u00b7 Under 55.6% \u00b7 O/U +/- -0.7"
-          }
+          },
+          "awayScore": 105.0,
+          "homeScore": 108.0
         },
         {
           "away": "Golden State Warriors",
@@ -35078,6 +34994,94 @@
             "away": "ATS +/- 0.9 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 1.3",
             "home": "ATS +/- -0.1 \u00b7 Over 53.8% \u00b7 Under 46.2% \u00b7 O/U +/- 1.4"
           }
+        },
+        {
+          "away": "Oklahoma City Thunder",
+          "home": "Charlotte Hornets",
+          "line": 4.5,
+          "total": 211.5,
+          "startTimeUTC": "2026-12-19T00:10:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -168,
+          "home_ml": 142,
+          "over_ml": -112,
+          "under_ml": -108,
+          "spread_price_away": -104,
+          "spread_price_home": -118,
+          "aS": 110.6,
+          "hS": 108.5,
+          "pT": 219.1,
+          "margin": 2.4,
+          "sDiff": 2.4,
+          "tDiff": 5.0,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Alex Caruso (out/bench) | Home: Coby White (out/starter)",
+          "pHomeCover": 0.5638,
+          "pAwayCover": 0.4361,
+          "pOver": 0.6252,
+          "pUnder": 0.3747,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 25.0,
+          "pCal": 0.509,
+          "marginVar": 222.8,
+          "marginStd": 14.9,
+          "_features": {
+            "dTS": -0.011375000000000024,
+            "dTO": 0.50345,
+            "dORR": 0.057475,
+            "dDEF": -0.6650000000000063,
+            "avgPace": 96.12032500000001
+          },
+          "_marginFeatures": {
+            "dTS": -0.0109,
+            "dTO": -0.4839,
+            "dORR": 0.0552,
+            "dDEF": -0.6392,
+            "hca": 1.0,
+            "_baseline": -3.2655,
+            "_pace": 0.9612
+          },
+          "kalmanAdj": {
+            "home": 2.178,
+            "away": -0.006,
+            "scale": 0.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "lineupAdj": {
+            "homeMargin": 1.12,
+            "strength": 0.5,
+            "home": "lineup +0.4 pts (out: Coby White, Kon Knueppel)",
+            "away": "lineup -1.9 pts (out: Chet Holmgren, Jalen Williams, Alex Caruso, Cason Wallace)"
+          },
+          "_adjDeltas": {
+            "away": {
+              "OFF": -0.28,
+              "DEF": 0.539,
+              "TS": 0.0048,
+              "TO": -0.5951,
+              "ORR": 0.0034
+            },
+            "home": {
+              "OFF": -0.565,
+              "DEF": -0.07,
+              "TS": 0.0007,
+              "TO": 0.0052,
+              "ORR": 0.0039
+            }
+          },
+          "trends": {
+            "away": "ATS +/- -2.9 \u00b7 Over 57.7% \u00b7 Under 42.3% \u00b7 O/U +/- -1.7",
+            "home": "ATS +/- -3.4 \u00b7 Over 44.0% \u00b7 Under 56.0% \u00b7 O/U +/- -3.5"
+          },
+          "awayScore": 109.0,
+          "homeScore": 121.0
         },
         {
           "away": "Orlando Magic",
@@ -35812,7 +35816,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         66-49-0   (57.4%)   [graded 115]\n  Elite:       66-49-0   (57.4%)   [graded 115]\n\nFAV/DOG (Spread)\n  Favorites:   14-14-0   (50.0%)   [graded 28]\n  Underdogs:   52-35-0   (59.8%)   [graded 87]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/18/2026, 06:46:51 PM"
+      "ranAt": "12/18/2026, 08:31:41 PM"
     }
   ],
   "weights": {
@@ -35845,5 +35849,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 222.5
+  "residualVar": 222.1
 }
