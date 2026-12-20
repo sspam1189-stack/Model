@@ -235,9 +235,10 @@ def props_lines():
     try:
         shutil.copytree(os.path.join(REPO, "pyNBAPROPS"), os.path.join(root, "pyNBAPROPS"),
                         ignore=shutil.ignore_patterns("__pycache__", "archive", "player_cache", "props_cache"))
+        shutil.copytree(os.path.join(REPO, "core"), os.path.join(root, "core"), ignore=SKIP)
         os.makedirs(os.path.join(root, "PythonDashboard", "data"), exist_ok=True)
         os.makedirs(os.path.join(root, "data", "props_cache", "nba"), exist_ok=True)
-        for sub in ("player_cache", "injury_cache", "espn_cache"):
+        for sub in ("player_cache", "injury_cache", "espn_cache", "b2b_cache"):
             src = os.path.join(REPO, "data", sub, "nba")
             if os.path.isdir(src):
                 shutil.copytree(src, os.path.join(root, "data", sub, "nba"))
