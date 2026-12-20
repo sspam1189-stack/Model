@@ -3,6 +3,8 @@ name: NBA Projection Preview (no commit)
 # Runs all three NBA full-season models on today's live stats and lines with
 # the burn-in lowered, in a throwaway copy, and prints the projections side by
 # side (job summary + log). Writes nothing to the repo.
+# A live preview (no date) also runs the NBA player props in a throwaway copy
+# and prints tonight's picks; nothing is graded, saved or emailed.
 
 on:
   workflow_dispatch:
@@ -44,7 +46,9 @@ jobs:
           clean: true
 
       - name: Install dependencies
-        run: pip install -r pyFull/requirements.txt
+        run: |
+          pip install -r pyFull/requirements.txt
+          pip install -r pyNBAPROPS/requirements.txt
 
       - name: Preview projections
         env:

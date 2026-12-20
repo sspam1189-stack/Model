@@ -224,6 +224,72 @@ def systems_lines(date, runs):
     return out
 
 
+def props_lines():
+    """Tonight's NBA player props, from the props daily run in a throwaway
+    copy (user, 2026-12-20). Same engine, live lines and stats; nothing in the
+    real repo is written, graded or emailed."""
+    import datetime as _dt
+    from zoneinfo import ZoneInfo
+    today = _dt.datetime.now(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d")
+    root = tempfile.mkdtemp(prefix="preview-pyNBAPROPS-")
+    try:
+        shutil.copytree(os.path.join(REPO, "pyNBAPROPS"), os.path.join(root, "pyNBAPROPS"),
+                        ignore=shutil.ignore_patterns("__pycache__", "archive", "player_cache", "props_cache"))
+        os.makedirs(os.path.join(root, "PythonDashboard", "data"), exist_ok=True)
+        os.makedirs(os.path.join(root, "data", "props_cache", "nba"), exist_ok=True)
+        for sub in ("player_cache", "injury_cache", "espn_cache"):
+            src = os.path.join(REPO, "data", sub, "nba")
+            if os.path.isdir(src):
+                shutil.copytree(src, os.path.join(root, "data", sub, "nba"))
+        env = {k: v for k, v in os.environ.items() if not k.startswith("GMAIL") and k != "TO_EMAIL"}
+        p = subprocess.run([sys.executable, "-m", "scripts.run_daily"], cwd=os.path.join(root, "pyNBAPROPS"),
+                           env=env, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=1500)
+        tail = (p.stdout + p.stderr).strip().splitlines()[-12:]
+        print(f"--- pyNBAPROPS run_daily exit {p.returncode}; last lines:")
+        print("\n".join(tail))
+        head = ["## Player props (preview)", ""]
+        if p.returncode != 0:
+            return head + [f"The props run failed (exit {p.returncode}); see the log.", ""]
+        with open(os.path.join(root, "pyNBAPROPS", "data", "nba-props.json"), encoding="utf-8") as f:
+            g = json.load(f)
+        if g.get("date") != today:
+            return head + [f"No props for {today}: the run did not reach today's board "
+                           "(player lines are probably not posted yet).", ""]
+        picks = [x for x in g.get("props", []) if x.get("date") == today
+                 and x.get("pick") not in (None, "PASS") and not x.get("result")]
+        picks.sort(key=lambda x: -(x.get("pCover") or 0))
+        if not picks:
+            return head + [f"No pick clears the thresholds on the current lines "
+                           f"({g.get('totalProjections', '?')} projections).", ""]
+
+        def rows(v):
+            out = ["| Player | Pick | Price | Model % | Proj | Game |", "|---|---|---|---|---|---|"]
+            for x in v:
+                o = x.get("odds")
+                price = "-" if o is None else (f"+{int(o)}" if o > 0 else str(int(o)))
+                pc = x.get("pCover")
+                # cut, never rounded up
+                pct = "-" if pc is None else "{:.1f}%".format(int(pc * 1000 + 1e-6) / 10)
+                out.append("| {0} | {1} {2} {3} | {4} | {5} | {6} | {7} v {8} |".format(
+                    x.get("player"), str(x.get("pick", "")).title(), x.get("line"), x.get("market"),
+                    price, pct, x.get("proj"), x.get("team"), x.get("opp")))
+            return out
+
+        out = head + ["As of this run's lines. Not graded, not saved, not on the dashboard.", ""]
+        plays = [x for x in picks if not x.get("shadow")]
+        shadow = [x for x in picks if x.get("shadow")]
+        if plays:
+            out += ["**Plays**", ""] + rows(plays) + [""]
+        else:
+            out += ["No counted plays.", ""]
+        if shadow:
+            out += ["**Shadow (tracked, not bet)**", ""] + rows(shadow) + [""]
+        return out
+    finally:
+        shutil.rmtree(root, ignore_errors=True)
+
+
 def _days(d0, d1):
     import datetime as dt
     a = dt.date(int(d0[:4]), int(d0[4:6]), int(d0[6:]))
@@ -468,6 +534,8 @@ def main():
                     help="with --date/--to: replay (and --seed) just this model, e.g. pyFullKalmanOff")
     ap.add_argument("--seed", action="store_true",
                     help="with --date/--to: write the replayed days into each model's live history.json")
+    ap.add_argument("--no-props", action="store_true",
+                    help="live preview: skip the player props section")
     a = ap.parse_args()
     if a.only:
         global MODELS, TRACKED, AGREE
@@ -514,6 +582,11 @@ def main():
             lines += systems_lines(dates[0], out[dates[0]])
         except Exception as e:
             lines += [f"(system plays preview failed: {e})", ""]
+        if not a.no_props:
+            try:
+                lines += props_lines()
+            except Exception as e:
+                lines += ["## Player props (preview)", "", f"(player props preview failed: {e})", ""]
     if len(dates) > 1:
         lines += ["## Total", "", "Plays (engine-fired, 1u/2u): " + ", ".join(
             _rec(n, total[m]) for m, n in TRACKED)]
