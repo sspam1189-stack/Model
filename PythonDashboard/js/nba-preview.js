@@ -213,16 +213,10 @@ function nbapTakeCard(d) {
   games.forEach(g => {
     const o = (g.official || {}).pyFullKalmanOff || ((g.models.pyFullKalmanOff || {}).units ? g.models.pyFullKalmanOff : null);
     if (!o || !o.units) return;
-    // KalmanOff 1u where Full Season has the same side at 2u: 0-8 by official
-    // plays through Dec 5, so it is flagged SKIP (user, 2026-12-06). The Systems tab cards
-    // the other side as "Fade KalmanOff 1u / Full Season 2u".
-    // exact, like the model: an official KalmanOff play is compared with Full
-    // Season's OFFICIAL play only (never its percentage); before the official
-    // run exists, both come from the preview
-    const koOfficial = !!(g.official || {}).pyFullKalmanOff;
-    const f = koOfficial ? (g.official || {}).pyFull : ((g.models.pyFull || {}).units ? g.models.pyFull : null);
-    const skip = o.units === 1 && !!f && f.units === 2 && f.side === o.side;
-    ko.push({ g, team: o.side === 'home' ? g.home : g.away, play: nbapPlay(g, o.side), units: o.units, p: o.p, res: o.result, skip });
+    // The SKIP flag on a KalmanOff 1u play with Full Season at 2u on the same
+    // side: removed 2026-12-16, restored 2026-12-17, removed again 2026-12-20
+    // (user). The fade system behind it is in shadow.
+    ko.push({ g, team: o.side === 'home' ? g.home : g.away, play: nbapPlay(g, o.side), units: o.units, p: o.p, res: o.result });
   });
   // system plays that pass the rules
   let sys = [], sysNote = '';
@@ -260,10 +254,9 @@ function nbapTakeCard(d) {
       ${v.lead.market !== 'total' && koTeams.has(v.lead.game + '|' + v.lead.team) ? tag('ALSO KALMANOFF') : ''}</div>`).join('')
     : `<div style="color:${NBAP_DIM}">${sysNote || 'No system play passes the rules on the current card.'}</div>`;
   const koHtml = ko.length ? ko.sort((a, b) => b.units - a.units || String(a.g.start || '').localeCompare(String(b.g.start || '')))
-      .map(x => `<div style="padding:3px 0">${mark(x.res, x.g.start)}<b${x.skip ? ` style="text-decoration:line-through;color:${NBAP_DIM}"` : ''}>${nbapEsc(x.play)}</b>
+      .map(x => `<div style="padding:3px 0">${mark(x.res, x.g.start)}<b>${nbapEsc(x.play)}</b>
       <span style="color:${x.units === 2 ? '#3fb950' : '#58a6ff'};font-weight:700"> ${x.units}u</span>
       <span style="color:${NBAP_DIM}">${x.p != null ? nbapPct(x.p) + ' · ' : ''}${nbapTime(x.g.start)} · ${nbapEsc(nbapNick(x.g.away))} @ ${nbapEsc(nbapNick(x.g.home))}</span>
-      ${x.skip ? `<span style="display:inline-block;margin-left:8px;padding:0 6px;border-radius:3px;font-size:10px;font-weight:700;background:rgba(248,81,73,.2);color:#f85149;white-space:nowrap">SKIP · FULL SEASON 2U</span>` : ''}
       ${sysTeams.has(x.g.away + ' @ ' + x.g.home + '|' + x.team) ? tag('ALSO A SYSTEM PLAY') : ''}</div>`).join('')
     : `<div style="color:${NBAP_DIM}">No KalmanOff play today.</div>`;
   const tr = nbapTakeTrack(d);
