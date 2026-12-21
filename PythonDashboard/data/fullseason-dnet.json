@@ -34232,7 +34232,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.0005729439739157485
+        "edgeShrink": 0.0022226533223076036
       },
       "weightsNext": {
         "wOFF": 1,
@@ -34254,7 +34254,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.0005729439739157485
+        "edgeShrink": 0.0022226533223076036
       },
       "games": [
         {
@@ -34318,8 +34318,8 @@
           "h2hNote": null,
           "stakeUnits": 1,
           "trends": {
-            "away": "ATS +/- -0.6 \u00b7 Over 42.9% \u00b7 Under 57.1% \u00b7 O/U +/- -1.0",
-            "home": "ATS +/- 0.8 \u00b7 Over 66.7% \u00b7 Under 33.3% \u00b7 O/U +/- 3.2"
+            "away": "ATS +/- -0.7 \u00b7 Over 41.4% \u00b7 Under 58.6% \u00b7 O/U +/- -1.6",
+            "home": "ATS +/- 0.9 \u00b7 Over 64.3% \u00b7 Under 35.7% \u00b7 O/U +/- 2.5"
           },
           "awayScore": 102.0,
           "homeScore": 105.0,
@@ -34401,9 +34401,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 2.3 \u00b7 Over 64.3% \u00b7 Under 35.7% \u00b7 O/U +/- 4.5",
-            "home": "ATS +/- 0.1 \u00b7 Over 51.8% \u00b7 Under 48.2% \u00b7 O/U +/- 1.3"
-          }
+            "away": "ATS +/- 1.8 \u00b7 Over 62.1% \u00b7 Under 37.9% \u00b7 O/U +/- 4.0",
+            "home": "ATS +/- 0.5 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 0.9"
+          },
+          "awayScore": 106.0,
+          "homeScore": 108.0
         },
         {
           "away": "Phoenix Suns",
@@ -34480,9 +34482,12 @@
           },
           "stakeUnits": 1,
           "trends": {
-            "away": "ATS +/- -0.9 \u00b7 Over 55.6% \u00b7 Under 44.4% \u00b7 O/U +/- 3.6",
-            "home": "ATS +/- 6.1 \u00b7 Over 48.3% \u00b7 Under 51.7% \u00b7 O/U +/- -2.6"
-          }
+            "away": "ATS +/- -0.4 \u00b7 Over 53.6% \u00b7 Under 46.4% \u00b7 O/U +/- 2.8",
+            "home": "ATS +/- 5.4 \u00b7 Over 46.7% \u00b7 Under 53.3% \u00b7 O/U +/- -3.2"
+          },
+          "awayScore": 105.0,
+          "homeScore": 96.0,
+          "sResult": "WIN"
         },
         {
           "away": "Utah Jazz",
@@ -34796,49 +34801,49 @@
         {
           "away": "Golden State Warriors",
           "home": "Milwaukee Bucks",
-          "line": 3.5,
-          "total": 232.5,
+          "line": 8.5,
+          "total": 234.5,
           "startTimeUTC": "2026-12-21T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -162,
-          "home_ml": 136,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -115,
-          "spread_price_home": -105,
+          "away_ml": -335,
+          "home_ml": 270,
+          "over_ml": -106,
+          "under_ml": -114,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
           "aS": 115.2,
           "hS": 113.7,
           "pT": 228.9,
-          "margin": 2.0,
-          "sDiff": 2.0,
-          "tDiff": -4.9,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": 7.0,
+          "sDiff": 7.0,
+          "tDiff": -7.1,
+          "sPick": "Milwaukee Bucks +8.5",
+          "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: Draymond Green (out/bench) | Home: Nate Ament (out/bench)",
-          "pHomeCover": 0.5468,
-          "pAwayCover": 0.4531,
-          "pOver": 0.3917,
-          "pUnder": 0.6082,
-          "pCover": null,
+          "injuryNote": "Away: De'Anthony Melton (out/bench), Draymond Green (out/bench) | Home: Tyler Herro (out/star), Nate Ament (out/bench)",
+          "pHomeCover": 0.6599,
+          "pAwayCover": 0.34,
+          "pOver": 0.345,
+          "pUnder": 0.6549,
+          "pCover": 0.6599,
           "pOU": null,
           "minGP": 27.0,
           "pCal": 0.5,
-          "marginVar": 289.2,
+          "marginVar": 288.4,
           "marginStd": 17.0,
           "_features": {
-            "dTS": -0.020850000000000146,
-            "dTO": 0.631825,
-            "dORR": -0.03460000000000002,
-            "dDEF": -3.444999999999993,
+            "dTS": -0.02497499999999997,
+            "dTO": 0.866425,
+            "dORR": -0.03325000000000006,
+            "dDEF": -3.039999999999992,
             "avgPace": 99.73162500000001
           },
           "_marginFeatures": {
-            "dTS": -0.0208,
-            "dTO": -0.6301,
-            "dORR": -0.0345,
-            "dDEF": -6.8913,
+            "dTS": -0.0249,
+            "dTO": -0.8641,
+            "dORR": -0.0332,
+            "dDEF": -6.9213,
             "hca": 1.0,
             "_baseline": 0.0,
             "_pace": 0.9973
@@ -34854,20 +34859,21 @@
           "h2hNote": null,
           "_adjDeltas": {
             "away": {
-              "OFF": 0.245,
-              "DEF": -0.245,
-              "TS": 0.0079,
-              "TO": -0.7441,
-              "ORR": 0.0002
+              "OFF": 0.545,
+              "DEF": -0.225,
+              "TS": 0.0105,
+              "TO": -0.9993,
+              "ORR": 0.0011
             },
             "home": {
-              "OFF": 0.11,
-              "DEF": -0.195,
-              "TS": 0.0009,
-              "TO": 0.1191,
-              "ORR": -0.0001
+              "OFF": -0.17,
+              "DEF": -0.715,
+              "TS": -0.002,
+              "TO": 0.1768,
+              "ORR": 0.0025
             }
           },
+          "stakeUnits": 2,
           "trends": {
             "away": "ATS +/- 0.6 \u00b7 Over 48.2% \u00b7 Under 51.8% \u00b7 O/U +/- 1.2",
             "home": "ATS +/- -1.7 \u00b7 Over 58.6% \u00b7 Under 41.4% \u00b7 O/U +/- 1.5"
@@ -34876,49 +34882,49 @@
         {
           "away": "Detroit Pistons",
           "home": "Boston Celtics",
-          "line": -9.5,
+          "line": -8.5,
           "total": 214.5,
           "startTimeUTC": "2026-12-21T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 300,
-          "home_ml": -375,
+          "away_ml": 270,
+          "home_ml": -335,
           "over_ml": -112,
           "under_ml": -108,
-          "spread_price_away": -115,
-          "spread_price_home": -105,
-          "aS": 103.9,
-          "hS": 114.7,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
+          "aS": 104.1,
+          "hS": 114.5,
           "pT": 218.6,
-          "margin": 1.3,
-          "sDiff": 1.3,
+          "margin": 1.9,
+          "sDiff": 1.9,
           "tDiff": 1.4,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": null,
-          "pHomeCover": 0.5304,
-          "pAwayCover": 0.4695,
+          "injuryNote": "Home: Neemias Queta (out/bench)",
+          "pHomeCover": 0.5445,
+          "pAwayCover": 0.4554,
           "pOver": 0.5313,
           "pUnder": 0.4686,
           "pCover": null,
           "pOU": null,
           "minGP": 27.0,
           "pCal": 0.5,
-          "marginVar": 288.7,
+          "marginVar": 287.8,
           "marginStd": 17.0,
           "_features": {
-            "dTS": 0.01517500000000005,
-            "dTO": 0.008874999999999966,
-            "dORR": 0.038687499999999986,
-            "dDEF": 2.102499999999992,
+            "dTS": 0.011612500000000137,
+            "dTO": -0.2609,
+            "dORR": 0.0350125,
+            "dDEF": 1.873749999999987,
             "avgPace": 97.29775000000001
           },
           "_marginFeatures": {
-            "dTS": 0.0148,
-            "dTO": -0.0086,
-            "dORR": 0.0376,
-            "dDEF": 6.4023,
+            "dTS": 0.0113,
+            "dTO": 0.2539,
+            "dORR": 0.0341,
+            "dDEF": 5.9681,
             "hca": 1.0,
             "_baseline": 0.0,
             "_pace": 0.973
@@ -34932,6 +34938,15 @@
           "h2hGames": 0,
           "h2hRecord": null,
           "h2hNote": null,
+          "_adjDeltas": {
+            "home": {
+              "OFF": -0.29,
+              "DEF": 0.305,
+              "TS": -0.0047,
+              "TO": -0.3597,
+              "ORR": -0.0049
+            }
+          },
           "trends": {
             "away": "ATS +/- 1.1 \u00b7 Over 51.8% \u00b7 Under 48.2% \u00b7 O/U +/- -0.6",
             "home": "ATS +/- 2.2 \u00b7 Over 44.8% \u00b7 Under 55.2% \u00b7 O/U +/- -1.8"
@@ -34961,15 +34976,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Aaron Gordon (out/bench)",
-          "pHomeCover": 0.3981,
-          "pAwayCover": 0.6018,
-          "pOver": 0.4114,
-          "pUnder": 0.5885,
-          "pCover": 0.6018,
+          "pHomeCover": 0.3979,
+          "pAwayCover": 0.602,
+          "pOver": 0.4113,
+          "pUnder": 0.5886,
+          "pCover": 0.602,
           "pOU": null,
           "minGP": 26.0,
           "pCal": 0.5,
-          "marginVar": 290.4,
+          "marginVar": 289.6,
           "marginStd": 17.0,
           "_features": {
             "dTS": -0.022616250000000004,
@@ -35003,8 +35018,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         69-81-0   (46.0%)   [graded 150]\n  Elite:       69-81-0   (46.0%)   [graded 150]\n\nFAV/DOG (Spread)\n  Favorites:   30-40-0   (42.9%)   [graded 70]\n  Underdogs:   39-41-0   (48.8%)   [graded 80]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/20/2026, 04:46:58 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         70-81-0   (46.4%)   [graded 151]\n  Elite:       70-81-0   (46.4%)   [graded 151]\n\nFAV/DOG (Spread)\n  Favorites:   30-40-0   (42.9%)   [graded 70]\n  Underdogs:   40-41-0   (49.4%)   [graded 81]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/20/2026, 06:47:18 PM"
     }
   ],
   "weights": {
@@ -35037,5 +35052,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 271.4
+  "residualVar": 270.6
 }

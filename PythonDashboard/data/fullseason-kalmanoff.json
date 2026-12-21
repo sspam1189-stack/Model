@@ -36298,7 +36298,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.15599350476317592
+        "edgeShrink": 0.15918544352809177
       },
       "weightsNext": {
         "wOFF": 1,
@@ -36320,7 +36320,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.15599350476317592
+        "edgeShrink": 0.15918544352809177
       },
       "games": [
         {
@@ -36389,8 +36389,8 @@
             "away": "lineup -0.1 pts (out: Justin Champagnie, Tristan Vukcevic, Jamir Watkins)"
           },
           "trends": {
-            "away": "ATS +/- -0.6 \u00b7 Over 42.9% \u00b7 Under 57.1% \u00b7 O/U +/- -1.0",
-            "home": "ATS +/- 0.8 \u00b7 Over 66.7% \u00b7 Under 33.3% \u00b7 O/U +/- 3.2"
+            "away": "ATS +/- -0.7 \u00b7 Over 41.4% \u00b7 Under 58.6% \u00b7 O/U +/- -1.6",
+            "home": "ATS +/- 0.9 \u00b7 Over 64.3% \u00b7 Under 35.7% \u00b7 O/U +/- 2.5"
           },
           "awayScore": 102.0,
           "homeScore": 105.0
@@ -36477,9 +36477,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- 2.3 \u00b7 Over 64.3% \u00b7 Under 35.7% \u00b7 O/U +/- 4.5",
-            "home": "ATS +/- 0.1 \u00b7 Over 51.8% \u00b7 Under 48.2% \u00b7 O/U +/- 1.3"
-          }
+            "away": "ATS +/- 1.8 \u00b7 Over 62.1% \u00b7 Under 37.9% \u00b7 O/U +/- 4.0",
+            "home": "ATS +/- 0.5 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 0.9"
+          },
+          "awayScore": 106.0,
+          "homeScore": 108.0
         },
         {
           "away": "Phoenix Suns",
@@ -36561,9 +36563,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- -0.9 \u00b7 Over 55.6% \u00b7 Under 44.4% \u00b7 O/U +/- 3.6",
-            "home": "ATS +/- 6.1 \u00b7 Over 48.3% \u00b7 Under 51.7% \u00b7 O/U +/- -2.6"
-          }
+            "away": "ATS +/- -0.4 \u00b7 Over 53.6% \u00b7 Under 46.4% \u00b7 O/U +/- 2.8",
+            "home": "ATS +/- 5.4 \u00b7 Over 46.7% \u00b7 Under 53.3% \u00b7 O/U +/- -3.2"
+          },
+          "awayScore": 105.0,
+          "homeScore": 96.0
         },
         {
           "away": "Utah Jazz",
@@ -36901,51 +36905,51 @@
         {
           "away": "Golden State Warriors",
           "home": "Milwaukee Bucks",
-          "line": 3.5,
-          "total": 232.5,
+          "line": 8.5,
+          "total": 234.5,
           "startTimeUTC": "2026-12-21T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -162,
-          "home_ml": 136,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -115,
-          "spread_price_home": -105,
-          "aS": 117.0,
-          "hS": 111.6,
-          "pT": 228.6,
-          "margin": -1.9,
-          "sDiff": 1.9,
-          "tDiff": -4.9,
+          "away_ml": -335,
+          "home_ml": 270,
+          "over_ml": -106,
+          "under_ml": -114,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
+          "aS": 117.8,
+          "hS": 110.7,
+          "pT": 228.5,
+          "margin": 1.4,
+          "sDiff": 1.4,
+          "tDiff": -7.1,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: Draymond Green (out/bench) | Home: Nate Ament (out/bench)",
-          "pHomeCover": 0.449,
-          "pAwayCover": 0.5509,
-          "pOver": 0.3765,
-          "pUnder": 0.6234,
+          "injuryNote": "Away: De'Anthony Melton (out/bench), Draymond Green (out/bench) | Home: Tyler Herro (out/star), Nate Ament (out/bench)",
+          "pHomeCover": 0.5376,
+          "pAwayCover": 0.4623,
+          "pOver": 0.3239,
+          "pUnder": 0.676,
           "pCover": null,
           "pOU": null,
           "minGP": 27.0,
-          "pCal": 0.508,
-          "marginVar": 220.6,
-          "marginStd": 14.9,
+          "pCal": 0.506,
+          "marginVar": 219.8,
+          "marginStd": 14.8,
           "_features": {
-            "dTS": -0.020850000000000146,
-            "dTO": 0.631825,
-            "dORR": -0.03460000000000002,
-            "dDEF": -3.444999999999993,
+            "dTS": -0.02497499999999997,
+            "dTO": 0.866425,
+            "dORR": -0.03325000000000006,
+            "dDEF": -3.039999999999992,
             "avgPace": 99.73162500000001
           },
           "_marginFeatures": {
-            "dTS": -0.0208,
-            "dTO": -0.6301,
-            "dORR": -0.0345,
-            "dDEF": -3.4357,
+            "dTS": -0.0249,
+            "dTO": -0.8641,
+            "dORR": -0.0332,
+            "dDEF": -3.0318,
             "hca": 1.0,
-            "_baseline": -5.5356,
+            "_baseline": -7.3094,
             "_pace": 0.9973
           },
           "kalmanAdj": {
@@ -36958,25 +36962,25 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -2.08,
+            "homeMargin": -3.42,
             "strength": 0.5,
-            "home": "lineup -0.5 pts (out: Jaime Jaquez Jr., Myles Turner, Caris LeVert, Nate Ament)",
-            "away": "lineup +3.6 pts (out: Jimmy Butler III, Moses Moody, Draymond Green)"
+            "home": "lineup -2.6 pts (out: Tyler Herro, Jaime Jaquez Jr., Myles Turner, Caris LeVert)",
+            "away": "lineup +4.2 pts (out: Jimmy Butler III, De'Anthony Melton, Moses Moody, Draymond Green)"
           },
           "_adjDeltas": {
             "away": {
-              "OFF": 0.245,
-              "DEF": -0.245,
-              "TS": 0.0079,
-              "TO": -0.7441,
-              "ORR": 0.0002
+              "OFF": 0.545,
+              "DEF": -0.225,
+              "TS": 0.0105,
+              "TO": -0.9993,
+              "ORR": 0.0011
             },
             "home": {
-              "OFF": 0.11,
-              "DEF": -0.195,
-              "TS": 0.0009,
-              "TO": 0.1191,
-              "ORR": -0.0001
+              "OFF": -0.17,
+              "DEF": -0.715,
+              "TS": -0.002,
+              "TO": 0.1768,
+              "ORR": 0.0025
             }
           },
           "trends": {
@@ -36987,51 +36991,51 @@
         {
           "away": "Detroit Pistons",
           "home": "Boston Celtics",
-          "line": -9.5,
+          "line": -8.5,
           "total": 214.5,
           "startTimeUTC": "2026-12-21T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 300,
-          "home_ml": -375,
+          "away_ml": 270,
+          "home_ml": -335,
           "over_ml": -112,
           "under_ml": -108,
-          "spread_price_away": -115,
-          "spread_price_home": -105,
-          "aS": 106.8,
-          "hS": 115.3,
-          "pT": 222.1,
-          "margin": -1.0,
-          "sDiff": 1.0,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
+          "aS": 107.1,
+          "hS": 114.9,
+          "pT": 222.0,
+          "margin": -0.7,
+          "sDiff": 0.7,
           "tDiff": 1.4,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": null,
-          "pHomeCover": 0.4731,
-          "pAwayCover": 0.5268,
-          "pOver": 0.5357,
-          "pUnder": 0.4642,
+          "injuryNote": "Home: Neemias Queta (out/bench)",
+          "pHomeCover": 0.4812,
+          "pAwayCover": 0.5187,
+          "pOver": 0.5358,
+          "pUnder": 0.4641,
           "pCover": null,
           "pOU": null,
           "minGP": 27.0,
-          "pCal": 0.504,
-          "marginVar": 221.2,
+          "pCal": 0.503,
+          "marginVar": 220.6,
           "marginStd": 14.9,
           "_features": {
-            "dTS": 0.01517500000000005,
-            "dTO": 0.008874999999999966,
-            "dORR": 0.038687499999999986,
-            "dDEF": 2.102499999999992,
+            "dTS": 0.011612500000000137,
+            "dTO": -0.2609,
+            "dORR": 0.0350125,
+            "dDEF": 1.873749999999987,
             "avgPace": 97.29775000000001
           },
           "_marginFeatures": {
-            "dTS": 0.0148,
-            "dTO": -0.0086,
-            "dORR": 0.0376,
-            "dDEF": 2.0457,
+            "dTS": 0.0113,
+            "dTO": 0.2539,
+            "dORR": 0.0341,
+            "dDEF": 1.8232,
             "hca": 1.0,
-            "_baseline": 6.1166,
+            "_baseline": 5.63,
             "_pace": 0.973
           },
           "kalmanAdj": {
@@ -37044,10 +37048,19 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 1.76,
+            "homeMargin": 1.48,
             "strength": 0.5,
-            "home": null,
-            "away": "lineup -3.6 pts (out: Cade Cunningham, Jalen Duren, Paul Reed, Javonte Green)"
+            "home": "lineup -0.7 pts (out: Neemias Queta)",
+            "away": "lineup -3.6 pts (out: Cade Cunningham, Jalen Duren, Taurean Prince)"
+          },
+          "_adjDeltas": {
+            "home": {
+              "OFF": -0.29,
+              "DEF": 0.305,
+              "TS": -0.0047,
+              "TO": -0.3597,
+              "ORR": -0.0049
+            }
           },
           "trends": {
             "away": "ATS +/- 1.1 \u00b7 Over 51.8% \u00b7 Under 48.2% \u00b7 O/U +/- -0.6",
@@ -37080,13 +37093,13 @@
           "injuryNote": "Home: Aaron Gordon (out/bench)",
           "pHomeCover": 0.4568,
           "pAwayCover": 0.5431,
-          "pOver": 0.3981,
-          "pUnder": 0.6018,
+          "pOver": 0.398,
+          "pUnder": 0.6019,
           "pCover": null,
           "pOU": null,
           "minGP": 26.0,
           "pCal": 0.507,
-          "marginVar": 218.5,
+          "marginVar": 218.0,
           "marginStd": 14.8,
           "_features": {
             "dTS": -0.022616250000000004,
@@ -37120,7 +37133,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         69-51-0   (57.5%)   [graded 120]\n  Elite:       69-51-0   (57.5%)   [graded 120]\n\nFAV/DOG (Spread)\n  Favorites:   14-14-0   (50.0%)   [graded 28]\n  Underdogs:   55-37-0   (59.8%)   [graded 92]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/20/2026, 04:46:37 PM"
+      "ranAt": "12/20/2026, 06:46:54 PM"
     }
   ],
   "weights": {
@@ -37153,5 +37166,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 218.2
+  "residualVar": 217.7
 }
