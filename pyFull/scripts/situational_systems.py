@@ -560,54 +560,13 @@ SYSTEMS = [
         "test": lambda r: (r.get("_ko_u") is not None and r.get("_fs_u") is not None
                            and r["_ko_u"] >= 1 and r["_fs_u"] == 0),
     },
-    {
-        "id": "fade_fs_only_ats", "tier": "candidate", "status": CARD, "market": "spread", "side": "TEAM",
-        "label": "Full Season plays the other side, KalmanOff does not -> fade it",
-        "name": (
-            "Fade Full Season-only play"),
-        "rule": (
-            "Full Season has the OPPONENT at 58%+ to cover (line inside 18) "
-            "and KalmanOff does not have that play -> back this team ATS."),
-        "why": (
-            "Fade Full Season plays that KalmanOff does not share. 16-6 in "
-            "2026-27 through Nov 24, in-sample: 1-1 in the warm-up through "
-            "Nov 8 (58%+ counted as a play), 15-5 on official plays after. No "
-            "earlier season to test on. Carded 2026-11-25."),
-        "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
-        "mechanism": (
-            "The mirror of KalmanOff-only play: a play that exists only "
-            "because of the Kalman correction has lost. Two weeks of it, on "
-            "few games."),
-        "test": lambda r: (r.get("_fs_ou") is not None and r.get("_ko_ou") is not None
-                           and r["_fs_ou"] >= 1 and r["_ko_ou"] == 0),
-    },
-    {
-        # Added 2026-12-06 (user decision), CARD from the start. Eight games,
-        # all 2026-27, found after the fact. Nothing is back-filled.
-        # 2026-12-15 (user): CARD -> SHADOW. 2-3 on the plays logged since it
-        # was added (1-10 for the faded side on the games it was found on). The SKIP flag on the matching KalmanOff play is separate
-        # and stays.
-        "id": "fade_ko1_fs2_ats", "tier": "watch", "status": SHADOW, "market": "spread", "side": "TEAM",
-        "label": "KalmanOff 1u and Full Season 2u on the other team -> back this side",
-        "name": (
-            "Fade KalmanOff 1u / Full Season 2u"),
-        "rule": (
-            "KalmanOff has the OTHER team as a 1u play (58% to under 65%) and "
-            "Full Season has that same team as a 2u play (65%+) -> back this "
-            "team ATS."),
-        "why": (
-            "Fade the play when Full Season is the more confident of the two "
-            "models. Those plays went 1-10 in 2026-27 through Dec 5, "
-            "in-sample: 1-2 in the warm-up through Nov 8 (58%+ counted as a "
-            "play), 0-8 on official plays after. No earlier season to test "
-            "on. Carded 2026-12-06."),
-        "backtest": {"w": 0, "l": 0, "units": None, "roi": None, "priced": "none"},
-        "mechanism": (
-            "KalmanOff wins where it disagrees with Full Season. Here Full "
-            "Season is shouting and KalmanOff only agrees quietly, so the "
-            "play is mostly the Kalman correction's opinion."),
-        "test": lambda r: r.get("_ko_ou") == 1 and r.get("_fs_ou") == 2,
-    },
+    # fade_fs_only_ats (Fade Full Season-only play) REMOVED 2026-12-21 (user): Full
+    # Season went 18-10 in the week of Dec 14-20 and the fade 5-8. 36-24 +8.7u on
+    # its logged plays overall. Its ledger rows stay in the log; the definition is
+    # in git history.
+    # fade_ko1_fs2_ats (Fade KalmanOff 1u / Full Season 2u) REMOVED 2026-12-21
+    # (user), after six days in shadow. Its ledger rows stay in the log; the
+    # definition is in git history.
     {
         # CARDED 2026-12-05 (user decision), a few hours after it was added.
         # Added 2026-12-05 (user decision), SHADOW: graded forward, never bet.
@@ -725,6 +684,8 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: data/archive/blowout_dog_ml_over_250.json.
 #: 2026-12-15 (user): Fade KalmanOff 1u / Full Season 2u CARD -> SHADOW. The dashboard's SKIP
 #: flag on the KalmanOff play is unchanged.
+#: 2026-12-21 (user): Fade Full Season-only play and Fade KalmanOff 1u / Full Season 2u REMOVED
+#: from the registry (Full Season 18-10 and KalmanEarly 18-9 in the week of Dec 14-20).
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).

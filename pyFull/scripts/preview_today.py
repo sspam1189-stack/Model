@@ -199,10 +199,8 @@ def systems_lines(date, runs):
             fired = []
             if ku >= 1 and fu == 0:
                 fired.append("ko_only_ats")
-            if fou >= 1 and kou == 0:      # fade a Full Season play KalmanOff does not share
-                fired.append("fade_fs_only_ats")
-            if kou == 1 and fou == 2:      # fade KalmanOff 1u where Full Season is 2u
-                fired.append("fade_ko1_fs2_ats")
+            # the two fade systems (Full Season-only, KalmanOff 1u / Full Season
+            # 2u) were removed from the registry 2026-12-21
             for sid in fired:
                 plays.append({**base, "system": sid, "status": names.get(sid, ("", "card"))[1]})
     if not plays:
