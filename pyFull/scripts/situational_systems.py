@@ -630,7 +630,9 @@ SYSTEMS = [
     },
     {
         # Added 2026-12-05 (user decision), SHADOW. Same scan, same caveat.
-        "id": "home_b2b_over", "tier": "watch", "status": SHADOW, "market": "total", "side": "OVER",
+        # 2026-12-21 (user): SHADOW -> CARD. 5-1 on the plays logged since
+        # Dec 14; 22-13 this season through Dec 4, in-sample; 71-74 in 2025-26.
+        "id": "home_b2b_over", "tier": "candidate", "status": CARD, "market": "total", "side": "OVER",
         "label": "Home team on a back-to-back, visitor rested -> OVER",
         "name": (
             "Home back-to-back over"),
@@ -640,7 +642,8 @@ SYSTEMS = [
         "why": (
             "Home team on a back-to-back -> over. 22-13 in 2026-27 through "
             "Dec 4 (16-8 before Nov 15, 6-5 after), in-sample. 71-74 in "
-            "2025-26. Shadow from 2026-12-05."),
+            "2025-26. Shadow from 2026-12-05; 5-1 on the plays logged "
+            "Dec 14-20. Carded 2026-12-21."),
         "backtest": {"w": 71, "l": 74, "units": -10.4, "roi": -0.072, "priced": "assumed -110"},
         "mechanism": (
             "Tired legs at home defend worse. Last season says there is "
@@ -686,6 +689,7 @@ BY_ID = {s["id"]: s for s in SYSTEMS}
 #: flag on the KalmanOff play is unchanged.
 #: 2026-12-21 (user): Fade Full Season-only play and Fade KalmanOff 1u / Full Season 2u REMOVED
 #: from the registry (Full Season 18-10 and KalmanEarly 18-9 in the week of Dec 14-20).
+#: 2026-12-21 (user): Home back-to-back over SHADOW -> CARD.
 #: 2026-12-08 (user): Road team off an under and Two strong teams under added, CARD.
 #: Their games before Dec 8 are back-filled as shadow history (hist).
 #: 2026-12-07 (user): Juiced side ATS CARD -> SHADOW (29-32 since it was carded).
