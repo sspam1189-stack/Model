@@ -225,6 +225,16 @@ function nbapTakeCard(d) {
     const skip = o.units === 1 && !!f && f.units === 2 && f.side === o.side;
     ko.push({ g, team: o.side === 'home' ? g.home : g.away, play: nbapPlay(g, o.side), units: o.units, p: o.p, res: o.result, skip });
   });
+  // KalmanEarly's 1u plays on games KalmanOff has no play on (user,
+  // 2026-12-21): 28-22 since Nov 9 and 18-8 in the three weeks to Dec 20.
+  // Its 2u plays (17-31) and the plays KalmanOff shares are left out.
+  const koGames = new Set(ko.map(x => x.g.away + ' @ ' + x.g.home));
+  const ke = [];
+  games.forEach(g => {
+    const e = (g.official || {}).pyFullKalmanEarly || ((g.models.pyFullKalmanEarly || {}).units ? g.models.pyFullKalmanEarly : null);
+    if (!e || e.units !== 1 || koGames.has(g.away + ' @ ' + g.home)) return;
+    ke.push({ g, team: e.side === 'home' ? g.home : g.away, play: nbapPlay(g, e.side), p: e.p, res: e.result });
+  });
   // system plays that pass the rules
   let sys = [], sysNote = '';
   const haveRules = typeof nbasVerdicts === 'function';
@@ -267,6 +277,12 @@ function nbapTakeCard(d) {
       ${x.skip ? `<span style="display:inline-block;margin-left:8px;padding:0 6px;border-radius:3px;font-size:10px;font-weight:700;background:rgba(248,81,73,.2);color:#f85149;white-space:nowrap">SKIP · FULL SEASON 2U</span>` : ''}
       ${sysTeams.has(x.g.away + ' @ ' + x.g.home + '|' + x.team) ? tag('ALSO A SYSTEM PLAY') : ''}</div>`).join('')
     : `<div style="color:${NBAP_DIM}">No KalmanOff play today.</div>`;
+  const keHtml = ke.length ? ke.sort((a, b) => String(a.g.start || '').localeCompare(String(b.g.start || '')))
+      .map(x => `<div style="padding:3px 0">${mark(x.res, x.g.start)}<b>${nbapEsc(x.play)}</b>
+      <span style="color:#58a6ff;font-weight:700"> 1u</span>
+      <span style="color:${NBAP_DIM}">${x.p != null ? nbapPct(x.p) + ' · ' : ''}${nbapTime(x.g.start)} · ${nbapEsc(nbapNick(x.g.away))} @ ${nbapEsc(nbapNick(x.g.home))}</span>
+      ${sysTeams.has(x.g.away + ' @ ' + x.g.home + '|' + x.team) ? tag('ALSO A SYSTEM PLAY') : ''}</div>`).join('')
+    : `<div style="color:${NBAP_DIM}">No KalmanEarly 1u play on a game KalmanOff is off today.</div>`;
   const tr = nbapTakeTrack(d);
   // ROI on 1u risked per graded play
   const roiTag = r => ' ' + nbapRoi(r);
@@ -276,6 +292,7 @@ function nbapTakeCard(d) {
       <span style="color:${NBAP_DIM};font-weight:400;font-size:11px">every play today, started games included</span></div>
     ${box('System plays' + recTag(tr.sys), '#3fb950', '63,185,80', sysHtml + nbapTakeWeeks(tr, d.today))}
     ${box('KalmanOff plays', '#58a6ff', '88,166,255', koHtml)}
+    ${box('KalmanEarly 1u plays <span style="font-weight:400;color:' + NBAP_DIM + '">· games KalmanOff is off</span>', '#f0883e', '240,136,62', keHtml)}
     ${nbapTakeLog(tr)}
   </div>`;
 }
