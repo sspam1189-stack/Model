@@ -144,6 +144,120 @@
           mbWrap.appendChild(mbTbl);
           mbCard.appendChild(mbWrap);
           el.appendChild(mbCard);
+
+          // Weekly running total (user, 2026-12-24): one week day by day with a
+          // running units total, or every week with the season's running
+          // total. Filter by prop and by week (Monday-Sunday).
+          (function renderWeeklyRunning() {
+            const wkCard = document.createElement('div');
+            wkCard.className = 'card card-games';
+            wkCard.style.marginBottom = '16px';
+            const wkTitle = Object.assign(document.createElement('div'), {className:'card-title', textContent:'Weekly Running Total'});
+            wkCard.appendChild(wkTitle);
+            const ctl = document.createElement('div');
+            ctl.style.cssText = 'display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 4px';
+            const pills = document.createElement('div');
+            pills.style.cssText = 'display:flex;gap:6px;flex-wrap:wrap';
+            const wkSelect = document.createElement('select');
+            wkSelect.style.cssText = 'padding:5px 10px;border-radius:6px;background:rgba(255,255,255,0.06);color:#fff;border:1px solid rgba(255,255,255,0.1);font-size:13px;outline:none';
+            const note = document.createElement('span');
+            note.style.cssText = 'color:#666;font-size:12px;margin-left:auto';
+            ctl.appendChild(pills); ctl.appendChild(wkSelect); ctl.appendChild(note);
+            wkCard.appendChild(ctl);
+            const body = document.createElement('div');
+            body.className = 'props-table-wrap';
+            wkCard.appendChild(body);
+
+            const weeks = [...new Set(gradedPicks.filter(p => p.date).map(p => getWeekStart(p.date)))].sort().reverse();
+            const thisWeek = todayStr ? getWeekStart(todayStr) : '';
+            const fmtD = iso => { const d = new Date(iso + 'T00:00:00Z');
+              return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); };
+            const fmtDay = iso => { const d = new Date(iso + 'T00:00:00Z');
+              return d.toLocaleDateString('en-US', { weekday: 'short', month: 'numeric', day: 'numeric', timeZone: 'UTC' }); };
+            wkSelect.innerHTML = '<option value="all">All weeks</option>' + weeks.map(ws =>
+              `<option value="${ws}">${fmtD(ws)} \u2013 ${fmtD(getWeekEnd(ws))}${ws === thisWeek ? ' (this week)' : ''}</option>`).join('');
+            wkSelect.value = weeks.includes(thisWeek) ? thisWeek : (weeks[0] || 'all');
+            let market = 'all';
+            const mkts = [...new Set(gradedPicks.map(p => p.market))];
+            const order = ['points', 'rebounds', 'assists', 'threes'];
+            mkts.sort((a, b) => (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99);
+            const pOn = 'padding:4px 12px;border-radius:14px;border:1px solid #7c6cf0;background:#7c6cf0;color:#fff;font-size:12px;cursor:pointer';
+            const pOff = 'padding:4px 12px;border-radius:14px;border:1px solid rgba(255,255,255,0.12);background:transparent;color:#999;font-size:12px;cursor:pointer';
+            function drawPills() {
+              pills.textContent = '';
+              [['all', 'All']].concat(mkts.map(m => [m, marketLabels[m] || m])).forEach(([k, label]) => {
+                const b = document.createElement('button');
+                b.textContent = label;
+                b.style.cssText = k === market ? pOn : pOff;
+                b.onclick = () => { market = k; drawPills(); draw(); };
+                pills.appendChild(b);
+              });
+            }
+            const stat = v => {
+              const w = v.filter(p => p.result === 'WIN').length, l = v.filter(p => p.result === 'LOSS').length;
+              return { n: v.length, w, l, u: calcPropsUnits(v) };
+            };
+            const sgn = (x, d) => (x >= 0 ? '+' : '') + x.toFixed(d);
+            function draw() {
+              body.textContent = '';
+              const base = gradedPicks.filter(p => p.date && (market === 'all' || p.market === market));
+              const one = wkSelect.value !== 'all';
+              const sel = one ? base.filter(p => getWeekStart(p.date) === wkSelect.value) : base;
+              const keyOf = p => one ? p.date : getWeekStart(p.date);
+              const groups = {};
+              sel.forEach(p => { (groups[keyOf(p)] || (groups[keyOf(p)] = [])).push(p); });
+              const keys = Object.keys(groups).sort();
+              const pending = picks.filter(p => !p.result && p.date && (market === 'all' || p.market === market)
+                && (!one || getWeekStart(p.date) === wkSelect.value)).length;
+              note.textContent = `${sel.length} graded${pending ? ' \u00b7 ' + pending + ' pending' : ''}`;
+              if (!keys.length) {
+                body.appendChild(Object.assign(document.createElement('div'), {className:'no-picks', textContent:'No graded picks for this filter.'}));
+                return;
+              }
+              const tbl = document.createElement('table');
+              tbl.style.cssText = 'width:100%;border-collapse:collapse;margin-top:6px';
+              const hr = tbl.createTHead().insertRow();
+              [one ? 'Day' : 'Week', 'Picks', 'W', 'L', 'Win%', 'Units', 'ROI', 'Running'].forEach((h, i) => {
+                const th = document.createElement('th');
+                th.textContent = h;
+                th.style.cssText = `padding:6px 10px;text-align:${i ? 'right' : 'left'};border-bottom:1px solid rgba(255,255,255,0.1)`;
+                hr.appendChild(th);
+              });
+              const tb = tbl.createTBody();
+              let run = 0;
+              const rows = keys.map(k => { const t = stat(groups[k]); run += t.u; return { k, t, run }; });
+              // a single week reads top to bottom, Monday first; all weeks newest first
+              (one ? rows : rows.slice().reverse()).forEach(({ k, t, run }) => {
+                const r = tb.insertRow();
+                const d = t.w + t.l;
+                [one ? fmtDay(k) : `${fmtD(k)} \u2013 ${fmtD(getWeekEnd(k))}`, String(t.n), String(t.w), String(t.l),
+                 d ? (t.w / d * 100).toFixed(1) + '%' : '\u2014', sgn(t.u, 2) + 'u',
+                 d ? sgn(t.u / d * 100, 1) + '%' : '\u2014', sgn(run, 2) + 'u'].forEach((v, i) => {
+                  const td = r.insertCell();
+                  td.textContent = v;
+                  td.style.cssText = `padding:6px 10px;text-align:${i ? 'right' : 'left'};white-space:nowrap`;
+                  if (i === 5 || i === 6) td.style.color = t.u >= 0 ? 'var(--green)' : 'var(--red)';
+                  if (i === 7) { td.style.color = run >= 0 ? 'var(--green)' : 'var(--red)'; td.style.fontWeight = '700'; }
+                });
+              });
+              const T = stat(sel), dT = T.w + T.l;
+              const tr = tb.insertRow();
+              tr.style.borderTop = '2px solid rgba(255,255,255,0.2)';
+              tr.style.fontWeight = '700';
+              [one ? 'WEEK' : 'TOTAL', String(T.n), String(T.w), String(T.l), dT ? (T.w / dT * 100).toFixed(1) + '%' : '\u2014',
+               sgn(T.u, 2) + 'u', dT ? sgn(T.u / dT * 100, 1) + '%' : '\u2014', ''].forEach((v, i) => {
+                const td = tr.insertCell();
+                td.textContent = v;
+                td.style.cssText = `padding:6px 10px;text-align:${i ? 'right' : 'left'};white-space:nowrap`;
+                if (i === 5 || i === 6) td.style.color = T.u >= 0 ? 'var(--green)' : 'var(--red)';
+              });
+              body.appendChild(tbl);
+            }
+            wkSelect.addEventListener('change', draw);
+            drawPills();
+            draw();
+            el.appendChild(wkCard);
+          })();
         }
 
         // Playoffs (includes play-in tournament + playoffs), per season: a pick
