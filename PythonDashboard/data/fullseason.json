@@ -38393,7 +38393,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.07789301320170619
+        "edgeShrink": 0.0739067628221317
       },
       "weightsNext": {
         "wOFF": 1,
@@ -38415,7 +38415,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.07789301320170619
+        "edgeShrink": 0.0739067628221317
       },
       "games": [
         {
@@ -38579,7 +38579,9 @@
             "away": "ATS +/- 1.5 \u00b7 Over 55.2% \u00b7 Under 44.8% \u00b7 O/U +/- 0.9",
             "home": "ATS +/- 0.9 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -3.5"
           },
-          "b2bNote": "Detroit Pistons: B2B: OFF -1.5, DEF +0.8"
+          "b2bNote": "Detroit Pistons: B2B: OFF -1.5, DEF +0.8",
+          "awayScore": 102.0,
+          "homeScore": 129.0
         },
         {
           "away": "Cleveland Cavaliers",
@@ -38664,7 +38666,10 @@
             "away": "ATS +/- -3.7 \u00b7 Over 53.3% \u00b7 Under 46.7% \u00b7 O/U +/- 1.2",
             "home": "ATS +/- -0.4 \u00b7 Over 40.0% \u00b7 Under 60.0% \u00b7 O/U +/- -1.9"
           },
-          "b2bNote": "Washington Wizards: B2B: OFF -1.5, DEF +0.8"
+          "b2bNote": "Washington Wizards: B2B: OFF -1.5, DEF +0.8",
+          "awayScore": 125.0,
+          "homeScore": 112.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Chicago Bulls",
@@ -39401,13 +39406,13 @@
           "away": "Denver Nuggets",
           "home": "Los Angeles Lakers",
           "line": -3.5,
-          "total": 233.5,
+          "total": 232.5,
           "startTimeUTC": "2026-12-24T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 134,
-          "home_ml": -158,
-          "over_ml": -112,
-          "under_ml": -108,
+          "away_ml": 130,
+          "home_ml": -154,
+          "over_ml": -110,
+          "under_ml": -110,
           "spread_price_away": -114,
           "spread_price_home": -106,
           "aS": 112.1,
@@ -39415,21 +39420,21 @@
           "pT": 232.2,
           "margin": 4.5,
           "sDiff": 4.5,
-          "tDiff": -7.0,
+          "tDiff": -6.0,
           "sPick": "Los Angeles Lakers -3.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Trevon Brazile (out/bench)",
-          "pHomeCover": 0.6133,
-          "pAwayCover": 0.3866,
-          "pOver": 0.3345,
-          "pUnder": 0.6654,
-          "pCover": 0.6133,
+          "pHomeCover": 0.6131,
+          "pAwayCover": 0.3868,
+          "pOver": 0.3573,
+          "pUnder": 0.6426,
+          "pCover": 0.6131,
           "pOU": null,
           "minGP": 27.0,
-          "pCal": 0.509,
-          "marginVar": 243.9,
+          "pCal": 0.508,
+          "marginVar": 244.9,
           "marginStd": 15.6,
           "_features": {
             "dTS": 0.012575000000000003,
@@ -39481,36 +39486,36 @@
           "away": "Dallas Mavericks",
           "home": "Sacramento Kings",
           "line": 7.5,
-          "total": 227.5,
+          "total": 226.5,
           "startTimeUTC": "2026-12-24T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -260,
-          "home_ml": 215,
-          "over_ml": -105,
-          "under_ml": -115,
-          "spread_price_away": -102,
-          "spread_price_home": -120,
+          "away_ml": -290,
+          "home_ml": 235,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
           "aS": 118.0,
           "hS": 107.9,
           "pT": 225.9,
           "margin": -2.6,
           "sDiff": 2.6,
-          "tDiff": -3.5,
+          "tDiff": -2.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.4339,
-          "pAwayCover": 0.566,
-          "pOver": 0.4155,
-          "pUnder": 0.5844,
+          "pHomeCover": 0.4341,
+          "pAwayCover": 0.5658,
+          "pOver": 0.4395,
+          "pUnder": 0.5604,
           "pCover": null,
           "pOU": null,
           "minGP": 28.0,
           "pCal": 0.505,
-          "marginVar": 244.7,
-          "marginStd": 15.6,
+          "marginVar": 245.7,
+          "marginStd": 15.7,
           "_features": {
             "dTS": -0.03858375000000003,
             "dTO": 0.23083624999999997,
@@ -39568,12 +39573,12 @@
           "total": 228.5,
           "startTimeUTC": "2026-12-24T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -188,
-          "home_ml": 158,
-          "over_ml": -114,
-          "under_ml": -106,
-          "spread_price_away": -114,
-          "spread_price_home": -106,
+          "away_ml": -164,
+          "home_ml": 138,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -106,
+          "spread_price_home": -114,
           "aS": 111.7,
           "hS": 107.2,
           "pT": 218.9,
@@ -39587,14 +39592,14 @@
           "injuryNote": "Away: Draymond Green (out/bench) | Home: Keaton Wagler (out/bench)",
           "pHomeCover": 0.5,
           "pAwayCover": 0.4999,
-          "pOver": 0.3616,
-          "pUnder": 0.6383,
+          "pOver": 0.3619,
+          "pUnder": 0.638,
           "pCover": null,
           "pOU": null,
           "minGP": 28.0,
           "pCal": 0.5,
-          "marginVar": 244.1,
-          "marginStd": 15.6,
+          "marginVar": 245.1,
+          "marginStd": 15.7,
           "_features": {
             "dTS": -0.02410000000000001,
             "dTO": 0.547725,
@@ -39636,8 +39641,8 @@
           "b2bNote": "Golden State Warriors: B2B: OFF -1.5, DEF +0.8"
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         60-78-0   (43.5%)   [graded 138]\n  Elite:       60-78-0   (43.5%)   [graded 138]\n\nFAV/DOG (Spread)\n  Favorites:   17-35-0   (32.7%)   [graded 52]\n  Underdogs:   43-43-0   (50.0%)   [graded 86]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/23/2026, 06:46:13 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         60-79-0   (43.2%)   [graded 139]\n  Elite:       60-79-0   (43.2%)   [graded 139]\n\nFAV/DOG (Spread)\n  Favorites:   17-35-0   (32.7%)   [graded 52]\n  Underdogs:   43-44-0   (49.4%)   [graded 87]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/23/2026, 08:31:09 PM"
     }
   ],
   "weights": {
@@ -39670,5 +39675,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 227.2
+  "residualVar": 228.2
 }
