@@ -39826,7 +39826,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.15356240661065212
+        "edgeShrink": 0.15384990163002019
       },
       "weightsNext": {
         "wOFF": 1,
@@ -39848,7 +39848,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.15356240661065212
+        "edgeShrink": 0.15384990163002019
       },
       "games": [
         {
@@ -39926,9 +39926,11 @@
             }
           },
           "trends": {
-            "away": "ATS +/- -1.0 \u00b7 Over 36.4% \u00b7 Under 63.6% \u00b7 O/U +/- -4.7",
-            "home": "ATS +/- -3.2 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -4.4"
-          }
+            "away": "ATS +/- -1.1 \u00b7 Over 35.3% \u00b7 Under 64.7% \u00b7 O/U +/- -5.3",
+            "home": "ATS +/- -3.0 \u00b7 Over 41.9% \u00b7 Under 58.1% \u00b7 O/U +/- -5.2"
+          },
+          "awayScore": 93.0,
+          "homeScore": 91.0
         },
         {
           "away": "Miami Heat",
@@ -40003,36 +40005,36 @@
         {
           "away": "Philadelphia 76ers",
           "home": "Los Angeles Lakers",
-          "line": 1.5,
+          "line": -1.5,
           "total": 219.5,
           "startTimeUTC": "2026-12-25T22:00:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -102,
-          "home_ml": -116,
-          "over_ml": -118,
-          "under_ml": -104,
-          "spread_price_away": 100,
-          "spread_price_home": -122,
+          "away_ml": 104,
+          "home_ml": -122,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -106,
+          "spread_price_home": -114,
           "aS": 107.9,
           "hS": 118.6,
           "pT": 226.5,
-          "margin": 12.2,
-          "sDiff": 12.2,
+          "margin": 9.2,
+          "sDiff": 9.2,
           "tDiff": 3.6,
-          "sPick": "Los Angeles Lakers +1.5",
+          "sPick": "Los Angeles Lakers -1.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Joel Embiid (out/star) | Home: Luka Doncic (out/star)",
-          "pHomeCover": 0.7934,
-          "pAwayCover": 0.2065,
-          "pOver": 0.591,
-          "pUnder": 0.4089,
-          "pCover": 0.7934,
+          "pHomeCover": 0.7316,
+          "pAwayCover": 0.2683,
+          "pOver": 0.5911,
+          "pUnder": 0.4088,
+          "pCover": 0.7316,
           "pOU": null,
           "minGP": 30.0,
-          "pCal": 0.55,
-          "marginVar": 222.1,
+          "pCal": 0.538,
+          "marginVar": 221.7,
           "marginStd": 14.9,
           "_features": {
             "dTS": 0.0375375,
@@ -40087,47 +40089,47 @@
           "total": 223.5,
           "startTimeUTC": "2026-12-26T01:00:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 154,
-          "home_ml": -184,
+          "away_ml": 156,
+          "home_ml": -186,
           "over_ml": -104,
           "under_ml": -118,
           "spread_price_away": -110,
           "spread_price_home": -110,
-          "aS": 113.3,
-          "hS": 114.7,
-          "pT": 228.0,
-          "margin": -3.1,
-          "sDiff": 3.1,
-          "tDiff": -1.3,
-          "sPick": "Oklahoma City Thunder +4.5",
-          "sConf": "elite",
+          "aS": 113.0,
+          "hS": 114.9,
+          "pT": 227.9,
+          "margin": -2.6,
+          "sDiff": 2.6,
+          "tDiff": -1.5,
+          "sPick": "PASS",
+          "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Home: Bones Hyland (out/bench)",
-          "pHomeCover": 0.4178,
-          "pAwayCover": 0.5821,
-          "pOver": 0.4669,
-          "pUnder": 0.533,
-          "pCover": 0.5821,
+          "injuryNote": "Home: Jonathan Kuminga (out/star), Bones Hyland (out/bench)",
+          "pHomeCover": 0.4308,
+          "pAwayCover": 0.5691,
+          "pOver": 0.4618,
+          "pUnder": 0.5381,
+          "pCover": null,
           "pOU": null,
           "minGP": 30.0,
-          "pCal": 0.513,
-          "marginVar": 223.2,
+          "pCal": 0.511,
+          "marginVar": 222.9,
           "marginStd": 14.9,
           "_features": {
-            "dTS": 0.005550000000000055,
-            "dTO": -0.060524999999999995,
-            "dORR": 0.003275000000000028,
-            "dDEF": 5.902500000000003,
+            "dTS": 0.00539999999999996,
+            "dTO": -0.1008,
+            "dORR": 0.006425000000000014,
+            "dDEF": 6.3075000000000045,
             "avgPace": 98.421625
           },
           "_marginFeatures": {
-            "dTS": 0.0055,
-            "dTO": 0.0596,
-            "dORR": 0.0032,
-            "dDEF": 5.8092,
+            "dTS": 0.0053,
+            "dTO": 0.0992,
+            "dORR": 0.0063,
+            "dDEF": 6.2078,
             "hca": 1.0,
-            "_baseline": -2.4328,
+            "_baseline": -2.0906,
             "_pace": 0.9842
           },
           "kalmanAdj": {
@@ -40140,9 +40142,9 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.11,
+            "homeMargin": 0.2,
             "strength": 0.5,
-            "home": "lineup -2.3 pts (out: Anthony Edwards, Bones Hyland, Joan Beringer, Donte DiVincenzo)",
+            "home": "lineup -1.6 pts (out: Anthony Edwards, Bones Hyland, Joan Beringer, Jonathan Kuminga)",
             "away": "lineup -2.1 pts (out: Chet Holmgren, Jalen Williams, Ajay Mitchell, Cason Wallace)"
           },
           "_adjDeltas": {
@@ -40154,14 +40156,13 @@
               "ORR": 0.0028
             },
             "home": {
-              "OFF": -0.08,
-              "DEF": -0.785,
-              "TS": -0.0072,
-              "TO": 0.0307,
-              "ORR": 0.0048
+              "OFF": -0.05,
+              "DEF": -1.325,
+              "TS": -0.0074,
+              "TO": -0.023,
+              "ORR": 0.009
             }
           },
-          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- -2.7 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- -0.6",
             "home": "ATS +/- 3.6 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- -1.5"
@@ -40174,47 +40175,47 @@
           "total": 235.5,
           "startTimeUTC": "2026-12-26T03:30:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -180,
-          "home_ml": 152,
+          "away_ml": -190,
+          "home_ml": 160,
           "over_ml": -115,
           "under_ml": -105,
-          "spread_price_away": -110,
-          "spread_price_home": -110,
-          "aS": 114.3,
-          "hS": 119.0,
-          "pT": 233.3,
-          "margin": 9.2,
-          "sDiff": 9.2,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
+          "aS": 114.9,
+          "hS": 118.6,
+          "pT": 233.5,
+          "margin": 8.2,
+          "sDiff": 8.2,
           "tDiff": -8.5,
           "sPick": "Golden State Warriors +4.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: Trevon Brazile (out/bench), DeMar DeRozan (out/bench)",
-          "pHomeCover": 0.7315,
-          "pAwayCover": 0.2684,
-          "pOver": 0.2932,
-          "pUnder": 0.7067,
-          "pCover": 0.7315,
+          "injuryNote": "Away: Rui Hachimura (out/starter), Trevon Brazile (out/bench), DeMar DeRozan (out/bench)",
+          "pHomeCover": 0.7091,
+          "pAwayCover": 0.2908,
+          "pOver": 0.293,
+          "pUnder": 0.7069,
+          "pCover": 0.7091,
           "pOU": null,
           "minGP": 28.0,
-          "pCal": 0.538,
-          "marginVar": 222.0,
+          "pCal": 0.534,
+          "marginVar": 221.5,
           "marginStd": 14.9,
           "_features": {
-            "dTS": -0.0064750000000000085,
-            "dTO": 0.09812500000000002,
-            "dORR": 0.0773625,
-            "dDEF": -0.5762500000000017,
+            "dTS": -0.008500000000000063,
+            "dTO": -0.08307499999999998,
+            "dORR": 0.07668750000000002,
+            "dDEF": -0.8537500000000051,
             "avgPace": 99.494
           },
           "_marginFeatures": {
-            "dTS": -0.0064,
-            "dTO": -0.0976,
-            "dORR": 0.077,
-            "dDEF": -0.5733,
+            "dTS": -0.0085,
+            "dTO": 0.0827,
+            "dORR": 0.0763,
+            "dDEF": -0.8494,
             "hca": 1.0,
-            "_baseline": 3.4128,
+            "_baseline": 2.5321,
             "_pace": 0.9949
           },
           "kalmanAdj": {
@@ -40227,18 +40228,18 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 3.26,
+            "homeMargin": 2.71,
             "strength": 0.5,
             "home": "lineup +4.3 pts (out: Jimmy Butler III, De'Anthony Melton, Moses Moody, Draymond Green)",
-            "away": "lineup -2.2 pts (out: DeMar DeRozan, Trevon Brazile, Spencer Jones)"
+            "away": "lineup -1.1 pts (out: DeMar DeRozan, Rui Hachimura, Trevon Brazile, Spencer Jones)"
           },
           "_adjDeltas": {
             "away": {
-              "OFF": 0.845,
-              "DEF": -0.305,
-              "TS": -0.0013,
-              "TO": -0.0925,
-              "ORR": 0.0007
+              "OFF": 1.295,
+              "DEF": -0.675,
+              "TS": 0.0014,
+              "TO": 0.149,
+              "ORR": 0.0016
             }
           },
           "stakeUnits": 2,
@@ -40249,7 +40250,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         75-58-0   (56.4%)   [graded 133]\n  Elite:       75-58-0   (56.4%)   [graded 133]\n\nFAV/DOG (Spread)\n  Favorites:   15-15-0   (50.0%)   [graded 30]\n  Underdogs:   60-43-0   (58.3%)   [graded 103]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/25/2026, 12:46:49 PM"
+      "ranAt": "12/25/2026, 03:31:47 PM"
     }
   ],
   "weights": {
@@ -40282,5 +40283,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 221.8
+  "residualVar": 221.3
 }
