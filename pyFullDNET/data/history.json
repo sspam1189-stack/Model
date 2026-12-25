@@ -10914,7 +10914,7 @@
           "homeScore": 122.0,
           "sResult": "WIN",
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -10993,7 +10993,7 @@
           "homeScore": 124.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -11071,7 +11071,7 @@
           "awayScore": 124.0,
           "homeScore": 114.0,
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -11141,7 +11141,7 @@
           "homeScore": 102.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -11218,7 +11218,7 @@
           "homeScore": 125.0,
           "sResult": "LOSS",
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -11286,7 +11286,7 @@
           "awayScore": 100.0,
           "homeScore": 110.0,
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -11365,7 +11365,7 @@
           "homeScore": 96.0,
           "sResult": "WIN",
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         },
         {
           "_book": "FanDuel",
@@ -11443,7 +11443,7 @@
           "awayScore": 87.0,
           "homeScore": 138.0,
           "_kalmanDate": "20261109",
-          "_recencyWeight": 0.5
+          "_recencyWeight": 0.25
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         55-45-0   (55.0%)   [graded 100]\n  Elite:       55-45-0   (55.0%)   [graded 100]\n\nFAV/DOG (Spread)\n  Favorites:   29-26-0   (52.7%)   [graded 55]\n  Underdogs:   26-19-0   (57.8%)   [graded 45]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
@@ -20381,7 +20381,7 @@
           "awayScore": 104.0,
           "homeScore": 86.0,
           "_kalmanDate": "20261124",
-          "_recencyWeight": 0.75
+          "_recencyWeight": 0.5
         },
         {
           "away": "Boston Celtics",
@@ -20458,7 +20458,7 @@
           "awayScore": 131.0,
           "homeScore": 116.0,
           "_kalmanDate": "20261124",
-          "_recencyWeight": 0.75
+          "_recencyWeight": 0.5
         },
         {
           "away": "Dallas Mavericks",
@@ -20526,7 +20526,7 @@
           "awayScore": 120.0,
           "homeScore": 101.0,
           "_kalmanDate": "20261124",
-          "_recencyWeight": 0.75
+          "_recencyWeight": 0.5
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         27-41-0   (39.7%)   [graded 68]\n  Elite:       27-41-0   (39.7%)   [graded 68]\n\nFAV/DOG (Spread)\n  Favorites:   18-27-0   (40.0%)   [graded 45]\n  Underdogs:   9-14-0   (39.1%)   [graded 23]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
@@ -37547,6 +37547,424 @@
       "games": [],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         80-90-0   (47.1%)   [graded 170]\n  Elite:       80-90-0   (47.1%)   [graded 170]\n\nFAV/DOG (Spread)\n  Favorites:   33-41-0   (44.6%)   [graded 74]\n  Underdogs:   47-49-0   (49.0%)   [graded 96]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
       "ranAt": "12/24/2026, 08:31:44 PM"
+    },
+    {
+      "date": "20261225",
+      "dateDisplay": "2026-12-25",
+      "burnIn": false,
+      "weightsUsed": {
+        "wOFF": 1,
+        "wTS": 1,
+        "wTO": 1,
+        "wORR": 1,
+        "wDEF": 1.0,
+        "constant": 0,
+        "paceAdj": 1,
+        "hca": 1.5,
+        "sprHigh": 4,
+        "ouHigh": 5,
+        "sprEliteBump": 3,
+        "ouEliteBump": 3,
+        "probHigh": 0.58,
+        "probElite": 0.63,
+        "probOUHigh": 0.58,
+        "probOUElite": 0.64,
+        "recentWeight": 0.35,
+        "locationWeight": 0.25,
+        "h2hWeight": 0.0,
+        "edgeShrink": 0.011098384956206525
+      },
+      "weightsNext": {
+        "wOFF": 1,
+        "wTS": 1,
+        "wTO": 1,
+        "wORR": 1,
+        "wDEF": 1.0,
+        "constant": 0,
+        "paceAdj": 1,
+        "hca": 1.5,
+        "sprHigh": 4,
+        "ouHigh": 5,
+        "sprEliteBump": 3,
+        "ouEliteBump": 3,
+        "probHigh": 0.58,
+        "probElite": 0.63,
+        "probOUHigh": 0.58,
+        "probOUElite": 0.64,
+        "recentWeight": 0.35,
+        "locationWeight": 0.25,
+        "h2hWeight": 0.0,
+        "edgeShrink": 0.011098384956206525
+      },
+      "games": [
+        {
+          "away": "San Antonio Spurs",
+          "home": "New York Knicks",
+          "line": 4.5,
+          "total": 213.5,
+          "startTimeUTC": "2026-12-25T17:00:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -196,
+          "home_ml": 164,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -120,
+          "spread_price_home": -102,
+          "aS": 112.6,
+          "hS": 104.6,
+          "pT": 217.2,
+          "margin": -3.5,
+          "sDiff": 3.5,
+          "tDiff": 3.1,
+          "sPick": "San Antonio Spurs -4.5",
+          "sConf": "elite",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: Landry Shamet (out/starter)",
+          "pHomeCover": 0.4182,
+          "pAwayCover": 0.5817,
+          "pOver": 0.5692,
+          "pUnder": 0.4307,
+          "pCover": 0.5817,
+          "pOU": null,
+          "minGP": 30.0,
+          "pCal": 0.501,
+          "marginVar": 287.3,
+          "marginStd": 16.9,
+          "_features": {
+            "dTS": -0.014162499999999967,
+            "dTO": 0.1679875,
+            "dORR": -0.007299999999999973,
+            "dDEF": -6.086250000000007,
+            "avgPace": 97.01925
+          },
+          "_marginFeatures": {
+            "dTS": -0.0137,
+            "dTO": -0.163,
+            "dORR": -0.0071,
+            "dDEF": -8.5729,
+            "hca": 1.0,
+            "_baseline": 0.0,
+            "_pace": 0.9702
+          },
+          "kalmanAdj": {
+            "home": -3.087,
+            "away": -2.222,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "_adjDeltas": {
+            "home": {
+              "OFF": -0.47,
+              "DEF": 0.45,
+              "TS": -0.0131,
+              "TO": 0.2032,
+              "ORR": 0.0033
+            }
+          },
+          "stakeUnits": 1,
+          "trends": {
+            "away": "ATS +/- -1.0 \u00b7 Over 36.4% \u00b7 Under 63.6% \u00b7 O/U +/- -4.7",
+            "home": "ATS +/- -3.2 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -4.4"
+          }
+        },
+        {
+          "away": "Miami Heat",
+          "home": "Boston Celtics",
+          "line": -6.5,
+          "total": 227.5,
+          "startTimeUTC": "2026-12-25T19:30:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": 190,
+          "home_ml": -230,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -112,
+          "spread_price_home": -108,
+          "aS": 109.2,
+          "hS": 118.4,
+          "pT": 227.6,
+          "margin": 2.7,
+          "sDiff": 2.7,
+          "tDiff": -3.4,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": null,
+          "pHomeCover": 0.5631,
+          "pAwayCover": 0.4368,
+          "pOver": 0.4242,
+          "pUnder": 0.5757,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 30.0,
+          "pCal": 0.501,
+          "marginVar": 288.3,
+          "marginStd": 17.0,
+          "_features": {
+            "dTS": 0.003149999999999986,
+            "dTO": 0.008962500000000012,
+            "dORR": 0.03258749999999999,
+            "dDEF": 7.687499999999986,
+            "avgPace": 99.47149999999999
+          },
+          "_marginFeatures": {
+            "dTS": 0.0031,
+            "dTO": -0.0089,
+            "dORR": 0.0324,
+            "dDEF": 10.2205,
+            "hca": 1.0,
+            "_baseline": 0.0,
+            "_pace": 0.9947
+          },
+          "kalmanAdj": {
+            "home": -1.437,
+            "away": 1.084,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "trends": {
+            "away": "ATS +/- -1.9 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 1.7",
+            "home": "ATS +/- 1.6 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- -1.3"
+          }
+        },
+        {
+          "away": "Philadelphia 76ers",
+          "home": "Los Angeles Lakers",
+          "line": 1.5,
+          "total": 219.5,
+          "startTimeUTC": "2026-12-25T22:00:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -110,
+          "home_ml": -106,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -104,
+          "spread_price_home": -118,
+          "aS": 103.6,
+          "hS": 116.3,
+          "pT": 219.9,
+          "margin": 14.2,
+          "sDiff": 14.2,
+          "tDiff": 3.6,
+          "sPick": "Los Angeles Lakers +1.5",
+          "sConf": "elite",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Joel Embiid (out/star) | Home: Luka Doncic (out/star)",
+          "pHomeCover": 0.7985,
+          "pAwayCover": 0.2014,
+          "pOver": 0.5801,
+          "pUnder": 0.4198,
+          "pCover": 0.7985,
+          "pOU": null,
+          "minGP": 30.0,
+          "pCal": 0.504,
+          "marginVar": 288.3,
+          "marginStd": 17.0,
+          "_features": {
+            "dTS": 0.0375375,
+            "dTO": 0.2128,
+            "dORR": 0.06975000000000003,
+            "dDEF": 1.9412499999999824,
+            "avgPace": 98.5226375
+          },
+          "_marginFeatures": {
+            "dTS": 0.037,
+            "dTO": -0.2097,
+            "dORR": 0.0687,
+            "dDEF": 8.8385,
+            "hca": 1.0,
+            "_baseline": 0.0,
+            "_pace": 0.9852
+          },
+          "kalmanAdj": {
+            "home": -1.763,
+            "away": -4.159,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "_adjDeltas": {
+            "away": {
+              "OFF": -0.2475,
+              "DEF": 0.2865,
+              "TS": 0.0044,
+              "TO": -0.2338,
+              "ORR": -0.0025
+            }
+          },
+          "stakeUnits": 2,
+          "trends": {
+            "away": "ATS +/- -4.1 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -3.5",
+            "home": "ATS +/- 0.7 \u00b7 Over 56.7% \u00b7 Under 43.3% \u00b7 O/U +/- 1.0"
+          }
+        },
+        {
+          "away": "Oklahoma City Thunder",
+          "home": "Minnesota Timberwolves",
+          "line": -4.5,
+          "total": 223.5,
+          "startTimeUTC": "2026-12-26T01:00:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": 152,
+          "home_ml": -180,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
+          "aS": 109.2,
+          "hS": 111.1,
+          "pT": 220.3,
+          "margin": -2.6,
+          "sDiff": 2.6,
+          "tDiff": -1.3,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Home: Bones Hyland (out/bench)",
+          "pHomeCover": 0.4389,
+          "pAwayCover": 0.561,
+          "pOver": 0.4708,
+          "pUnder": 0.5291,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 30.0,
+          "pCal": 0.501,
+          "marginVar": 286.3,
+          "marginStd": 16.9,
+          "_features": {
+            "dTS": 0.005550000000000055,
+            "dTO": -0.060524999999999995,
+            "dORR": 0.003275000000000028,
+            "dDEF": 5.902500000000003,
+            "avgPace": 98.421625
+          },
+          "_marginFeatures": {
+            "dTS": 0.0055,
+            "dTO": 0.0596,
+            "dORR": 0.0032,
+            "dDEF": 3.4914,
+            "hca": 1.0,
+            "_baseline": 0.0,
+            "_pace": 0.9842
+          },
+          "kalmanAdj": {
+            "home": -4.171,
+            "away": -1.129,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "_adjDeltas": {
+            "away": {
+              "OFF": -0.265,
+              "DEF": 0.11,
+              "TS": -0.0018,
+              "TO": 0.1427,
+              "ORR": 0.0028
+            },
+            "home": {
+              "OFF": -0.08,
+              "DEF": -0.785,
+              "TS": -0.0072,
+              "TO": 0.0307,
+              "ORR": 0.0048
+            }
+          },
+          "trends": {
+            "away": "ATS +/- -2.7 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- -0.6",
+            "home": "ATS +/- 3.6 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- -1.5"
+          }
+        },
+        {
+          "away": "Denver Nuggets",
+          "home": "Golden State Warriors",
+          "line": 4.5,
+          "total": 234.5,
+          "startTimeUTC": "2026-12-26T03:30:00.000+00:00",
+          "_book": "FanDuel",
+          "away_ml": -198,
+          "home_ml": 166,
+          "over_ml": -106,
+          "under_ml": -114,
+          "spread_price_away": -118,
+          "spread_price_home": -104,
+          "aS": 115.9,
+          "hS": 112.9,
+          "pT": 228.8,
+          "margin": 1.5,
+          "sDiff": 1.5,
+          "tDiff": -7.5,
+          "sPick": "PASS",
+          "sConf": "low",
+          "oPick": "PASS",
+          "oConf": "low",
+          "injuryNote": "Away: Trevon Brazile (out/bench), DeMar DeRozan (out/bench)",
+          "pHomeCover": 0.5353,
+          "pAwayCover": 0.4646,
+          "pOver": 0.3362,
+          "pUnder": 0.6637,
+          "pCover": null,
+          "pOU": null,
+          "minGP": 28.0,
+          "pCal": 0.5,
+          "marginVar": 286.2,
+          "marginStd": 16.9,
+          "_features": {
+            "dTS": -0.0064750000000000085,
+            "dTO": 0.09812500000000002,
+            "dORR": 0.0773625,
+            "dDEF": -0.5762500000000017,
+            "avgPace": 99.494
+          },
+          "_marginFeatures": {
+            "dTS": -0.0064,
+            "dTO": -0.0976,
+            "dORR": 0.077,
+            "dDEF": -0.4203,
+            "hca": 1.0,
+            "_baseline": 0.0,
+            "_pace": 0.9949
+          },
+          "kalmanAdj": {
+            "home": -1.689,
+            "away": 2.362,
+            "scale": 1.0
+          },
+          "h2hAdj": 0,
+          "h2hGames": 0,
+          "h2hRecord": null,
+          "h2hNote": null,
+          "_adjDeltas": {
+            "away": {
+              "OFF": 0.845,
+              "DEF": -0.305,
+              "TS": -0.0013,
+              "TO": -0.0925,
+              "ORR": 0.0007
+            }
+          },
+          "trends": {
+            "away": "ATS +/- -3.4 \u00b7 Over 39.3% \u00b7 Under 60.7% \u00b7 O/U +/- -0.8",
+            "home": "ATS +/- 0.2 \u00b7 Over 46.7% \u00b7 Under 53.3% \u00b7 O/U +/- 1.1"
+          }
+        }
+      ],
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         80-90-0   (47.1%)   [graded 170]\n  Elite:       80-90-0   (47.1%)   [graded 170]\n\nFAV/DOG (Spread)\n  Favorites:   33-41-0   (44.6%)   [graded 74]\n  Underdogs:   47-49-0   (49.0%)   [graded 96]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/25/2026, 08:35:36 AM"
     }
   ],
   "weights": {
