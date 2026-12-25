@@ -1,7 +1,7 @@
 {
  "sport": "NBA",
  "type": "systems",
- "generated": "2026-12-25T21:32:53Z",
+ "generated": "2026-12-25T22:47:50Z",
  "date": "20261225",
  "dateDisplay": "2026-12-25",
  "registry_frozen": "2026-09-02",
@@ -405,19 +405,22 @@
    "tier": "candidate",
    "market": "spread",
    "side": "TEAM",
-   "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side",
    "play": "Los Angeles Lakers -1.5",
    "team": "Los Angeles Lakers",
    "game": "Philadelphia 76ers @ Los Angeles Lakers",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
    "line": -1.5,
-   "spread": -1.5,
-   "total": 219.5,
    "price": -114,
-   "book_price": null,
+   "book_price": -114,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-25T22:00:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-25T22:00:00.000+00:00",
+   "started": true,
+   "label": "Spread priced -114 or worse, other side cheaper -> back the expensive side"
   },
   {
    "date": "20261225",
@@ -425,19 +428,22 @@
    "tier": "candidate",
    "market": "total",
    "side": "UNDER",
-   "label": "Pick'em (|spread| <= 2) -> UNDER",
    "play": "UNDER 219.5",
    "team": "Los Angeles Lakers",
    "game": "Philadelphia 76ers @ Los Angeles Lakers",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
    "line": 219.5,
-   "spread": -1.5,
-   "total": 219.5,
    "price": -115,
-   "book_price": null,
+   "book_price": -115,
+   "stake": 1.0,
    "status": "card",
-   "startTimeUTC": "2026-12-25T22:00:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-25T22:00:00.000+00:00",
+   "started": true,
+   "label": "Pick'em (|spread| <= 2) -> UNDER"
   },
   {
    "date": "20261225",
@@ -457,7 +463,7 @@
    "price": -118,
    "book_price": null,
    "status": "card",
-   "startTimeUTC": "2026-12-26T01:00:00.000+00:00"
+   "startTimeUTC": "2026-12-26T01:10:00.000+00:00"
   },
   {
    "date": "20261225",
@@ -477,7 +483,7 @@
    "price": -108,
    "book_price": null,
    "status": "card",
-   "startTimeUTC": "2026-12-26T03:30:00.000+00:00"
+   "startTimeUTC": "2026-12-26T03:40:00.000+00:00"
   },
   {
    "date": "20261225",
@@ -495,9 +501,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-25T19:30:00.000+00:00",
    "started": true,
    "label": ".650+ SU team as a dog -> ATS"
@@ -519,9 +525,9 @@
    "conv_price": 209,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-25T19:30:00.000+00:00",
    "started": true,
    "label": ".650+ SU team as a dog -> ML"
@@ -532,19 +538,22 @@
    "tier": "watch",
    "market": "spread",
    "side": "TEAM",
-   "label": "Spread moved 1+ against a team during the day -> back it",
    "play": "Philadelphia 76ers +1.5",
    "team": "Philadelphia 76ers",
    "game": "Philadelphia 76ers @ Los Angeles Lakers",
    "away": "Philadelphia 76ers",
    "home": "Los Angeles Lakers",
    "line": 1.5,
-   "spread": 1.5,
-   "total": 219.5,
    "price": -106,
-   "book_price": null,
+   "book_price": -106,
+   "stake": 1.0,
    "status": "shadow",
-   "startTimeUTC": "2026-12-25T22:00:00.000+00:00"
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2026-12-25T22:00:00.000+00:00",
+   "started": true,
+   "label": "Spread moved 1+ against a team during the day -> back it"
   },
   {
    "date": "20261225",
@@ -564,7 +573,7 @@
    "price": -110,
    "book_price": null,
    "status": "shadow",
-   "startTimeUTC": "2026-12-26T01:00:00.000+00:00"
+   "startTimeUTC": "2026-12-26T01:10:00.000+00:00"
   },
   {
    "date": "20261225",
@@ -584,46 +593,46 @@
    "price": -108,
    "book_price": null,
    "status": "shadow",
-   "startTimeUTC": "2026-12-26T03:30:00.000+00:00"
+   "startTimeUTC": "2026-12-26T03:40:00.000+00:00"
   }
  ],
  "records": {
   "elite_dog_ml": {
    "live": {
     "w": 13,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "pending": 1,
-    "units": -5.3,
-    "book_units": -5.3,
-    "book_n": 36,
-    "n": 36,
-    "pct": 0.3611111111111111,
-    "roi": -0.14721111111111107
+    "pending": 0,
+    "units": -6.3,
+    "book_units": -6.3,
+    "book_n": 37,
+    "n": 37,
+    "pct": 0.35135135135135137,
+    "roi": -0.17025945945945944
    },
    "real_time": {
     "w": 13,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "pending": 1,
-    "units": -5.3,
-    "book_units": -5.3,
-    "book_n": 36,
-    "n": 36,
-    "pct": 0.3611111111111111,
-    "roi": -0.14721111111111107
+    "pending": 0,
+    "units": -6.3,
+    "book_units": -6.3,
+    "book_n": 37,
+    "n": 37,
+    "pct": 0.35135135135135137,
+    "roi": -0.17025945945945944
    },
    "shadow": {
     "w": 5,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "pending": 1,
-    "units": 0.76,
-    "book_units": 0.76,
-    "book_n": 11,
-    "n": 11,
-    "pct": 0.45454545454545453,
-    "roi": 0.06909090909090909
+    "pending": 0,
+    "units": -0.24,
+    "book_units": -0.24,
+    "book_n": 12,
+    "n": 12,
+    "pct": 0.4166666666666667,
+    "roi": -0.02
    },
    "card": {
     "w": 8,
@@ -730,39 +739,39 @@
   "elite_dog_ats": {
    "live": {
     "w": 16,
-    "l": 20,
+    "l": 21,
     "p": 0,
-    "pending": 1,
-    "units": -5.605,
-    "book_units": -5.605,
-    "book_n": 36,
-    "n": 36,
-    "pct": 0.4444444444444444,
-    "roi": -0.15568888888888885
+    "pending": 0,
+    "units": -6.605,
+    "book_units": -6.605,
+    "book_n": 37,
+    "n": 37,
+    "pct": 0.43243243243243246,
+    "roi": -0.17850810810810805
    },
    "real_time": {
     "w": 16,
-    "l": 20,
+    "l": 21,
     "p": 0,
-    "pending": 1,
-    "units": -5.605,
-    "book_units": -5.605,
-    "book_n": 36,
-    "n": 36,
-    "pct": 0.4444444444444444,
-    "roi": -0.15568888888888885
+    "pending": 0,
+    "units": -6.605,
+    "book_units": -6.605,
+    "book_n": 37,
+    "n": 37,
+    "pct": 0.43243243243243246,
+    "roi": -0.17850810810810805
    },
    "shadow": {
     "w": 5,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "pending": 1,
-    "units": -1.475,
-    "book_units": -1.475,
-    "book_n": 11,
-    "n": 11,
-    "pct": 0.45454545454545453,
-    "roi": -0.1341181818181818
+    "pending": 0,
+    "units": -2.475,
+    "book_units": -2.475,
+    "book_n": 12,
+    "n": 12,
+    "pct": 0.4166666666666667,
+    "roi": -0.206275
    },
    "card": {
     "w": 11,
@@ -59985,9 +59994,9 @@
    "conv_price": 209,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-25T19:30:00.000+00:00"
   },
   {
@@ -60006,9 +60015,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-25T19:30:00.000+00:00"
   },
   {
@@ -60204,15 +60213,15 @@
  "totals": {
   "live": {
    "w": 834,
-   "l": 629,
+   "l": 631,
    "p": 0,
-   "pending": 9,
-   "units": 137.985,
-   "book_units": 131.167,
-   "book_n": 1424,
-   "n": 1463,
-   "pct": 0.5700615174299385,
-   "roi": 0.09431660970608265
+   "pending": 7,
+   "units": 135.985,
+   "book_units": 129.167,
+   "book_n": 1426,
+   "n": 1465,
+   "pct": 0.5692832764505119,
+   "roi": 0.09282266211604022
   },
   "card": {
    "w": 570,
@@ -60228,15 +60237,15 @@
   },
   "shadow": {
    "w": 264,
-   "l": 175,
+   "l": 177,
    "p": 0,
-   "pending": 5,
-   "units": 66.74,
-   "book_units": 66.74,
-   "book_n": 439,
-   "n": 439,
-   "pct": 0.6013667425968109,
-   "roi": 0.15202665148063751
+   "pending": 3,
+   "units": 64.74,
+   "book_units": 64.74,
+   "book_n": 441,
+   "n": 441,
+   "pct": 0.5986394557823129,
+   "roi": 0.14680204081632625
   },
   "candidate": {
    "w": 642,

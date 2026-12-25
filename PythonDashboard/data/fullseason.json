@@ -39782,7 +39782,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.08369517041304228
+        "edgeShrink": 0.08944950422248592
       },
       "weightsNext": {
         "wOFF": 1,
@@ -39804,7 +39804,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.08369517041304228
+        "edgeShrink": 0.08944950422248592
       },
       "games": [
         {
@@ -39954,9 +39954,11 @@
             "away": "lineup -0.8 pts"
           },
           "trends": {
-            "away": "ATS +/- -1.9 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 1.7",
-            "home": "ATS +/- 1.6 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- -1.3"
-          }
+            "away": "ATS +/- -1.9 \u00b7 Over 48.4% \u00b7 Under 51.6% \u00b7 O/U +/- 1.3",
+            "home": "ATS +/- 1.6 \u00b7 Over 43.8% \u00b7 Under 56.3% \u00b7 O/U +/- -1.6"
+          },
+          "awayScore": 85.0,
+          "homeScore": 131.0
         },
         {
           "away": "Philadelphia 76ers",
@@ -40043,7 +40045,7 @@
           "home": "Minnesota Timberwolves",
           "line": -4.5,
           "total": 223.5,
-          "startTimeUTC": "2026-12-26T01:00:00.000+00:00",
+          "startTimeUTC": "2026-12-26T01:10:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": 156,
           "home_ml": -186,
@@ -40062,16 +40064,16 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Jonathan Kuminga (out/star), Bones Hyland (out/bench)",
-          "pHomeCover": 0.4297,
-          "pAwayCover": 0.5702,
-          "pOver": 0.464,
-          "pUnder": 0.5359,
+          "pHomeCover": 0.4301,
+          "pAwayCover": 0.5698,
+          "pOver": 0.4641,
+          "pUnder": 0.5358,
           "pCover": null,
           "pOU": null,
           "minGP": 30.0,
           "pCal": 0.506,
-          "marginVar": 250.6,
-          "marginStd": 15.8,
+          "marginVar": 253.2,
+          "marginStd": 15.9,
           "_features": {
             "dTS": 0.00539999999999996,
             "dTO": -0.1008,
@@ -40129,7 +40131,7 @@
           "home": "Golden State Warriors",
           "line": 4.5,
           "total": 235.5,
-          "startTimeUTC": "2026-12-26T03:30:00.000+00:00",
+          "startTimeUTC": "2026-12-26T03:40:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": -190,
           "home_ml": 160,
@@ -40148,16 +40150,16 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Rui Hachimura (out/starter), Trevon Brazile (out/bench), DeMar DeRozan (out/bench)",
-          "pHomeCover": 0.6218,
-          "pAwayCover": 0.3781,
-          "pOver": 0.3039,
-          "pUnder": 0.696,
-          "pCover": 0.6218,
+          "pHomeCover": 0.6212,
+          "pAwayCover": 0.3787,
+          "pOver": 0.3048,
+          "pUnder": 0.6951,
+          "pCover": 0.6212,
           "pOU": null,
           "minGP": 28.0,
-          "pCal": 0.51,
-          "marginVar": 249.4,
-          "marginStd": 15.8,
+          "pCal": 0.511,
+          "marginVar": 252.0,
+          "marginStd": 15.9,
           "_features": {
             "dTS": -0.008500000000000063,
             "dTO": -0.08307499999999998,
@@ -40206,7 +40208,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         64-81-0   (44.1%)   [graded 145]\n  Elite:       64-81-0   (44.1%)   [graded 145]\n\nFAV/DOG (Spread)\n  Favorites:   19-37-0   (33.9%)   [graded 56]\n  Underdogs:   45-44-0   (50.6%)   [graded 89]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/25/2026, 03:31:14 PM"
+      "ranAt": "12/25/2026, 04:46:00 PM"
     }
   ],
   "weights": {
@@ -40239,5 +40241,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 233.1
+  "residualVar": 235.7
 }
