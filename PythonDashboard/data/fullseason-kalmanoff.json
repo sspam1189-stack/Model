@@ -40080,8 +40080,8 @@
           },
           "stakeUnits": 2,
           "trends": {
-            "away": "ATS +/- -4.1 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -3.5",
-            "home": "ATS +/- 0.7 \u00b7 Over 56.7% \u00b7 Under 43.3% \u00b7 O/U +/- 1.0"
+            "away": "ATS +/- -3.1 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- -3.0",
+            "home": "ATS +/- -0.1 \u00b7 Over 58.1% \u00b7 Under 41.9% \u00b7 O/U +/- 1.3"
           },
           "awayScore": 126.0,
           "homeScore": 104.0,
@@ -40176,35 +40176,35 @@
         {
           "away": "Denver Nuggets",
           "home": "Golden State Warriors",
-          "line": 4.5,
-          "total": 235.5,
+          "line": 3.5,
+          "total": 236.5,
           "startTimeUTC": "2026-12-26T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -190,
-          "home_ml": 160,
-          "over_ml": -115,
-          "under_ml": -105,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
-          "aS": 114.9,
-          "hS": 118.6,
+          "away_ml": -154,
+          "home_ml": 130,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
+          "aS": 115.4,
+          "hS": 118.1,
           "pT": 233.5,
-          "margin": 8.2,
-          "sDiff": 8.2,
-          "tDiff": -8.5,
-          "sPick": "Golden State Warriors +4.5",
+          "margin": 6.2,
+          "sDiff": 6.2,
+          "tDiff": -9.5,
+          "sPick": "Golden State Warriors +3.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Rui Hachimura (out/starter), Trevon Brazile (out/bench), DeMar DeRozan (out/bench)",
-          "pHomeCover": 0.7071,
-          "pAwayCover": 0.2928,
-          "pOver": 0.295,
-          "pUnder": 0.7049,
-          "pCover": 0.7071,
+          "pHomeCover": 0.6598,
+          "pAwayCover": 0.3401,
+          "pOver": 0.2735,
+          "pUnder": 0.7264,
+          "pCover": 0.6598,
           "pOU": null,
           "minGP": 28.0,
-          "pCal": 0.531,
+          "pCal": 0.524,
           "marginVar": 226.3,
           "marginStd": 15.0,
           "_features": {
@@ -40220,7 +40220,7 @@
             "dORR": 0.0763,
             "dDEF": -0.8494,
             "hca": 1.0,
-            "_baseline": 2.5321,
+            "_baseline": 1.4971,
             "_pace": 0.9949
           },
           "kalmanAdj": {
@@ -40233,9 +40233,9 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 2.71,
+            "homeMargin": 1.68,
             "strength": 0.5,
-            "home": "lineup +4.3 pts (out: Jimmy Butler III, De'Anthony Melton, Moses Moody, Draymond Green)",
+            "home": "lineup +2.3 pts (out: Jimmy Butler III, De'Anthony Melton, Moses Moody)",
             "away": "lineup -1.1 pts (out: DeMar DeRozan, Rui Hachimura, Trevon Brazile, Spencer Jones)"
           },
           "_adjDeltas": {
@@ -40255,7 +40255,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         75-59-0   (56.0%)   [graded 134]\n  Elite:       75-59-0   (56.0%)   [graded 134]\n\nFAV/DOG (Spread)\n  Favorites:   15-16-0   (48.4%)   [graded 31]\n  Underdogs:   60-43-0   (58.3%)   [graded 103]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/25/2026, 06:46:42 PM"
+      "ranAt": "12/25/2026, 08:31:27 PM"
     }
   ],
   "weights": {
