@@ -39826,7 +39826,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.1569639470300784
+        "edgeShrink": 0.14444688803030126
       },
       "weightsNext": {
         "wOFF": 1,
@@ -39848,7 +39848,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.1569639470300784
+        "edgeShrink": 0.14444688803030126
       },
       "games": [
         {
@@ -39998,8 +39998,8 @@
             "away": "lineup -0.8 pts"
           },
           "trends": {
-            "away": "ATS +/- -1.9 \u00b7 Over 48.4% \u00b7 Under 51.6% \u00b7 O/U +/- 1.3",
-            "home": "ATS +/- 1.6 \u00b7 Over 43.8% \u00b7 Under 56.3% \u00b7 O/U +/- -1.6"
+            "away": "ATS +/- -3.1 \u00b7 Over 48.4% \u00b7 Under 51.6% \u00b7 O/U +/- 1.3",
+            "home": "ATS +/- 2.8 \u00b7 Over 43.8% \u00b7 Under 56.3% \u00b7 O/U +/- -1.6"
           },
           "awayScore": 85.0,
           "homeScore": 131.0
@@ -40082,42 +40082,45 @@
           "trends": {
             "away": "ATS +/- -4.1 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -3.5",
             "home": "ATS +/- 0.7 \u00b7 Over 56.7% \u00b7 Under 43.3% \u00b7 O/U +/- 1.0"
-          }
+          },
+          "awayScore": 126.0,
+          "homeScore": 104.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Oklahoma City Thunder",
           "home": "Minnesota Timberwolves",
           "line": -4.5,
-          "total": 223.5,
+          "total": 222.5,
           "startTimeUTC": "2026-12-26T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 156,
-          "home_ml": -186,
-          "over_ml": -104,
-          "under_ml": -118,
-          "spread_price_away": -110,
-          "spread_price_home": -110,
+          "away_ml": 146,
+          "home_ml": -174,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -114,
+          "spread_price_home": -106,
           "aS": 113.0,
           "hS": 114.9,
           "pT": 227.9,
           "margin": -2.6,
           "sDiff": 2.6,
-          "tDiff": -1.5,
+          "tDiff": -0.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Jonathan Kuminga (out/star), Bones Hyland (out/bench)",
-          "pHomeCover": 0.4313,
-          "pAwayCover": 0.5686,
-          "pOver": 0.462,
-          "pUnder": 0.5379,
+          "pHomeCover": 0.4315,
+          "pAwayCover": 0.5684,
+          "pOver": 0.4873,
+          "pUnder": 0.5126,
           "pCover": null,
           "pOU": null,
           "minGP": 30.0,
-          "pCal": 0.511,
-          "marginVar": 225.8,
-          "marginStd": 15.0,
+          "pCal": 0.51,
+          "marginVar": 227.6,
+          "marginStd": 15.1,
           "_features": {
             "dTS": 0.00539999999999996,
             "dTO": -0.1008,
@@ -40194,15 +40197,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Rui Hachimura (out/starter), Trevon Brazile (out/bench), DeMar DeRozan (out/bench)",
-          "pHomeCover": 0.7079,
-          "pAwayCover": 0.292,
-          "pOver": 0.2942,
-          "pUnder": 0.7057,
-          "pCover": 0.7079,
+          "pHomeCover": 0.7071,
+          "pAwayCover": 0.2928,
+          "pOver": 0.295,
+          "pUnder": 0.7049,
+          "pCover": 0.7071,
           "pOU": null,
           "minGP": 28.0,
-          "pCal": 0.534,
-          "marginVar": 224.4,
+          "pCal": 0.531,
+          "marginVar": 226.3,
           "marginStd": 15.0,
           "_features": {
             "dTS": -0.008500000000000063,
@@ -40251,8 +40254,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         75-58-0   (56.4%)   [graded 133]\n  Elite:       75-58-0   (56.4%)   [graded 133]\n\nFAV/DOG (Spread)\n  Favorites:   15-15-0   (50.0%)   [graded 30]\n  Underdogs:   60-43-0   (58.3%)   [graded 103]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/25/2026, 04:46:24 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         75-59-0   (56.0%)   [graded 134]\n  Elite:       75-59-0   (56.0%)   [graded 134]\n\nFAV/DOG (Spread)\n  Favorites:   15-16-0   (48.4%)   [graded 31]\n  Underdogs:   60-43-0   (58.3%)   [graded 103]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/25/2026, 06:46:42 PM"
     }
   ],
   "weights": {
@@ -40285,5 +40288,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 224.2
+  "residualVar": 226.1
 }
