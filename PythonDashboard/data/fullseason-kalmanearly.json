@@ -40317,7 +40317,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.07703441688722641
+        "edgeShrink": 0.07867923978348787
       },
       "weightsNext": {
         "wOFF": 1,
@@ -40339,7 +40339,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.07703441688722641
+        "edgeShrink": 0.07867923978348787
       },
       "games": [
         {
@@ -40499,9 +40499,12 @@
           },
           "stakeUnits": 1,
           "trends": {
-            "away": "ATS +/- -1.6 \u00b7 Over 48.3% \u00b7 Under 51.7% \u00b7 O/U +/- -1.0",
-            "home": "ATS +/- 1.7 \u00b7 Over 51.7% \u00b7 Under 48.3% \u00b7 O/U +/- -3.0"
-          }
+            "away": "ATS +/- -1.2 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -0.8",
+            "home": "ATS +/- 1.4 \u00b7 Over 53.3% \u00b7 Under 46.7% \u00b7 O/U +/- -2.7"
+          },
+          "awayScore": 111.0,
+          "homeScore": 107.0,
+          "sResult": "WIN"
         },
         {
           "away": "Indiana Pacers",
@@ -40571,7 +40574,9 @@
           "trends": {
             "away": "ATS +/- 3.2 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -2.8",
             "home": "ATS +/- 1.2 \u00b7 Over 41.9% \u00b7 Under 58.1% \u00b7 O/U +/- -0.2"
-          }
+          },
+          "awayScore": 118.0,
+          "homeScore": 114.0
         },
         {
           "away": "New Orleans Pelicans",
@@ -40738,32 +40743,32 @@
           "total": 220.5,
           "startTimeUTC": "2026-12-27T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 120,
-          "home_ml": -142,
+          "away_ml": 118,
+          "home_ml": -138,
           "over_ml": -110,
           "under_ml": -110,
           "spread_price_away": -104,
           "spread_price_home": -118,
-          "aS": 111.6,
-          "hS": 120.0,
+          "aS": 111.5,
+          "hS": 120.1,
           "pT": 231.6,
-          "margin": 5.9,
-          "sDiff": 5.9,
+          "margin": 6.1,
+          "sDiff": 6.1,
           "tDiff": 2.4,
           "sPick": "Dallas Mavericks -2.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.6443,
-          "pAwayCover": 0.3556,
-          "pOver": 0.557,
-          "pUnder": 0.4429,
-          "pCover": 0.6443,
+          "pHomeCover": 0.6492,
+          "pAwayCover": 0.3507,
+          "pOver": 0.5571,
+          "pUnder": 0.4428,
+          "pCover": 0.6492,
           "pOU": null,
           "minGP": 29.0,
-          "pCal": 0.511,
-          "marginVar": 254.2,
+          "pCal": 0.512,
+          "marginVar": 253.2,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.018405000000000116,
@@ -40778,7 +40783,7 @@
             "dORR": 0.031,
             "dDEF": 3.2616,
             "hca": 1.0,
-            "_baseline": 2.6321,
+            "_baseline": 2.7621,
             "_pace": 0.98
           },
           "kalmanAdj": {
@@ -40791,10 +40796,10 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 0.08,
+            "homeMargin": 0.21,
             "strength": 0.5,
-            "home": "lineup +0.3 pts (out: Kyrie Irving, P.J. Washington, Dereck Lively II, Jett Howard)",
-            "away": "lineup +0.2 pts (out: Mark Williams, Dillon Brooks, Collin Gillespie, Koa Peat)"
+            "home": "lineup +0.3 pts (out: Kyrie Irving, P.J. Washington, Dereck Lively II, Tobi Lawal)",
+            "away": "lineup -0.1 pts (out: Mark Williams, Dillon Brooks, Koa Peat)"
           },
           "stakeUnits": 1,
           "trends": {
@@ -40826,15 +40831,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Patrick Williams (out/bench), Jalen Smith (out/bench)",
-          "pHomeCover": 0.8032,
-          "pAwayCover": 0.1967,
-          "pOver": 0.4547,
-          "pUnder": 0.5452,
-          "pCover": 0.8032,
+          "pHomeCover": 0.8037,
+          "pAwayCover": 0.1962,
+          "pOver": 0.4546,
+          "pUnder": 0.5453,
+          "pCover": 0.8037,
           "pOU": null,
           "minGP": 30.0,
-          "pCal": 0.526,
-          "marginVar": 253.9,
+          "pCal": 0.527,
+          "marginVar": 252.9,
           "marginStd": 15.9,
           "_features": {
             "dTS": 0.007637500000000075,
@@ -40864,7 +40869,7 @@
           "lineupAdj": {
             "homeMargin": 1.04,
             "strength": 0.5,
-            "home": "lineup -0.3 pts (out: Jalen Smith, Caleb Wilson, Patrick Williams)",
+            "home": "lineup -0.3 pts (out: Jalen Smith, Patrick Williams)",
             "away": "lineup -2.4 pts (out: Cade Cunningham, Jalen Duren, Taurean Prince)"
           },
           "_adjDeltas": {
@@ -40885,37 +40890,37 @@
         {
           "away": "Memphis Grizzlies",
           "home": "LA Clippers",
-          "line": 8.5,
+          "line": 9.5,
           "total": 221.5,
           "startTimeUTC": "2026-12-27T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -360,
-          "home_ml": 290,
-          "over_ml": -114,
-          "under_ml": -106,
-          "spread_price_away": -115,
-          "spread_price_home": -105,
+          "away_ml": -370,
+          "home_ml": 295,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
           "aS": 114.8,
           "hS": 104.4,
           "pT": 219.2,
-          "margin": -1.9,
-          "sDiff": 1.9,
+          "margin": -0.9,
+          "sDiff": 0.9,
           "tDiff": -2.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Darius Garland (out/star)",
-          "pHomeCover": 0.4526,
-          "pAwayCover": 0.5473,
-          "pOver": 0.4406,
-          "pUnder": 0.5593,
+          "pHomeCover": 0.4774,
+          "pAwayCover": 0.5225,
+          "pOver": 0.4405,
+          "pUnder": 0.5594,
           "pCover": null,
           "pOU": null,
           "minGP": 29.0,
-          "pCal": 0.504,
-          "marginVar": 254.8,
-          "marginStd": 16.0,
+          "pCal": 0.502,
+          "marginVar": 253.8,
+          "marginStd": 15.9,
           "_features": {
             "dTS": -0.025062499999999988,
             "dTO": -0.010825000000000029,
@@ -40947,8 +40952,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         73-77-0   (48.7%)   [graded 150]\n  Elite:       73-77-0   (48.7%)   [graded 150]\n\nFAV/DOG (Spread)\n  Favorites:   28-39-0   (41.8%)   [graded 67]\n  Underdogs:   45-38-0   (54.2%)   [graded 83]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/26/2026, 04:47:20 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         74-77-0   (49.0%)   [graded 151]\n  Elite:       74-77-0   (49.0%)   [graded 151]\n\nFAV/DOG (Spread)\n  Favorites:   28-39-0   (41.8%)   [graded 67]\n  Underdogs:   46-38-0   (54.8%)   [graded 84]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/26/2026, 06:47:06 PM"
     }
   ],
   "weights": {
@@ -40981,5 +40986,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 238.1
+  "residualVar": 237.1
 }
