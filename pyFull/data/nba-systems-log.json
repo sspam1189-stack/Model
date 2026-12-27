@@ -4,7 +4,7 @@
  "description": "Forward record for the pre-registered NBA situational systems. Seven candidates are CARDED (bet) and the model reference is SHADOW (graded, never bet); the carding decision was taken at registry freeze on in-sample evidence, without waiting for the promotion gate, and the five known-junk controls that would have served as the null were dropped the same day. The 2025-26 backtest lives in backtest_history and is held out of the live record on purpose: it is the claim being tested, not evidence for it.",
  "registry_frozen": "2026-09-02",
  "promotion_min_plays": 25,
- "generated": "2026-12-27T00:47:26Z",
+ "generated": "2026-12-27T02:32:27Z",
  "backtest_history": {
   "elite_dog_ml": {
    "w": 54,
@@ -58749,9 +58749,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-26T23:10:00.000+00:00"
   },
   {
@@ -58770,9 +58770,9 @@
    "book_price": -105,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-26T23:10:00.000+00:00"
   },
   {
@@ -58866,12 +58866,12 @@
    "tier": "watch",
    "market": "total",
    "side": "UNDER",
-   "play": "UNDER 221.5",
+   "play": "UNDER 222.5",
    "team": "LA Clippers",
    "game": "Memphis Grizzlies @ LA Clippers",
    "away": "Memphis Grizzlies",
    "home": "LA Clippers",
-   "line": 221.5,
+   "line": 222.5,
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
@@ -58887,12 +58887,12 @@
    "tier": "candidate",
    "market": "total",
    "side": "UNDER",
-   "play": "UNDER 221.5",
+   "play": "UNDER 222.5",
    "team": "LA Clippers",
    "game": "Memphis Grizzlies @ LA Clippers",
    "away": "Memphis Grizzlies",
    "home": "LA Clippers",
-   "line": 221.5,
+   "line": 222.5,
    "price": -110,
    "book_price": -110,
    "stake": 1.0,
@@ -58914,8 +58914,8 @@
    "away": "Memphis Grizzlies",
    "home": "LA Clippers",
    "line": 9.5,
-   "price": -112,
-   "book_price": -112,
+   "price": -114,
+   "book_price": -114,
    "stake": 1.0,
    "status": "shadow",
    "result": "pending",
@@ -58939,9 +58939,9 @@
    "book_price": -106,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-27T00:10:00.000+00:00"
   },
   {
@@ -59149,9 +59149,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-26T23:10:00.000+00:00"
   },
   {
@@ -59191,9 +59191,9 @@
    "book_price": -112,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "LOSS",
+   "profit": -1.0,
+   "book_profit": -1.0,
    "startTimeUTC": "2026-12-26T23:10:00.000+00:00"
   },
   {
@@ -59212,9 +59212,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "shadow",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-26T23:10:00.000+00:00"
   },
   {
@@ -59233,9 +59233,9 @@
    "book_price": -115,
    "stake": 1.0,
    "status": "card",
-   "result": "pending",
-   "profit": 0.0,
-   "book_profit": 0.0,
+   "result": "WIN",
+   "profit": 0.8696,
+   "book_profit": 0.8696,
    "startTimeUTC": "2026-12-26T23:10:00.000+00:00"
   },
   {
@@ -59254,10 +59254,31 @@
    "book_price": -114,
    "stake": 1.0,
    "status": "card",
+   "result": "WIN",
+   "profit": 0.8772,
+   "book_profit": 0.8772,
+   "startTimeUTC": "2026-12-27T00:10:00.000+00:00"
+  },
+  {
+   "date": "20261226",
+   "system": "juiced_side_ats",
+   "tier": "candidate",
+   "market": "spread",
+   "side": "TEAM",
+   "play": "LA Clippers +9.5",
+   "team": "LA Clippers",
+   "game": "Memphis Grizzlies @ LA Clippers",
+   "away": "Memphis Grizzlies",
+   "home": "LA Clippers",
+   "line": 9.5,
+   "price": -114,
+   "book_price": -114,
+   "stake": 1.0,
+   "status": "card",
    "result": "pending",
    "profit": 0.0,
    "book_profit": 0.0,
-   "startTimeUTC": "2026-12-27T00:10:00.000+00:00"
+   "startTimeUTC": "2026-12-27T03:40:00.000+00:00"
   }
  ]
 }

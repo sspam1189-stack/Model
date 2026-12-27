@@ -40296,7 +40296,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.14891031991153236
+        "edgeShrink": 0.14993978533313604
       },
       "weightsNext": {
         "wOFF": 1,
@@ -40318,7 +40318,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.14891031991153236
+        "edgeShrink": 0.14993978533313604
       },
       "games": [
         {
@@ -40549,8 +40549,8 @@
             "away": "lineup -1.4 pts (out: Tyrese Haliburton, Quenton Jackson, Ben Sheppard)"
           },
           "trends": {
-            "away": "ATS +/- 3.2 \u00b7 Over 43.3% \u00b7 Under 56.7% \u00b7 O/U +/- -2.8",
-            "home": "ATS +/- 1.2 \u00b7 Over 41.9% \u00b7 Under 58.1% \u00b7 O/U +/- -0.2"
+            "away": "ATS +/- 3.1 \u00b7 Over 41.9% \u00b7 Under 58.1% \u00b7 O/U +/- -2.8",
+            "home": "ATS +/- 1.1 \u00b7 Over 40.6% \u00b7 Under 59.4% \u00b7 O/U +/- -0.2"
           },
           "awayScore": 118.0,
           "homeScore": 114.0
@@ -40623,7 +40623,9 @@
           "trends": {
             "away": "ATS +/- -2.3 \u00b7 Over 53.1% \u00b7 Under 46.9% \u00b7 O/U +/- -0.2",
             "home": "ATS +/- 1.9 \u00b7 Over 60.0% \u00b7 Under 40.0% \u00b7 O/U +/- 0.8"
-          }
+          },
+          "awayScore": 110.0,
+          "homeScore": 113.0
         },
         {
           "away": "Toronto Raptors",
@@ -40709,7 +40711,9 @@
           "trends": {
             "away": "ATS +/- -0.9 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- 1.4",
             "home": "ATS +/- -0.5 \u00b7 Over 51.7% \u00b7 Under 48.3% \u00b7 O/U +/- -0.6"
-          }
+          },
+          "awayScore": 84.0,
+          "homeScore": 94.0
         },
         {
           "away": "Phoenix Suns",
@@ -40866,35 +40870,35 @@
           "away": "Memphis Grizzlies",
           "home": "LA Clippers",
           "line": 9.5,
-          "total": 221.5,
+          "total": 222.5,
           "startTimeUTC": "2026-12-27T03:40:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": -370,
           "home_ml": 295,
           "over_ml": -110,
           "under_ml": -110,
-          "spread_price_away": -108,
-          "spread_price_home": -112,
+          "spread_price_away": -106,
+          "spread_price_home": -114,
           "aS": 114.8,
-          "hS": 105.9,
-          "pT": 220.7,
-          "margin": 0.6,
-          "sDiff": 0.6,
-          "tDiff": -2.5,
+          "hS": 106.0,
+          "pT": 220.8,
+          "margin": 0.7,
+          "sDiff": 0.7,
+          "tDiff": -3.5,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Darius Garland (out/star)",
-          "pHomeCover": 0.5159,
-          "pAwayCover": 0.484,
-          "pOver": 0.4369,
-          "pUnder": 0.563,
+          "pHomeCover": 0.5186,
+          "pAwayCover": 0.4813,
+          "pOver": 0.4119,
+          "pUnder": 0.588,
           "pCover": null,
           "pOU": null,
           "minGP": 29.0,
-          "pCal": 0.502,
-          "marginVar": 225.7,
+          "pCal": 0.503,
+          "marginVar": 224.7,
           "marginStd": 15.0,
           "_features": {
             "dTS": -0.025062499999999988,
@@ -40928,7 +40932,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         76-60-0   (55.9%)   [graded 136]\n  Elite:       76-60-0   (55.9%)   [graded 136]\n\nFAV/DOG (Spread)\n  Favorites:   15-16-0   (48.4%)   [graded 31]\n  Underdogs:   61-44-0   (58.1%)   [graded 105]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/26/2026, 06:46:27 PM"
+      "ranAt": "12/26/2026, 08:31:26 PM"
     }
   ],
   "weights": {
@@ -40961,5 +40965,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 224.4
+  "residualVar": 223.4
 }
