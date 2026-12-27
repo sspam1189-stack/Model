@@ -25,6 +25,9 @@ jobs:
     # windows-latest happened in the offseason and was never exercised
     # in-season. Moved back 2026-10-19.
     runs-on: self-hosted
+    # A run normally takes 4-9 minutes. On 2026-12-27 a network call with no
+    # timeout hung one for 4.6 hours and every later run queued behind it.
+    timeout-minutes: 25
     defaults:
       run:
         shell: powershell
@@ -176,6 +179,9 @@ jobs:
     needs: nba-fullseason
     # Self-hosted for the same stats.nba.com reason as nba-fullseason.
     runs-on: self-hosted
+    # A run normally takes 4-9 minutes. On 2026-12-27 a network call with no
+    # timeout hung one for 4.6 hours and every later run queued behind it.
+    timeout-minutes: 25
     defaults:
       run:
         shell: powershell

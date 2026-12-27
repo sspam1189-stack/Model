@@ -16,7 +16,7 @@ def detect_b2b():
     date = _yesterday_espn()
     url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={date}"
 
-    res = requests.get(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+    res = requests.get(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"}, timeout=30)
     if res.status_code != 200:
         return set()
 

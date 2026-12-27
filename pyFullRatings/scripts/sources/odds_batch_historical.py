@@ -76,13 +76,13 @@ def to_model_line(home_team, away_team, spread_points, team_for_spread):
 def fetch_with_retry(url, tries=5):
     wait = 700
     for i in range(tries):
-        res = requests.get(url)
+        res = requests.get(url, timeout=30)
         if res.status_code != 429:
             return res
         print(f"  [odds_batch] 429 rate limited, retrying in {wait}ms...")
         _sleep(wait)
         wait = min(wait * 2, 8000)
-    return requests.get(url)
+    return requests.get(url, timeout=30)
 
 
 # -- Fetch one snapshot from the API -------------------------------------------

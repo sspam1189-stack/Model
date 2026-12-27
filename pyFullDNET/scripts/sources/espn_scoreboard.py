@@ -33,7 +33,7 @@ def fetch_scoreboard(date_yyyymmdd=None):
     url = f"{base}?dates={date_yyyymmdd}" if date_yyyymmdd else base
     # ESPN's CDN 403s bot/browser-spoof UAs (since 2026-08-06); the
     # requests default UA is allowed, so send no custom User-Agent.
-    res = requests.get(url)
+    res = requests.get(url, timeout=30)
     if res.status_code != 200:
         raise Exception(f"HTTP {res.status_code} for {url}")
     data = res.json()

@@ -70,12 +70,12 @@ def _sleep(ms):
 def fetch_with_retry(url, tries=5):
     wait = 700
     for i in range(tries):
-        res = requests.get(url)
+        res = requests.get(url, timeout=30)
         if res.status_code != 429:
             return res
         _sleep(wait)
         wait = min(wait * 2, 8000)
-    return requests.get(url)
+    return requests.get(url, timeout=30)
 
 
 # Maps Hollinger short names -> possible odds API full names
