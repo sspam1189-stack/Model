@@ -42504,7 +42504,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.09131049907996773
+        "edgeShrink": 0.09085676206598235
       },
       "weightsNext": {
         "wOFF": 1,
@@ -42526,7 +42526,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.09131049907996773
+        "edgeShrink": 0.09085676206598235
       },
       "games": [
         {
@@ -42598,7 +42598,10 @@
           "trends": {
             "away": "ATS +/- 4.1 \u00b7 Over 38.7% \u00b7 Under 61.3% \u00b7 O/U +/- 0.0",
             "home": "ATS +/- 0.3 \u00b7 Over 54.8% \u00b7 Under 45.2% \u00b7 O/U +/- -2.3"
-          }
+          },
+          "awayScore": 111.0,
+          "homeScore": 112.0,
+          "sResult": "WIN"
         },
         {
           "away": "LA Clippers",
@@ -42663,7 +42666,10 @@
           "trends": {
             "away": "ATS +/- -2.0 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- 0.7",
             "home": "ATS +/- 2.7 \u00b7 Over 40.6% \u00b7 Under 59.4% \u00b7 O/U +/- -2.8"
-          }
+          },
+          "awayScore": 118.0,
+          "homeScore": 120.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Orlando Magic",
@@ -42994,15 +43000,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.2112,
-          "pAwayCover": 0.7887,
-          "pOver": 0.3908,
-          "pUnder": 0.6091,
-          "pCover": 0.7887,
+          "pHomeCover": 0.2109,
+          "pAwayCover": 0.789,
+          "pOver": 0.3907,
+          "pUnder": 0.6092,
+          "pCover": 0.789,
           "pOU": null,
           "minGP": 32.0,
           "pCal": 0.529,
-          "marginVar": 250.7,
+          "marginVar": 250.1,
           "marginStd": 15.8,
           "_features": {
             "dTS": -0.029725,
@@ -43048,7 +43054,7 @@
           "total": 229.5,
           "startTimeUTC": "2026-12-30T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -510,
+          "away_ml": -500,
           "home_ml": 385,
           "over_ml": -105,
           "under_ml": -115,
@@ -43065,15 +43071,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Jaylen Brown (out/starter)",
-          "pHomeCover": 0.7693,
-          "pAwayCover": 0.2306,
-          "pOver": 0.3305,
-          "pUnder": 0.6694,
-          "pCover": 0.7693,
+          "pHomeCover": 0.7696,
+          "pAwayCover": 0.2303,
+          "pOver": 0.3304,
+          "pUnder": 0.6695,
+          "pCover": 0.7696,
           "pOU": null,
           "minGP": 30.0,
           "pCal": 0.527,
-          "marginVar": 252.2,
+          "marginVar": 251.6,
           "marginStd": 15.9,
           "_features": {
             "dTS": -0.01817499999999994,
@@ -43131,36 +43137,36 @@
         {
           "away": "Houston Rockets",
           "home": "Los Angeles Lakers",
-          "line": -1.5,
-          "total": 226.5,
+          "line": 1.5,
+          "total": 225.5,
           "startTimeUTC": "2026-12-30T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -104,
-          "home_ml": -112,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -118,
-          "spread_price_home": -104,
+          "away_ml": -108,
+          "home_ml": -108,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -104,
+          "spread_price_home": -118,
           "aS": 117.5,
           "hS": 113.5,
           "pT": 231.0,
-          "margin": -5.5,
-          "sDiff": 5.5,
-          "tDiff": -0.1,
-          "sPick": "Houston Rockets +1.5",
-          "sConf": "elite",
+          "margin": -2.5,
+          "sDiff": 2.5,
+          "tDiff": 0.9,
+          "sPick": "PASS",
+          "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Tari Eason (out/bench)",
-          "pHomeCover": 0.3641,
-          "pAwayCover": 0.6358,
-          "pOver": 0.4975,
-          "pUnder": 0.5024,
-          "pCover": 0.6358,
+          "pHomeCover": 0.4372,
+          "pAwayCover": 0.5627,
+          "pOver": 0.5216,
+          "pUnder": 0.4783,
+          "pCover": null,
           "pOU": null,
           "minGP": 31.0,
-          "pCal": 0.513,
-          "marginVar": 250.8,
+          "pCal": 0.506,
+          "marginVar": 250.2,
           "marginStd": 15.8,
           "_features": {
             "dTS": 0.004249999999999976,
@@ -43209,15 +43215,14 @@
               "ORR": 0.0005
             }
           },
-          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- 1.2 \u00b7 Over 61.3% \u00b7 Under 38.7% \u00b7 O/U +/- 3.7",
             "home": "ATS +/- 0.2 \u00b7 Over 56.3% \u00b7 Under 43.8% \u00b7 O/U +/- 0.8"
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         84-79-0   (51.5%)   [graded 163]\n  Elite:       84-79-0   (51.5%)   [graded 163]\n\nFAV/DOG (Spread)\n  Favorites:   34-39-0   (46.6%)   [graded 73]\n  Underdogs:   50-40-0   (55.6%)   [graded 90]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/29/2026, 08:32:08 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         85-80-0   (51.5%)   [graded 165]\n  Elite:       85-80-0   (51.5%)   [graded 165]\n\nFAV/DOG (Spread)\n  Favorites:   34-40-0   (45.9%)   [graded 74]\n  Underdogs:   51-40-0   (56.0%)   [graded 91]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/29/2026, 08:42:08 PM"
     }
   ],
   "weights": {
@@ -43250,5 +43255,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 234.9
+  "residualVar": 234.3
 }

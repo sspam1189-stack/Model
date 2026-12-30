@@ -40067,7 +40067,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.02193602207405975
+        "edgeShrink": 0.021455199644634236
       },
       "weightsNext": {
         "wOFF": 1,
@@ -40089,7 +40089,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.02193602207405975
+        "edgeShrink": 0.021455199644634236
       },
       "games": [
         {
@@ -40155,7 +40155,10 @@
           "trends": {
             "away": "ATS +/- 4.1 \u00b7 Over 38.7% \u00b7 Under 61.3% \u00b7 O/U +/- 0.0",
             "home": "ATS +/- 0.3 \u00b7 Over 54.8% \u00b7 Under 45.2% \u00b7 O/U +/- -2.3"
-          }
+          },
+          "awayScore": 111.0,
+          "homeScore": 112.0,
+          "sResult": "WIN"
         },
         {
           "away": "LA Clippers",
@@ -40220,7 +40223,10 @@
           "trends": {
             "away": "ATS +/- -2.0 \u00b7 Over 45.2% \u00b7 Under 54.8% \u00b7 O/U +/- 0.7",
             "home": "ATS +/- 2.7 \u00b7 Over 40.6% \u00b7 Under 59.4% \u00b7 O/U +/- -2.8"
-          }
+          },
+          "awayScore": 118.0,
+          "homeScore": 120.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Orlando Magic",
@@ -40533,15 +40539,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.2289,
-          "pAwayCover": 0.771,
-          "pOver": 0.3972,
-          "pUnder": 0.6027,
-          "pCover": 0.771,
+          "pHomeCover": 0.2287,
+          "pAwayCover": 0.7712,
+          "pOver": 0.3971,
+          "pUnder": 0.6028,
+          "pCover": 0.7712,
           "pOU": null,
           "minGP": 32.0,
           "pCal": 0.506,
-          "marginVar": 283.6,
+          "marginVar": 283.0,
           "marginStd": 16.8,
           "_features": {
             "dTS": -0.029725,
@@ -40598,15 +40604,15 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Jaylen Brown (out/starter)",
-          "pHomeCover": 0.7593,
-          "pAwayCover": 0.2406,
-          "pOver": 0.3401,
-          "pUnder": 0.6598,
-          "pCover": 0.7593,
+          "pHomeCover": 0.7596,
+          "pAwayCover": 0.2403,
+          "pOver": 0.34,
+          "pUnder": 0.6599,
+          "pCover": 0.7596,
           "pOU": null,
           "minGP": 30.0,
           "pCal": 0.506,
-          "marginVar": 285.5,
+          "marginVar": 284.9,
           "marginStd": 16.9,
           "_features": {
             "dTS": -0.01817499999999994,
@@ -40658,36 +40664,36 @@
         {
           "away": "Houston Rockets",
           "home": "Los Angeles Lakers",
-          "line": -1.5,
-          "total": 226.5,
+          "line": 1.5,
+          "total": 225.5,
           "startTimeUTC": "2026-12-30T03:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -104,
-          "home_ml": -112,
-          "over_ml": -110,
-          "under_ml": -110,
-          "spread_price_away": -118,
-          "spread_price_home": -104,
+          "away_ml": -108,
+          "home_ml": -108,
+          "over_ml": -114,
+          "under_ml": -106,
+          "spread_price_away": -104,
+          "spread_price_home": -118,
           "aS": 112.8,
           "hS": 108.4,
           "pT": 221.2,
-          "margin": -5.9,
-          "sDiff": 5.9,
-          "tDiff": -0.1,
-          "sPick": "Houston Rockets +1.5",
-          "sConf": "elite",
+          "margin": -2.9,
+          "sDiff": 2.9,
+          "tDiff": 0.9,
+          "sPick": "PASS",
+          "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Away: Tari Eason (out/bench)",
-          "pHomeCover": 0.3633,
-          "pAwayCover": 0.6366,
-          "pOver": 0.4977,
-          "pUnder": 0.5022,
-          "pCover": 0.6366,
+          "pHomeCover": 0.4317,
+          "pAwayCover": 0.5682,
+          "pOver": 0.5202,
+          "pUnder": 0.4797,
+          "pCover": null,
           "pOU": null,
           "minGP": 31.0,
-          "pCal": 0.503,
-          "marginVar": 284.9,
+          "pCal": 0.501,
+          "marginVar": 284.3,
           "marginStd": 16.9,
           "_features": {
             "dTS": 0.004249999999999976,
@@ -40730,15 +40736,14 @@
               "ORR": 0.0005
             }
           },
-          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- 1.2 \u00b7 Over 61.3% \u00b7 Under 38.7% \u00b7 O/U +/- 3.7",
             "home": "ATS +/- 0.2 \u00b7 Over 56.3% \u00b7 Under 43.8% \u00b7 O/U +/- 0.8"
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         91-95-0   (48.9%)   [graded 186]\n  Elite:       91-95-0   (48.9%)   [graded 186]\n\nFAV/DOG (Spread)\n  Favorites:   39-43-0   (47.6%)   [graded 82]\n  Underdogs:   52-52-0   (50.0%)   [graded 104]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/29/2026, 08:31:46 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         92-96-0   (48.9%)   [graded 188]\n  Elite:       92-96-0   (48.9%)   [graded 188]\n\nFAV/DOG (Spread)\n  Favorites:   39-44-0   (47.0%)   [graded 83]\n  Underdogs:   53-52-0   (50.5%)   [graded 105]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/29/2026, 08:41:47 PM"
     }
   ],
   "weights": {
@@ -40771,5 +40776,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 268.0
+  "residualVar": 267.4
 }
