@@ -43820,7 +43820,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.14307177190642217
+        "edgeShrink": 0.1398147681876055
       },
       "weightsNext": {
         "wOFF": 1,
@@ -43842,7 +43842,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.14307177190642217
+        "edgeShrink": 0.1398147681876055
       },
       "games": [
         {
@@ -43915,9 +43915,12 @@
           },
           "stakeUnits": 1,
           "trends": {
-            "away": "ATS +/- 0.2 \u00b7 Over 38.9% \u00b7 Under 61.1% \u00b7 O/U +/- -4.6",
-            "home": "ATS +/- 0.1 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -0.3"
-          }
+            "away": "ATS +/- 0.6 \u00b7 Over 38.9% \u00b7 Under 61.1% \u00b7 O/U +/- -4.6",
+            "home": "ATS +/- -0.3 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -0.3"
+          },
+          "awayScore": 115.0,
+          "homeScore": 93.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Orlando Magic",
@@ -44230,8 +44233,8 @@
           "_book": "FanDuel",
           "away_ml": -198,
           "home_ml": 166,
-          "over_ml": -108,
-          "under_ml": -112,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -105,
           "spread_price_home": -115,
           "aS": 112.6,
@@ -44252,8 +44255,8 @@
           "pCover": null,
           "pOU": null,
           "minGP": 31.0,
-          "pCal": 0.505,
-          "marginVar": 224.1,
+          "pCal": 0.504,
+          "marginVar": 224.3,
           "marginStd": 15.0,
           "_features": {
             "dTS": -0.028549999999999964,
@@ -44303,51 +44306,51 @@
         {
           "away": "Los Angeles Lakers",
           "home": "New Orleans Pelicans",
-          "line": 10.5,
-          "total": 226.5,
+          "line": 11.5,
+          "total": 225.5,
           "startTimeUTC": "2027-01-01T01:10:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": -550,
           "home_ml": 410,
-          "over_ml": -114,
-          "under_ml": -106,
-          "spread_price_away": -114,
-          "spread_price_home": -106,
-          "aS": 118.0,
-          "hS": 107.2,
-          "pT": 225.2,
-          "margin": -0.3,
-          "sDiff": 0.3,
-          "tDiff": -3.2,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -102,
+          "spread_price_home": -120,
+          "aS": 118.3,
+          "hS": 107.0,
+          "pT": 225.3,
+          "margin": 0.2,
+          "sDiff": 0.2,
+          "tDiff": -2.1,
           "sPick": "PASS",
           "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Home: Michael Porter Jr. (out/starter), Saddiq Bey (out/bench)",
-          "pHomeCover": 0.4919,
-          "pAwayCover": 0.508,
-          "pOver": 0.419,
-          "pUnder": 0.5809,
+          "injuryNote": "Home: Zion Williamson (out/star)",
+          "pHomeCover": 0.5053,
+          "pAwayCover": 0.4946,
+          "pOver": 0.4466,
+          "pUnder": 0.5533,
           "pCover": null,
           "pOU": null,
           "minGP": 33.0,
           "pCal": 0.501,
-          "marginVar": 222.8,
+          "marginVar": 223.0,
           "marginStd": 14.9,
           "_features": {
-            "dTS": -0.052850000000000064,
-            "dTO": 0.6852374999999999,
-            "dORR": -0.029412500000000064,
-            "dDEF": -2.4124999999999943,
+            "dTS": -0.05817499999999998,
+            "dTO": 0.08231249999999998,
+            "dORR": -0.03346250000000006,
+            "dDEF": -2.4875000000000114,
             "avgPace": 99.34687500000001
           },
           "_marginFeatures": {
-            "dTS": -0.0525,
-            "dTO": -0.6808,
-            "dORR": -0.0292,
-            "dDEF": -2.3968,
+            "dTS": -0.0578,
+            "dTO": -0.0818,
+            "dORR": -0.0332,
+            "dDEF": -2.4713,
             "hca": 1.0,
-            "_baseline": -11.3534,
+            "_baseline": -11.8668,
             "_pace": 0.9935
           },
           "kalmanAdj": {
@@ -44360,18 +44363,18 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.98,
+            "homeMargin": -1.62,
             "strength": 0.5,
-            "home": "lineup -1.8 pts (out: Michael Porter Jr., Saddiq Bey)",
+            "home": "lineup -3.1 pts (out: Zion Williamson)",
             "away": null
           },
           "_adjDeltas": {
             "home": {
-              "OFF": -2.345,
-              "DEF": 0.39,
-              "TS": -0.0033,
-              "TO": 0.93,
-              "ORR": 0.0037
+              "OFF": -2.175,
+              "DEF": 0.49,
+              "TS": -0.0104,
+              "TO": 0.1261,
+              "ORR": -0.0017
             }
           },
           "trends": {
@@ -44384,21 +44387,21 @@
           "away": "Miami Heat",
           "home": "Oklahoma City Thunder",
           "line": -2.5,
-          "total": 227.5,
+          "total": 226.5,
           "startTimeUTC": "2027-01-01T01:10:00.000+00:00",
           "_book": "FanDuel",
           "away_ml": 114,
           "home_ml": -134,
-          "over_ml": -106,
-          "under_ml": -114,
-          "spread_price_away": -114,
-          "spread_price_home": -106,
+          "over_ml": -105,
+          "under_ml": -115,
+          "spread_price_away": -112,
+          "spread_price_home": -108,
           "aS": 112.2,
           "hS": 118.5,
           "pT": 230.7,
           "margin": 3.8,
           "sDiff": 3.8,
-          "tDiff": -1.9,
+          "tDiff": -0.9,
           "sPick": "Oklahoma City Thunder -2.5",
           "sConf": "elite",
           "oPick": "PASS",
@@ -44406,13 +44409,13 @@
           "injuryNote": null,
           "pHomeCover": 0.6003,
           "pAwayCover": 0.3996,
-          "pOver": 0.4517,
-          "pUnder": 0.5482,
+          "pOver": 0.4771,
+          "pUnder": 0.5228,
           "pCover": 0.6003,
           "pOU": null,
           "minGP": 33.0,
-          "pCal": 0.515,
-          "marginVar": 223.2,
+          "pCal": 0.514,
+          "marginVar": 223.4,
           "marginStd": 14.9,
           "_features": {
             "dTS": -0.0029000000000000137,
@@ -44454,51 +44457,51 @@
         {
           "away": "New York Knicks",
           "home": "Phoenix Suns",
-          "line": 2.5,
-          "total": 214.5,
-          "startTimeUTC": "2027-01-01T02:10:00.000+00:00",
+          "line": -1.5,
+          "total": 212.5,
+          "startTimeUTC": "2027-01-01T02:11:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -136,
-          "home_ml": 116,
-          "over_ml": -105,
-          "under_ml": -115,
-          "spread_price_away": -110,
-          "spread_price_home": -110,
-          "aS": 109.6,
-          "hS": 111.2,
-          "pT": 220.8,
-          "margin": 4.1,
-          "sDiff": 4.1,
-          "tDiff": 3.6,
-          "sPick": "Phoenix Suns +2.5",
-          "sConf": "elite",
+          "away_ml": 110,
+          "home_ml": -130,
+          "over_ml": -106,
+          "under_ml": -114,
+          "spread_price_away": -108,
+          "spread_price_home": -112,
+          "aS": 109.4,
+          "hS": 111.0,
+          "pT": 220.4,
+          "margin": 0.1,
+          "sDiff": 0.1,
+          "tDiff": 5.5,
+          "sPick": "PASS",
+          "sConf": "low",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": null,
-          "pHomeCover": 0.6081,
-          "pAwayCover": 0.3918,
-          "pOver": 0.5908,
-          "pUnder": 0.4091,
-          "pCover": 0.6081,
+          "injuryNote": "Away: Landry Shamet (out/starter), OG Anunoby (out/star)",
+          "pHomeCover": 0.5026,
+          "pAwayCover": 0.4973,
+          "pOver": 0.6371,
+          "pUnder": 0.3628,
+          "pCover": null,
           "pOU": null,
           "minGP": 33.0,
-          "pCal": 0.516,
-          "marginVar": 223.2,
+          "pCal": 0.5,
+          "marginVar": 223.4,
           "marginStd": 14.9,
           "_features": {
-            "dTS": 0.013275000000000037,
-            "dTO": 0.004562499999999997,
-            "dORR": 0.022399999999999975,
-            "dDEF": -4.702499999999986,
+            "dTS": 0.023174999999999946,
+            "dTO": -0.20723750000000002,
+            "dORR": 0.019587500000000035,
+            "dDEF": -4.267499999999984,
             "avgPace": 96.3235
           },
           "_marginFeatures": {
-            "dTS": 0.0128,
-            "dTO": -0.0044,
-            "dORR": 0.0216,
-            "dDEF": -4.5294,
+            "dTS": 0.0223,
+            "dTO": 0.1996,
+            "dORR": 0.0189,
+            "dDEF": -4.1105,
             "hca": 1.0,
-            "_baseline": 1.8655,
+            "_baseline": 1.7357,
             "_pace": 0.9632
           },
           "kalmanAdj": {
@@ -44511,22 +44514,24 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.09,
+            "homeMargin": -0.8,
             "strength": 0.5,
             "home": "lineup -0.2 pts (out: Mark Williams, Dillon Brooks, Koa Peat)",
-            "away": "lineup -0.1 pts (out: Miles McBride, Mohamed Diawara)"
+            "away": "lineup +1.4 pts (out: OG Anunoby, Miles McBride, Landry Shamet, Mohamed Diawara)"
           },
           "_adjDeltas": {
             "away": {
-              "OFF": -1.505,
-              "DEF": 0.8
+              "OFF": -2.315,
+              "DEF": 1.38,
+              "TS": -0.0132,
+              "TO": 0.2824,
+              "ORR": 0.0037
             },
             "home": {
               "OFF": -1.5,
               "DEF": 0.8
             }
           },
-          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- -2.9 \u00b7 Over 45.5% \u00b7 Under 54.6% \u00b7 O/U +/- -4.6",
             "home": "ATS +/- -1.1 \u00b7 Over 54.6% \u00b7 Under 45.5% \u00b7 O/U +/- 2.4"
@@ -44534,8 +44539,8 @@
           "b2bNote": "New York Knicks: B2B: OFF -1.5, DEF +0.8 | Phoenix Suns: B2B: OFF -1.5, DEF +0.8"
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         86-67-0   (56.2%)   [graded 153]\n  Elite:       86-67-0   (56.2%)   [graded 153]\n\nFAV/DOG (Spread)\n  Favorites:   16-16-0   (50.0%)   [graded 32]\n  Underdogs:   70-51-0   (57.9%)   [graded 121]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/31/2026, 12:46:37 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         86-68-0   (55.8%)   [graded 154]\n  Elite:       86-68-0   (55.8%)   [graded 154]\n\nFAV/DOG (Spread)\n  Favorites:   16-16-0   (50.0%)   [graded 32]\n  Underdogs:   70-52-0   (57.4%)   [graded 122]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "12/31/2026, 03:31:43 PM"
     }
   ],
   "weights": {
@@ -44568,5 +44573,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 222.4
+  "residualVar": 222.6
 }
