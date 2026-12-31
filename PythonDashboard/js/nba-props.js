@@ -661,13 +661,21 @@
         let todayAllProj = dayMode === 'today' ? todayProj : tomorrowProj;
         let activeDateStr = dayMode === 'today' ? todayDateStr : tomorrowDateStr;
 
+        // Games run in start-time order (user, 2026-12-31). Start times come
+        // with today's board only; tomorrow's games keep the feed's order.
+        const gTimes = data.gameTimes || {};
+        const gameStart = p => (dayMode === 'today' && (gTimes[p.team] || gTimes[p.opp])) || '';
+        const fmtStart = iso => { const d = new Date(iso);
+          return isNaN(d) ? '' : d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago' }); };
         function buildGames(arr) {
           const set = new Map();
           for (const p of arr) {
             const key = [p.team, p.opp].sort().join('@');
-            if (!set.has(key)) set.set(key, `${p.team} vs ${p.opp}`);
+            if (!set.has(key)) set.set(key, { label: `${p.team} vs ${p.opp}`, t: gameStart(p) });
           }
-          return [...set.entries()];
+          return [...set.entries()]
+            .sort((a, b) => (a[1].t || '9999').localeCompare(b[1].t || '9999'))
+            .map(([key, g]) => [key, g.t && fmtStart(g.t) ? `${g.label} \u00b7 ${fmtStart(g.t)}` : g.label]);
         }
         let games = buildGames(todayAllProj);
 
@@ -779,7 +787,9 @@
           return [...rows].sort((a, b) => {
             let v;
             if (sortCol === 'cat') {
-              v = ((catOrd[a.market]??99) - (catOrd[b.market]??99)) ||
+              // default order: by game start time, then category, then edge
+              v = (gameStart(a) || '9999').localeCompare(gameStart(b) || '9999') ||
+                  ((catOrd[a.market]??99) - (catOrd[b.market]??99)) ||
                   (((a.proj??0)-(a.line??0)) < ((b.proj??0)-(b.line??0)) ? 1 : ((a.proj??0)-(a.line??0)) > ((b.proj??0)-(b.line??0)) ? -1 : 0);
             } else if (sortCol === 'edge') {
               v = ((b.proj??0)-(b.line??0)) - ((a.proj??0)-(a.line??0));
