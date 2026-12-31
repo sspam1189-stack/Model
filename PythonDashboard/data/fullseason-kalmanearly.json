@@ -43853,7 +43853,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.07544510485197516
+        "edgeShrink": 0.07490180727179771
       },
       "weightsNext": {
         "wOFF": 1,
@@ -43875,7 +43875,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.07544510485197516
+        "edgeShrink": 0.07490180727179771
       },
       "games": [
         {
@@ -43948,8 +43948,8 @@
           },
           "stakeUnits": 1,
           "trends": {
-            "away": "ATS +/- 0.6 \u00b7 Over 38.9% \u00b7 Under 61.1% \u00b7 O/U +/- -4.6",
-            "home": "ATS +/- -0.3 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -0.3"
+            "away": "ATS +/- 0.6 \u00b7 Over 40.5% \u00b7 Under 59.5% \u00b7 O/U +/- -4.4",
+            "home": "ATS +/- -0.3 \u00b7 Over 51.5% \u00b7 Under 48.5% \u00b7 O/U +/- -0.3"
           },
           "awayScore": 115.0,
           "homeScore": 93.0,
@@ -44023,7 +44023,9 @@
           "trends": {
             "away": "ATS +/- -0.5 \u00b7 Over 46.9% \u00b7 Under 53.1% \u00b7 O/U +/- -3.1",
             "home": "ATS +/- 2.4 \u00b7 Over 42.4% \u00b7 Under 57.6% \u00b7 O/U +/- -2.2"
-          }
+          },
+          "awayScore": 135.0,
+          "homeScore": 110.0
         },
         {
           "away": "LA Clippers",
@@ -44096,7 +44098,9 @@
           "trends": {
             "away": "ATS +/- -1.8 \u00b7 Over 46.9% \u00b7 Under 53.1% \u00b7 O/U +/- 1.2",
             "home": "ATS +/- -3.2 \u00b7 Over 54.6% \u00b7 Under 45.5% \u00b7 O/U +/- 2.3"
-          }
+          },
+          "awayScore": 123.0,
+          "homeScore": 135.0
         },
         {
           "away": "Milwaukee Bucks",
@@ -44169,7 +44173,9 @@
           "trends": {
             "away": "ATS +/- -2.0 \u00b7 Over 50.0% \u00b7 Under 50.0% \u00b7 O/U +/- -0.9",
             "home": "ATS +/- 0.2 \u00b7 Over 53.1% \u00b7 Under 46.9% \u00b7 O/U +/- -2.6"
-          }
+          },
+          "awayScore": 111.0,
+          "homeScore": 128.0
         },
         {
           "away": "Denver Nuggets",
@@ -44289,7 +44295,7 @@
           "pOU": null,
           "minGP": 31.0,
           "pCal": 0.501,
-          "marginVar": 252.4,
+          "marginVar": 252.6,
           "marginStd": 15.9,
           "_features": {
             "dTS": -0.028549999999999964,
@@ -44339,36 +44345,36 @@
         {
           "away": "Los Angeles Lakers",
           "home": "New Orleans Pelicans",
-          "line": 11.5,
+          "line": 10.5,
           "total": 225.5,
           "startTimeUTC": "2027-01-01T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -550,
-          "home_ml": 410,
+          "away_ml": -510,
+          "home_ml": 390,
           "over_ml": -110,
           "under_ml": -110,
-          "spread_price_away": -102,
-          "spread_price_home": -120,
+          "spread_price_away": -115,
+          "spread_price_home": -105,
           "aS": 116.5,
           "hS": 102.7,
           "pT": 219.2,
-          "margin": -2.3,
-          "sDiff": 2.3,
+          "margin": -3.3,
+          "sDiff": 3.3,
           "tDiff": -2.1,
-          "sPick": "PASS",
-          "sConf": "low",
+          "sPick": "Los Angeles Lakers -10.5",
+          "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": "Home: Zion Williamson (out/star)",
-          "pHomeCover": 0.4422,
-          "pAwayCover": 0.5577,
+          "pHomeCover": 0.4174,
+          "pAwayCover": 0.5825,
           "pOver": 0.4496,
           "pUnder": 0.5503,
-          "pCover": null,
+          "pCover": 0.5825,
           "pOU": null,
           "minGP": 33.0,
-          "pCal": 0.504,
-          "marginVar": 250.6,
+          "pCal": 0.506,
+          "marginVar": 250.8,
           "marginStd": 15.8,
           "_features": {
             "dTS": -0.05817499999999998,
@@ -44410,6 +44416,7 @@
               "ORR": -0.0017
             }
           },
+          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- 0.8 \u00b7 Over 57.6% \u00b7 Under 42.4% \u00b7 O/U +/- 1.3",
             "home": "ATS +/- -2.6 \u00b7 Over 51.4% \u00b7 Under 48.6% \u00b7 O/U +/- -0.9"
@@ -44425,8 +44432,8 @@
           "_book": "FanDuel",
           "away_ml": 114,
           "home_ml": -134,
-          "over_ml": -105,
-          "under_ml": -115,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -112,
           "spread_price_home": -108,
           "aS": 110.6,
@@ -44440,16 +44447,16 @@
           "oPick": "PASS",
           "oConf": "low",
           "injuryNote": null,
-          "pHomeCover": 0.6545,
-          "pAwayCover": 0.3454,
+          "pHomeCover": 0.6544,
+          "pAwayCover": 0.3455,
           "pOver": 0.4784,
           "pUnder": 0.5215,
-          "pCover": 0.6545,
+          "pCover": 0.6544,
           "pOU": null,
           "minGP": 33.0,
           "pCal": 0.512,
-          "marginVar": 251.2,
-          "marginStd": 15.8,
+          "marginVar": 251.4,
+          "marginStd": 15.9,
           "_features": {
             "dTS": -0.0029000000000000137,
             "dTO": -0.01747499999999999,
@@ -44519,8 +44526,8 @@
           "pOU": null,
           "minGP": 33.0,
           "pCal": 0.501,
-          "marginVar": 251.1,
-          "marginStd": 15.8,
+          "marginVar": 251.3,
+          "marginStd": 15.9,
           "_features": {
             "dTS": 0.023174999999999946,
             "dTO": -0.20723750000000002,
@@ -44573,7 +44580,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         88-86-0   (50.6%)   [graded 174]\n  Elite:       88-86-0   (50.6%)   [graded 174]\n\nFAV/DOG (Spread)\n  Favorites:   34-41-0   (45.3%)   [graded 75]\n  Underdogs:   54-45-0   (54.5%)   [graded 99]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/31/2026, 03:32:34 PM"
+      "ranAt": "12/31/2026, 04:45:56 PM"
     }
   ],
   "weights": {
@@ -44606,5 +44613,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 235.5
+  "residualVar": 235.7
 }
