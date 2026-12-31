@@ -43712,51 +43712,51 @@
         {
           "away": "Houston Rockets",
           "home": "Golden State Warriors",
-          "line": 4.5,
-          "total": 219.5,
+          "line": 5.5,
+          "total": 221.5,
           "startTimeUTC": "2026-12-31T03:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -174,
-          "home_ml": 146,
+          "away_ml": -215,
+          "home_ml": 180,
           "over_ml": -110,
           "under_ml": -110,
-          "spread_price_away": -114,
-          "spread_price_home": -106,
-          "aS": 114.6,
-          "hS": 112.6,
+          "spread_price_away": -110,
+          "spread_price_home": -110,
+          "aS": 114.5,
+          "hS": 112.7,
           "pT": 227.2,
-          "margin": 2.5,
-          "sDiff": 2.5,
-          "tDiff": 5.4,
-          "sPick": "PASS",
-          "sConf": "low",
+          "margin": 3.7,
+          "sDiff": 3.7,
+          "tDiff": 3.5,
+          "sPick": "Golden State Warriors +5.5",
+          "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: Fred VanVleet (out/starter), Kevin Durant (out/star) | Home: Stephen Curry (out/starter), Anthony Davis (out/star)",
-          "pHomeCover": 0.5624,
-          "pAwayCover": 0.4375,
-          "pOver": 0.6269,
-          "pUnder": 0.373,
-          "pCover": null,
+          "injuryNote": "Away: Tari Eason (out/bench), Fred VanVleet (out/starter), Kevin Durant (out/star) | Home: Stephen Curry (out/starter), Anthony Davis (out/star)",
+          "pHomeCover": 0.5919,
+          "pAwayCover": 0.408,
+          "pOver": 0.5831,
+          "pUnder": 0.4168,
+          "pCover": 0.5919,
           "pOU": null,
           "minGP": 32.0,
-          "pCal": 0.505,
+          "pCal": 0.507,
           "marginVar": 252.9,
           "marginStd": 15.9,
           "_features": {
-            "dTS": -0.024724999999999886,
-            "dTO": -0.16394999999999998,
-            "dORR": -0.01822499999999999,
-            "dDEF": -0.5774999999999864,
+            "dTS": -0.02322499999999994,
+            "dTO": 0.026924999999999977,
+            "dORR": -0.019799999999999984,
+            "dDEF": -0.44249999999999545,
             "avgPace": 98.27156249999999
           },
           "_marginFeatures": {
-            "dTS": -0.0243,
-            "dTO": 0.1611,
-            "dORR": -0.0179,
-            "dDEF": -0.5675,
+            "dTS": -0.0228,
+            "dTO": -0.0265,
+            "dORR": -0.0195,
+            "dDEF": -0.4348,
             "hca": 1.0,
-            "_baseline": -3.8616,
+            "_baseline": -3.7247,
             "_pace": 0.9827
           },
           "kalmanAdj": {
@@ -43769,18 +43769,18 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.68,
+            "homeMargin": -0.58,
             "strength": 0.5,
             "home": "lineup -3.1 pts (out: Stephen Curry, Anthony Davis, Jimmy Butler III, De'Anthony Melton)",
-            "away": "lineup -1.7 pts (out: Kevin Durant, Fred VanVleet)"
+            "away": "lineup -1.9 pts (out: Kevin Durant, Tari Eason, Fred VanVleet)"
           },
           "_adjDeltas": {
             "away": {
-              "OFF": -2.57,
-              "DEF": 0.6,
-              "TS": -0.0011,
-              "TO": 0.5611,
-              "ORR": 0.0184
+              "OFF": -2.62,
+              "DEF": 0.78,
+              "TS": -0.0031,
+              "TO": 0.3066,
+              "ORR": 0.0205
             },
             "home": {
               "OFF": -0.855,
@@ -43790,6 +43790,7 @@
               "ORR": 0.0035
             }
           },
+          "stakeUnits": 1,
           "trends": {
             "away": "ATS +/- 0.6 \u00b7 Over 62.5% \u00b7 Under 37.5% \u00b7 O/U +/- 4.2",
             "home": "ATS +/- 0.2 \u00b7 Over 42.4% \u00b7 Under 57.6% \u00b7 O/U +/- -0.1"
@@ -43798,7 +43799,7 @@
         }
       ],
       "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         86-83-0   (50.9%)   [graded 169]\n  Elite:       86-83-0   (50.9%)   [graded 169]\n\nFAV/DOG (Spread)\n  Favorites:   34-41-0   (45.3%)   [graded 75]\n  Underdogs:   52-42-0   (55.3%)   [graded 94]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "12/30/2026, 06:47:07 PM"
+      "ranAt": "12/30/2026, 08:32:04 PM"
     }
   ],
   "weights": {
