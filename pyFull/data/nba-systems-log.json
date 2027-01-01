@@ -4,7 +4,7 @@
  "description": "Forward record for the pre-registered NBA situational systems. Seven candidates are CARDED (bet) and the model reference is SHADOW (graded, never bet); the carding decision was taken at registry freeze on in-sample evidence, without waiting for the promotion gate, and the five known-junk controls that would have served as the null were dropped the same day. The 2025-26 backtest lives in backtest_history and is held out of the live record on purpose: it is the claim being tested, not evidence for it.",
  "registry_frozen": "2026-09-02",
  "promotion_min_plays": 25,
- "generated": "2027-01-01T22:47:29Z",
+ "generated": "2027-01-01T22:58:56Z",
  "backtest_history": {
   "elite_dog_ml": {
    "w": 54,
@@ -62048,8 +62048,8 @@
    "away": "Orlando Magic",
    "home": "Detroit Pistons",
    "line": 6.5,
-   "price": 200,
-   "book_price": 200,
+   "price": 215,
+   "book_price": 215,
    "conv_price": 209,
    "stake": 1.0,
    "status": "card",
@@ -62604,6 +62604,27 @@
    "profit": 0.0,
    "book_profit": 0.0,
    "startTimeUTC": "2027-01-02T02:40:00.000+00:00"
+  },
+  {
+   "date": "20270101",
+   "system": "total_move_over",
+   "tier": "watch",
+   "market": "total",
+   "side": "OVER",
+   "play": "OVER 212.5",
+   "team": "Detroit Pistons",
+   "game": "Orlando Magic @ Detroit Pistons",
+   "away": "Orlando Magic",
+   "home": "Detroit Pistons",
+   "line": 212.5,
+   "price": -114,
+   "book_price": -114,
+   "stake": 1.0,
+   "status": "shadow",
+   "result": "pending",
+   "profit": 0.0,
+   "book_profit": 0.0,
+   "startTimeUTC": "2027-01-02T00:40:00.000+00:00"
   }
  ]
 }
