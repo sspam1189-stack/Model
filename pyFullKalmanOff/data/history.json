@@ -44619,7 +44619,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.1410876502425603
+        "edgeShrink": 0.13978396302586052
       },
       "weightsNext": {
         "wOFF": 1,
@@ -44641,7 +44641,7 @@
         "recentWeight": 0.35,
         "locationWeight": 0.25,
         "h2hWeight": 0.0,
-        "edgeShrink": 0.1410876502425603
+        "edgeShrink": 0.13978396302586052
       },
       "games": [
         {
@@ -44730,7 +44730,10 @@
             "away": "ATS +/- 0.6 \u00b7 Over 40.5% \u00b7 Under 59.5% \u00b7 O/U +/- -4.4",
             "home": "ATS +/- -0.3 \u00b7 Over 41.2% \u00b7 Under 58.8% \u00b7 O/U +/- -1.1"
           },
-          "b2bNote": "San Antonio Spurs: B2B: OFF -1.5, DEF +0.8"
+          "b2bNote": "San Antonio Spurs: B2B: OFF -1.5, DEF +0.8",
+          "awayScore": 120.0,
+          "homeScore": 101.0,
+          "sResult": "LOSS"
         },
         {
           "away": "Orlando Magic",
@@ -44889,47 +44892,47 @@
           "total": 229.5,
           "startTimeUTC": "2027-01-02T01:10:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": -590,
-          "home_ml": 430,
-          "over_ml": -114,
-          "under_ml": -106,
-          "spread_price_away": -115,
-          "spread_price_home": -105,
-          "aS": 114.8,
-          "hS": 107.5,
-          "pT": 222.3,
-          "margin": 4.2,
-          "sDiff": 4.2,
+          "away_ml": -560,
+          "home_ml": 420,
+          "over_ml": -115,
+          "under_ml": -105,
+          "spread_price_away": -112,
+          "spread_price_home": -108,
+          "aS": 115.3,
+          "hS": 106.9,
+          "pT": 222.2,
+          "margin": 3.1,
+          "sDiff": 3.1,
           "tDiff": -6.3,
           "sPick": "Milwaukee Bucks +11.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Home: Kyle Kuzma (out/starter)",
-          "pHomeCover": 0.6102,
-          "pAwayCover": 0.3897,
+          "injuryNote": "Away: Kentavious Caldwell-Pope (out/bench), VJ Edgecombe (out/star) | Home: Ryan Rollins (out/starter), Kyle Kuzma (out/starter)",
+          "pHomeCover": 0.5818,
+          "pAwayCover": 0.4181,
           "pOver": 0.3444,
           "pUnder": 0.6555,
-          "pCover": 0.6102,
+          "pCover": 0.5818,
           "pOU": null,
           "minGP": 34.0,
-          "pCal": 0.516,
+          "pCal": 0.512,
           "marginVar": 225.0,
           "marginStd": 15.0,
           "_features": {
-            "dTS": -0.020424999999999915,
-            "dTO": 0.14104999999999998,
-            "dORR": 0.050962499999999966,
-            "dDEF": -7.037499999999994,
+            "dTS": -0.02057500000000001,
+            "dTO": -0.09715000000000004,
+            "dORR": 0.050624999999999976,
+            "dDEF": -7.397500000000008,
             "avgPace": 98.70893749999999
           },
           "_marginFeatures": {
-            "dTS": -0.0202,
-            "dTO": -0.1392,
-            "dORR": 0.0503,
-            "dDEF": -6.9467,
+            "dTS": -0.0203,
+            "dTO": 0.0959,
+            "dORR": 0.05,
+            "dDEF": -7.3021,
             "hca": 1.0,
-            "_baseline": -6.0592,
+            "_baseline": -7.0617,
             "_pace": 0.9871
           },
           "kalmanAdj": {
@@ -44942,18 +44945,25 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": -0.83,
+            "homeMargin": -2.21,
             "strength": 0.5,
-            "home": "lineup -1.5 pts (out: Jaime Jaquez Jr., Kyle Kuzma, Myles Turner)",
-            "away": "lineup +0.2 pts (out: Ariel Hukporti)"
+            "home": "lineup -1.8 pts (out: Jaime Jaquez Jr., Ryan Rollins, Kyle Kuzma, Myles Turner)",
+            "away": "lineup +2.6 pts (out: VJ Edgecombe, Ariel Hukporti, Kentavious Caldwell-Pope)"
           },
           "_adjDeltas": {
+            "away": {
+              "OFF": -0.37,
+              "DEF": -0.12,
+              "TS": 0.0045,
+              "TO": 0.2451,
+              "ORR": 0.0024
+            },
             "home": {
-              "OFF": -1.395,
-              "DEF": 1.115,
-              "TS": 0.0016,
-              "TO": 0.1431,
-              "ORR": 0.0012
+              "OFF": -1.255,
+              "DEF": 1.475,
+              "TS": 0.0059,
+              "TO": 0.0706,
+              "ORR": 0.0031
             }
           },
           "stakeUnits": 1,
@@ -44970,47 +44980,47 @@
           "total": 219.5,
           "startTimeUTC": "2027-01-02T01:40:00.000+00:00",
           "_book": "FanDuel",
-          "away_ml": 520,
-          "home_ml": -720,
-          "over_ml": -110,
-          "under_ml": -110,
+          "away_ml": 490,
+          "home_ml": -670,
+          "over_ml": -106,
+          "under_ml": -114,
           "spread_price_away": -114,
           "spread_price_home": -106,
-          "aS": 111.3,
-          "hS": 119.7,
-          "pT": 231.0,
-          "margin": -5.1,
-          "sDiff": 5.1,
-          "tDiff": 4.1,
+          "aS": 111.0,
+          "hS": 120.4,
+          "pT": 231.4,
+          "margin": -4.1,
+          "sDiff": 4.1,
+          "tDiff": 4.3,
           "sPick": "Dallas Mavericks +13.5",
           "sConf": "elite",
           "oPick": "PASS",
           "oConf": "low",
-          "injuryNote": "Away: Cooper Flagg (doubtful/star), Caleb Martin (doubtful/bench), Daniel Gafford (doubtful/starter)",
-          "pHomeCover": 0.3662,
-          "pAwayCover": 0.6337,
-          "pOver": 0.6033,
-          "pUnder": 0.3966,
-          "pCover": 0.6337,
+          "injuryNote": "Away: Caleb Martin (out/bench), Daniel Gafford (out/starter), Cooper Flagg (out/star) | Home: Marcus Smart (out/bench)",
+          "pHomeCover": 0.3916,
+          "pAwayCover": 0.6083,
+          "pOver": 0.6083,
+          "pUnder": 0.3916,
+          "pCover": 0.6083,
           "pOU": null,
           "minGP": 31.0,
-          "pCal": 0.519,
-          "marginVar": 222.5,
+          "pCal": 0.515,
+          "marginVar": 222.3,
           "marginStd": 14.9,
           "_features": {
-            "dTS": 0.020112499999999978,
-            "dTO": 0.238275,
-            "dORR": -0.00912500000000005,
-            "dDEF": 1.0287500000000023,
+            "dTS": 0.025174999999999947,
+            "dTO": -0.032775,
+            "dORR": -0.007249999999999979,
+            "dDEF": 0.7775000000000034,
             "avgPace": 97.65095000000001
           },
           "_marginFeatures": {
-            "dTS": 0.0196,
-            "dTO": -0.2327,
-            "dORR": -0.0089,
-            "dDEF": 1.0046,
+            "dTS": 0.0246,
+            "dTO": 0.032,
+            "dORR": -0.0071,
+            "dDEF": 0.7592,
             "hca": 1.0,
-            "_baseline": 6.5216,
+            "_baseline": 7.6479,
             "_pace": 0.9765
           },
           "kalmanAdj": {
@@ -45023,9 +45033,9 @@
           "h2hRecord": null,
           "h2hNote": null,
           "lineupAdj": {
-            "homeMargin": 3.57,
+            "homeMargin": 4.44,
             "strength": 0.5,
-            "home": "lineup -0.9 pts",
+            "home": "lineup +0.9 pts (out: Marcus Smart)",
             "away": "lineup -8.0 pts (out: Cooper Flagg, Daniel Gafford, Kyrie Irving, P.J. Washington)"
           },
           "_adjDeltas": {
@@ -45035,6 +45045,13 @@
               "TS": -0.0297,
               "TO": -0.3295,
               "ORR": -0.0026
+            },
+            "home": {
+              "OFF": 0.35,
+              "DEF": 0.335,
+              "TS": 0.0068,
+              "TO": -0.3614,
+              "ORR": 0.0025
             }
           },
           "stakeUnits": 1,
@@ -45052,10 +45069,10 @@
           "_book": "FanDuel",
           "away_ml": -370,
           "home_ml": 295,
-          "over_ml": -115,
-          "under_ml": -105,
-          "spread_price_away": -106,
-          "spread_price_home": -114,
+          "over_ml": -110,
+          "under_ml": -110,
+          "spread_price_away": -105,
+          "spread_price_home": -115,
           "aS": 116.9,
           "hS": 110.9,
           "pT": 227.8,
@@ -45075,7 +45092,7 @@
           "pOU": null,
           "minGP": 33.0,
           "pCal": 0.509,
-          "marginVar": 226.1,
+          "marginVar": 225.9,
           "marginStd": 15.0,
           "_features": {
             "dTS": -0.008849999999999913,
@@ -45130,8 +45147,8 @@
           }
         }
       ],
-      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         88-68-0   (56.4%)   [graded 156]\n  Elite:       88-68-0   (56.4%)   [graded 156]\n\nFAV/DOG (Spread)\n  Favorites:   17-16-0   (51.5%)   [graded 33]\n  Underdogs:   71-52-0   (57.7%)   [graded 123]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
-      "ranAt": "01/01/2027, 04:57:45 PM"
+      "summaryText": "RECORD (graded picks only)\n\nSPREAD (ATS)\n  All:         88-69-0   (56.1%)   [graded 157]\n  Elite:       88-69-0   (56.1%)   [graded 157]\n\nFAV/DOG (Spread)\n  Favorites:   17-16-0   (51.5%)   [graded 33]\n  Underdogs:   71-53-0   (57.3%)   [graded 124]\n\nTOTAL (O/U)\n  All:         0-0-0   (n/a%)   [graded 0]\n  Elite:       0-0-0   (n/a%)   [graded 0]\n\nOVER/UNDER\n  Over:        0-0-0   (n/a%)   [graded 0]\n  Under:       0-0-0   (n/a%)   [graded 0]",
+      "ranAt": "01/01/2027, 06:46:39 PM"
     }
   ],
   "weights": {
@@ -45164,5 +45181,5 @@
     "constant": 4.0
   },
   "lastTuneDate": "20261112",
-  "residualVar": 222.2
+  "residualVar": 222.0
 }
